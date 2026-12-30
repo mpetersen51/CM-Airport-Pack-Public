@@ -190,6 +190,12 @@ Offline replay after a 787 test flight. The delivery hall shows an expected $245
 
 ![Contract income](M10-Handoff.jpg)
 
+## M13 · Test flight
+
+Offline render using the 0.6.82 delivery hall from the verified package and the simulated 787 inspection. The reserved flight earns its fee only after return and daily close.
+
+![Delivery hall during the test flight](M13-Flight82.jpg)
+
 ## M13 · Rail platform
 
 The Rail interchange at boarding, rendered offline using the geometry and displays from the 0.6.81 assembly. The walking camera is at the checked viewing position, with stand-ins for CM residents and staged lighting.

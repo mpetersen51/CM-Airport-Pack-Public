@@ -1,12 +1,12 @@
 # Airport Pack
 
-**[Browse all 1,906 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,907 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
 Build from a local flying club to an international hub. Explore 32 main terminals, tour the shops and compare aircraft on the ramp. The galleries distinguish staged game scenes, offline model renders and early design studies.
 
-[Latest offline previews](Screenshots/Checkpoints.md) · [0.6.81 report](Review/Offline-0.6.81.txt)
+[Latest offline previews](Screenshots/Checkpoints.md) · [0.6.82 report](Review/Offline-0.6.82.txt)
 
 | Explore | Guides |
 | --- | --- |
@@ -29,9 +29,9 @@ With no construction tool active, click the aircraft itself to see its flight st
 
 Build an airport in **Citystate Metropolis**, from a flying club with a single runway to a hub with widebody gates and international arrivals. Open **Roads → Airport Pack** and choose from **262 modules**, **68 aircraft** and **three complete layouts**. Add a hall, extend a concourse or attach another gate as your city grows.
 
-**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.81.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.82.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
-### In development after 0.6.81
+### Private test build 0.6.82
 
 - [Contract income](Screenshots/M10-Handoff.jpg) · Open Accounts → Contracts to see expected daily income, eligible jobs and capacity warnings for all eight specialist programs.
 

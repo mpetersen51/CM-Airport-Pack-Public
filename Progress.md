@@ -604,5 +604,12 @@ Use a city copy. This package retains layout 31 and requires live validation und
 
 | ID | Changes | Verification | Remaining |
 | --- | --- | --- | --- |
-| M18 | Watch the assembly and paint cranes pause when work backs up. Check both faces of the floor signs for current stock and the count expected at daily close. | [Factory floor](Screenshots/M18-Assembly.jpg). [Paint resumes](Screenshots/M18-Finish.jpg). Verified 24,000 shifts, 12,450 crane samples, two-sided sign clearance and one payment after a 787 test flight. | Development after 0.6.81. Live verification pending under M14. |
-| M10 | Open Accounts → Contracts to see expected daily income, eligible jobs and capacity warnings for all eight specialist programs. | [Contract income](Screenshots/M10-Handoff.jpg). Matched 1,716 forecasts to settlement, including four freight carriers and repeated facilities. Checked the delivery hall amount against the district forecast. | Development after 0.6.81. Live verification pending under M14. |
+| M18 | Watch the assembly and paint cranes pause when work backs up. Check both faces of the floor signs for current stock and the count expected at daily close. | [Factory floor](Screenshots/M18-Assembly.jpg). [Paint resumes](Screenshots/M18-Finish.jpg). Verified 24,000 shifts, 12,450 crane samples, two-sided sign clearance and one payment after a 787 test flight. | Included in 0.6.82. Live verification pending under M14. |
+| M10 | Open Accounts → Contracts to see expected daily income, eligible jobs and capacity warnings for all eight specialist programs. | [Contract income](Screenshots/M10-Handoff.jpg). Matched 1,716 forecasts to settlement, including four freight carriers and repeated facilities. Checked the delivery hall amount against the district forecast. | Included in 0.6.82. Live verification pending under M14. |
+| M13 | Verify the 0.6.82 archive and daily contract estimates | [Test flight](Screenshots/M13-Flight82.jpg). 16 specialist districts across two reloads, $1,096 once and zero on repeat. Archive checks, 52 historical writers, 15 save formats and 137 preview hashes. | Live checks pending under M14. |
+
+## 0.6.82 test package
+
+[Offline report](Review/Offline-0.6.82.txt) · [Release checks](Milestones.md#0682-offline-checkpoints) · [Test flight](Screenshots/M13-Flight82.jpg)
+
+Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
