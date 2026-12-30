@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,823 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,824 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -34,6 +34,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 ### In development after 0.6.64
 
 Passengers [turn to face the exit](Screenshots/M17-Turn.jpg) after stepping inside. [Between stops](Screenshots/M17-Onboard.jpg) the display skips repeated position and rotation updates while a rider stands still. With the turn included, the offline replay measured 74% fewer writes to passenger transforms. Live performance and boarding visibility still need testing.
+
+The save replay now includes 0.6.64. [Compare the parcel and scanner](Screenshots/M13-Writer64.jpg) after a second reload. The regular and capture builds compile against an explicit list of CM assemblies.
 
 ### Private test build 0.6.64
 

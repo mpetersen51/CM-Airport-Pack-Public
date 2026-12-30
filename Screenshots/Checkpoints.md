@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M13 · Freight from a 0.6.64 save
+
+The second reload restores parcel 3.05-03-001 on the right-hand conveyor. The scanner and parcel use the restored register. This offline render uses the belt and box geometry from the test and Blender text for the two labels.
+
+![Freight scanner and parcel 3.05-03-001 after reload](M13-Writer64.jpg)
+
 ## M17 · Facing the doors before departure
 
 At 8.1 seconds the passengers have crossed the threshold and started turning. The sliding panels are already closing. The replay uses the same timetable to sample the door opening and rider headings. The cases and body poses come from the stand-in meshes.
