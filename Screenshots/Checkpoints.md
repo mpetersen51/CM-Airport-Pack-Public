@@ -66,6 +66,12 @@ Use the G13 display and Belt 02 as landmarks when framing repeat runs. This is a
 
 ![Belt 02 and the G13 reclaim sign](M14-Compare.jpg)
 
+## M03 · Terminal to station
+
+A rail passenger approaches the gap in the bollards before entering the lobby. The offline render uses the station model, ticketed suitcase and measured pose from a 60 Hz test. The figure stands in for a CM pedestrian.
+
+![Rail station forecourt and passenger](M03-Forecourt.jpg)
+
 ## M13 · Leaving the train in 0.6.74
 
 The rider from the M07 boarding test exits at the far platform with the same suitcase. The offline render pairs the packaged train and platform with recorded rider positions and suitcase geometry. The figures stand in for CM residents.

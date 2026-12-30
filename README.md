@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,874 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,875 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -30,6 +30,10 @@ With no construction tool active, click the aircraft itself to see its flight st
 Build an airport in **Citystate Metropolis**, from a flying club with a single runway to a hub with widebody gates and international arrivals. Open **Roads → Airport Pack** and choose from **262 modules**, **68 aircraft** and **three complete layouts**. Add a hall, extend a concourse or attach another gate as your city grows.
 
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.74.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+
+### In development after 0.6.74
+
+- [Walk to the station](Screenshots/M03-Forecourt.jpg) · Follow passengers between main terminals and the Rail interchange or Airport shuttle. Clear routes use the distance around airport structures. If the planner cannot find a safe walk, including at a road crossing, the transfer still uses estimated travel time.
 
 ### Private test build 0.6.74
 
