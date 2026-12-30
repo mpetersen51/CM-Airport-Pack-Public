@@ -206,6 +206,12 @@ Offline replay of a rail passenger walking around a blocked area. The pool illus
 
 ![Walking around a blocked patch](M03-Detour.jpg)
 
+## M13 · Subway exit
+
+A passenger steps out of the lift into the open street lobby after a transfer with one approach blocked. Offline render with the 0.6.83 archive meshes and simulated door opening, suitcase and passenger position.
+
+![Passenger leaving the subway lift](M13-Exit83.jpg)
+
 ## M13 · Test flight
 
 Offline render using the 0.6.82 delivery hall from the verified package and the simulated 787 inspection. The reserved flight earns its fee only after return and daily close.

@@ -618,5 +618,12 @@ Use a city copy. This package retains layout 31 and requires live validation und
 
 | ID | Changes | Verification | Remaining |
 | --- | --- | --- | --- |
-| M17 | Passengers now reserve the train side that connects both walking routes. They can switch between a lift and stairs when one approach is blocked. | [Open platform access](Screenshots/M17-ClearLift.jpg). [Stairs at arrival](Screenshots/M17-ClearStairs.jpg) and [Subway lift](Screenshots/M17-OpenLobby.jpg). Tracked 32 Sky tram and 96 subway transfers with partial closures, plus four mixed queues. Passengers wait for a usable door. A missing outdoor section still uses estimated time when no side connects both walks. | Development after 0.6.82. Live verification pending under M14. |
-| M03 | Follow the same ticket around short breaks in the ground between the terminal and station. A continuous barrier still closes the walk. | [Walking around a blocked patch](Screenshots/M03-Detour.jpg). 12 routes around pairs of obstacles, eight complete rail transfers at 15–144 Hz and rejection of closed approaches. Route building allows up to 512 additional terrain samples per walk. | Development after 0.6.82. Live verification pending under M14. |
+| M17 | Passengers now reserve the train side that connects both walking routes. They can switch between a lift and stairs when one approach is blocked. | [Open platform access](Screenshots/M17-ClearLift.jpg). [Stairs at arrival](Screenshots/M17-ClearStairs.jpg) and [Subway lift](Screenshots/M17-OpenLobby.jpg). Tracked 32 Sky tram and 96 subway transfers with partial closures, plus four mixed queues. Passengers wait for a usable door. A missing outdoor section still uses estimated time when no side connects both walks. | Included in 0.6.83. Live verification pending under M14. |
+| M03 | Follow the same ticket around short breaks in the ground between the terminal and station. A continuous barrier still closes the walk. | [Walking around a blocked patch](Screenshots/M03-Detour.jpg). 12 routes around pairs of obstacles, eight complete rail transfers at 15–144 Hz and rejection of closed approaches. Route building allows up to 512 additional terrain samples per walk. | Included in 0.6.83. Live verification pending under M14. |
+| M13 | Verify the 0.6.83 archive, alternate entrances and street approaches | [Subway exit](Screenshots/M13-Exit83.jpg). Replayed 128 station transfers during partial closures and eight rail detours. Checked 53 historical writers, 15 save formats and 142 preview hashes. | Live checks pending under M14. |
+
+## 0.6.83 test package
+
+[Offline report](Review/Offline-0.6.83.txt) · [Release checks](Milestones.md#0683-offline-checkpoints) · [Subway exit](Screenshots/M13-Exit83.jpg)
+
+Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
