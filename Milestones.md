@@ -52,6 +52,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | --- | --- | --- | --- |
 | M14 | Start the walkthrough ledgers together after construction and record beta checks | Release, walkthrough build and offline suite passed. An early empty settlement reproduced zero same-day sales. The IND and SYD simulation had 2,682 exits, 201 upper, 723 lower and 202 terminal purchases. Receipts matched tills and 3,853 in fees posted once | Confirm the cause and city budget on a live run. The previous session shut down after a pre-construction autosave. The regular package is unchanged |
 | M13 | Prepare the private Airport Pack Workshop listing and TROA INC credits | Verified the 0.6.54 archive and staged its regular DLL and artwork with updated listing text. Five payload hashes, 12 gallery images, 29 local preview links, matching credits and overwrite protection passed | Local preparation only. No Steam submission or live test of the regular package |
+| M10 | Share small purchases across services and reserve tracked tickets for actual visits | Release and full offline suite passed. Five flights split 120 individual orders 20/20/20/20/40 instead of 100/20/0/0/0. All 64 reachable shops traded across 360 one-visitor days with 151 total purchases. Reload preserved valid receipts and rejected a receipt assigned past the last eligible traveler | Development change after 0.6.54. The installed private Workshop candidate remains on its tested release DLL. Verify live balance and shop staffing separately |
 
 ## 0.6.54 offline checkpoints
 
