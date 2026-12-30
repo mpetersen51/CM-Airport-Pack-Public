@@ -2,6 +2,14 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M09 · One passenger through both doors
+
+The green jacket marks the same ticket at departure and arrival. These offline Blender views use the positions and headings that the tram display assigned at 60 Hz. The smaller figures are scaled stand-ins for the child model. The replay checked the model selected for each ticket, including one that loaded late. Native clothes and animation still need a live check.
+
+![Boarding the train at the first platform](M09-YoungBoard.jpg)
+
+![Stepping off at the destination](M09-YoungExit.jpg)
+
 ## M17 · Subway lift doors
 
 The offline replay follows the same ticket between two stations. The sliding doors respond to the nearest traveler at each entrance. These views show the platform level in development after 0.6.62.

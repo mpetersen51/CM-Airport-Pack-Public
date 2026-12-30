@@ -111,6 +111,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | --- | --- | --- | --- |
 | M14 | Rehearse opening day and two reloads across 16 pairs of main terminals | Both entrances still reached all 64 underground shops on regular and step-free paths. Across the 32 halls and their concourses, 160 late purchases posted once on day two. [Results](Review/Opening-Reload.md) · [Indianapolis](Screenshots/M14-Indianapolis.jpg) · [Sydney](Screenshots/M14-Sydney.jpg) | Offline component test only. A populated CM save, native payments and live performance remain unverified. |
 | M17 | Open the subway lift doors for ticketed passengers | 128 trips, 256 threshold crossings and 638,932 platform positions across both directions at 15, 30, 60 and 144 Hz. Checked panel clearance, waiting marks and ticket continuity. [Entering the station](Screenshots/M17-LiftEntry.jpg) · [Leaving the platform](Screenshots/M17-LiftExit.jpg) | Development after 0.6.62. The platform view stops inside the cabin. Vertical subway travel is an estimate. M14 still needs a live cutaway check. |
+| M09 | Keep the registered CM model for each ticketed rider | Eight test tickets including a late child model at 15, 30, 60 and 144 Hz. Verified 46,712 poses and 64 boarding or exit transitions, camera hide and restore, and cleanup. [Boarding](Screenshots/M09-YoungBoard.jpg) · [Exit](Screenshots/M09-YoungExit.jpg) | Development after 0.6.62. Scene and model doubles. M14 still needs live CM mesh and animation checks. |
 
 ## 0.6.62 offline checkpoints
 
