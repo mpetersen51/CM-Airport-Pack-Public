@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M17 · Facing the doors before departure
+
+At 8.1 seconds the passengers have crossed the threshold and started turning. The sliding panels are already closing. The replay uses the same timetable to sample the door opening and rider headings. The cases and body poses come from the stand-in meshes.
+
+![Two riders turning inside the car as the doors begin closing](M17-Turn.jpg)
+
 ## M17 · Inside the tram between stops
 
 Eight ticketed passengers are aboard at the twelve-second mark. This view looks down one car, with the doors closed. The offline replay checks that each traveler keeps the same model through boarding, the ride and the exit. The smaller figures stand in for child models.
