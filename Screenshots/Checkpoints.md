@@ -176,6 +176,14 @@ The Rail interchange at the two door cues. Watch the gap at the central door and
 
 ![Hear the train from the platform](M19-RailOpening.jpg)
 
+## M18 · Factory floor
+
+Offline renders of the district production line. Four frames fill the rack while the paint hangar is closed. Reopening it allows one frame to move into paint by the end of the day. The delivery hall tracks inspection and test flight status.
+
+![Paint resumes](M18-Finish.jpg)
+
+![Factory floor](M18-Assembly.jpg)
+
 ## M13 · Rail platform
 
 The Rail interchange at boarding, rendered offline using the geometry and displays from the 0.6.81 assembly. The walking camera is at the checked viewing position, with stand-ins for CM residents and staged lighting.

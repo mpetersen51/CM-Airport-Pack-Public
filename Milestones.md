@@ -280,6 +280,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M19 | The Sky tram, airport shuttle and Rail interchange now have positional train and door sounds on foot. On all four services the door sound comes from the nearest sill on your side of the train. | [Hear the train from the platform](Screenshots/M19-RailOpening.jpg). [Closing cue](Screenshots/M19-RailClosing.jpg). The 5,452 surface sound samples covered 24 arrivals and departures. Another 24 subway arrival and departure pairs passed. Live listening remains under M14. | Included in 0.6.81. Live verification pending under M14. |
 | M13 | Verify platform walks and surface train sound in the private 0.6.81 package. | [Rail platform](Screenshots/M13-Rail81.jpg). The archive check compares the geometry and replays the door camera and sound controls. | Live checks pending under M14. |
 
+## Work after 0.6.81
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M18 | Watch the assembly and paint cranes pause when work backs up. Check both faces of the floor signs for current stock and the count expected at daily close. | [Factory floor](Screenshots/M18-Assembly.jpg). [Paint resumes](Screenshots/M18-Finish.jpg). Verified 24,000 shifts, 12,450 crane samples, two-sided sign clearance and one payment after a 787 test flight. | Development after 0.6.81. Live verification pending under M14. |
+
 ## 0.6.81 offline checkpoints
 
 [Results](Review/Offline-0.6.81.txt) · [Rail platform](Screenshots/M13-Rail81.jpg)

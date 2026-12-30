@@ -599,3 +599,9 @@ Use a city copy. This package retains layout 31 and requires live validation und
 [Offline report](Review/Offline-0.6.81.txt) · [Release checks](Milestones.md#0681-offline-checkpoints) · [Rail platform](Screenshots/M13-Rail81.jpg)
 
 Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
+
+## Work after 0.6.81
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M18 | Watch the assembly and paint cranes pause when work backs up. Check both faces of the floor signs for current stock and the count expected at daily close. | [Factory floor](Screenshots/M18-Assembly.jpg). [Paint resumes](Screenshots/M18-Finish.jpg). Verified 24,000 shifts, 12,450 crane samples, two-sided sign clearance and one payment after a 787 test flight. | Development after 0.6.81. Live verification pending under M14. |
