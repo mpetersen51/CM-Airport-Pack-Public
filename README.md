@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,864 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,866 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -32,6 +32,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.71.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 ### In development after 0.6.71
+
+- [Follow a passenger up the shuttle stairs](Screenshots/M17-ShuttleUp.jpg) · Ticketed riders take the covered stairs to their reserved doors. Find rider follows the passenger on both decks and through the train doors. Departing riders use a separate lane to get back to the street.
 
 - [Walk both ends of the airport shuttle](Screenshots/M11-ShuttleStairs.jpg) · Select Walk platform A or Walk platform B on the 160 m airport shuttle. A ground crossing joins the two covered stairways at each end. Handrails and glass flank each flight.
 

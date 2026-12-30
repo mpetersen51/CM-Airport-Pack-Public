@@ -26,6 +26,16 @@ Offline exterior view of the mirrored entrances at platform B. The three flights
 
 ![Walk both ends of the airport shuttle](M11-ShuttleStairs.jpg)
 
+## M17 · Follow a passenger up the shuttle stairs
+
+Offline replay using the exported station and traveler stand-ins. Five riders split across both sides of platform A. Three are visible on this stairway.
+
+![Follow a passenger up the shuttle stairs](M17-ShuttleUp.jpg)
+
+Two passengers descend the outer lane after leaving the train at platform B. These are ticket positions from the same offline replay.
+
+![Returning to the street](M17-ShuttleDown.jpg)
+
 ## M13 · Airport Pack 0.6.69
 
 Offline replay of passengers boarding a standalone shuttle. The train and platform come from the packaged assembly. The passengers are stand-ins for the in-game models.
