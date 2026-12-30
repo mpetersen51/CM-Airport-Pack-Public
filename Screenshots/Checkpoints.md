@@ -2,6 +2,14 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M10 · Inside the shop
+
+The terminal shopper walks through the open centre aisle to the counter before payment. These offline renders use the recorded stop and direction, with stand-ins for the customer and clerk.
+
+![Coffee counter with traveler and rolling case](M10-CoffeeCounter.jpg)
+
+![Traveler inside Coach at the checkout](M10-RetailCounter.jpg)
+
 ## M03 · Final steps at a rotated storefront
 
 The offline replay samples a ticket holder 2.85 m from the stop, then facing the counter at the entrance. A stand-in traveler shows the sampled positions and directions.
