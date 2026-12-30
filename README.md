@@ -31,6 +31,18 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 
 *Airport Pack 0.6.0 in Citystate Metropolis. The departures hall connects to international arrivals, security, two boarding piers and a raised drop-off road. [Browse in-game screenshots](Screenshots/README.md).*
 
+## Airport Pack 0.6.49 · Offline test build
+
+[Offline results](Review/Offline-0.6.49.txt) · [Milestones and remaining checks](Milestones.md) · [Public photo collection](https://github.com/mpetersen51/CM-Airport-Pack-Public/tree/main/Photos)
+
+**Add stops to an existing line.** Open **Transit**, choose **Manage links** and select a subway. For a sky tram, use **Surface view**. Choose **Add stop** and click on the existing track near another terminal. The train serves active stops in both directions. Keep 48 m between platforms. Use **Stop** to cycle the platforms and **Locate** to find one. [See placement and removal controls](#connect-terminals).
+
+**See where arrivals are booked.** At a CM door crossing or a curb transfer, the terminal first looks for a passenger flight accepting bookings. It favors working services over holds, repairs and full flights. If every service has to wait, the ticket stays in the queue. A temporary delay leaves existing tickets and bags together. Closing a service triggers reassignment within the district.
+
+**Follow the announcement.** During a boarding, gate change or delay call, the flight information screens show the flight, destination, gate and message in the header. The five timetable rows keep cycling. Choose **Boards and PA** in the district contract controls for English, French, Spanish or Dutch. The airline call uses English. Additional spoken translations use phonetic approximations.
+
+Use a copy of your city. Layout v28 and concessions v3 are unchanged. Older builds may ignore intermediate platforms. CM stayed closed during testing.
+
 ## Airport Pack 0.6.48 · Offline test build
 
 [Offline results](Review/Offline-0.6.48.txt) · [Checks by milestone](Milestones.md#verification-record) · [Floor plans](FloorAtlas.svg)
