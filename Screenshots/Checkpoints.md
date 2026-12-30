@@ -20,6 +20,12 @@ Offline view from the second reload of the 0.6.66 fixture. The ramp scanner and 
 
 ![Reloading a 0.6.66 airport](M13-Writer66.jpg)
 
+## M17 · Independent tram and subway doors
+
+Offline render of the second ticket crossing its assigned tram door. The passenger at the farther door keeps the reservation for the next departure. The figure and case are stand-ins from the terminal art set.
+
+![Independent tram and subway doors](M17-Ready.jpg)
+
 ## M13 · Airport Pack 0.6.66
 
 The offline replay shows the other end of the sky tram during boarding. The eight ticketed riders occupy four doorways on each side. This render uses stand-in passenger models. The archive checks include the packed timing code, geometry, announcements and luggage sounds.
