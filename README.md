@@ -1,4 +1,4 @@
-# Airport Pack for Citystate Metropolis
+# Airport Pack
 
 **[Browse all 1,706 images](Photos/README.md)** · [328 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
@@ -17,7 +17,7 @@ This public showcase contains images, guides and test reports only. The release 
 
 ## Airport guide and release notes
 
-**[Browse all 181 terminal images on GitHub](Review/Terminal-Architecture-32/README.md)** · [64 storefronts](Review/Terminal-Architecture-32/Shops.md) · [12 close-ups](Review/Terminal-Architecture-32/Details.md) · [9 concept boards](Review/Terminal-Architecture-32/Concepts.md)
+**[Browse all 181 terminal images on GitHub](Review/Terminal-Architecture-32/README.md)** · [64 storefronts](Review/Terminal-Architecture-32/Shops.md) · [12 close-ups](Review/Terminal-Architecture-32/Details.md) · [9 concept boards](Review/Terminal-Architecture-32/Concepts.md) · [About TROA INC](#about-troa-inc)
 
 [![Indianapolis departures hall](Review/Terminal-Architecture-32/main_ind-inside.jpg)](Review/Terminal-Architecture-32/README.md)
 
@@ -678,10 +678,10 @@ The **Airport Pack** tab uses the existing road designer. The left column groups
 |---|---:|---|---:|
 | [Airports](Gallery.md#airports) | 3 | [Connections](Gallery.md#connections) | 30 |
 | [Runways](Gallery.md#runways) | 18 | [TSA & Border](Gallery.md#tsa--border) | 13 |
-| [Terminals](Gallery.md#terminals) | 24 | [Support](Gallery.md#support) | 19 |
+| [Terminals](Gallery.md#terminals) | 58 | [Support](Gallery.md#support) | 31 |
 | [Gates](Gallery.md#gates) | 15 | [Ramp](Gallery.md#ramp) | 41 |
-| [Airfield](Gallery.md#airfield) | 20 | [Aircraft](Gallery.md#aircraft) | 52 |
-| [Expansion](Gallery.md#expansion) | 8 | [Special flights](Gallery.md#special-flights) | 11 |
+| [Airfield](Gallery.md#airfield) | 43 | [Aircraft](Gallery.md#aircraft) | 54 |
+| [Expansion](Gallery.md#expansion) | 8 | [Special flights](Gallery.md#special-flights) | 14 |
 
 Choose any section of the [visual catalog](Gallery.md) to see its designs, operating effects and available upgrades.
 
@@ -804,3 +804,15 @@ Use **Runway flight** in the runway’s building controls to cycle aircraft by r
 
 ![Regional aircraft](Screenshots/BusinessRamp.jpg)
 ![Runway approach](Screenshots/Approach.jpg)
+
+## Copyright & Permissions
+
+**© 2026 Icey. All rights reserved.**
+
+Please share the [Airport Pack showcase](https://github.com/mpetersen51/CM-Airport-Pack-Public). Do not redistribute, re-upload, repackage or distribute modified versions of my original code, models, textures or artwork without my prior written permission. Third-party materials remain subject to their own licenses.
+
+## About TROA INC
+
+The Realms of Asgard, Inc. (TROA INC) is a mental health organization and gaming community. I started TROA in 2016, and we became a nonprofit in 2024. Our work focuses on suicide prevention, peer support, mental health advocacy and support for veterans. Learn more about me and our mission to **#StopTheStigma**.
+
+[TheRealmsOfAsgard.com](https://therealmsofasgard.com)  •  [Join our Discord](https://discord.gg/troainc)

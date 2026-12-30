@@ -21,7 +21,7 @@ The [0.6.54 checkpoint log](Progress.md) lists the latest work and remaining sco
 | M11 | Construction, interiors and environmental polish | M03, M04 | Offline scenarios passed in 0.6.54. See scope below and M14 |
 | M12 | Operational disruptions and emergency response | M06, M07, M09 | Offline scenarios passed in 0.6.54. Live checks under M14 |
 | M13 | Performance, compatibility and release checks | M01–M12 | Offline suite passed in 0.6.54. Live dependencies remain under M14 |
-| M14 | Live validation and release decision | M13, approval to run CM | Two-terminal walkthrough started. Full validation pending |
+| M14 | Live validation and release decision | M13, approval to run CM | Two-terminal startup observed. Populated-city and packaged-build checks pending |
 | M15 | Terminal architecture and passenger amenities | M04, M11 | Offline scenarios passed in 0.6.54. See scope below and M14 |
 | M16 | Weather, aircraft systems and airfield construction | M06, M07 | Offline scenarios passed in 0.6.54. See scope below and M14 |
 | M17 | Ground access, parking and transit networks | M09, M10 | Offline scenarios passed in 0.6.54. See scope below and M14 |
@@ -29,6 +29,29 @@ The [0.6.54 checkpoint log](Progress.md) lists the latest work and remaining sco
 | M19 | Sound, staff, retail activity and flight information | M05, M11 | Offline scenarios passed in 0.6.54. See scope below and M14 |
 
 M13 and M14 apply across the pack, including M15–M19. Dependencies describe the checks needed for completion. Implementation can proceed across the workstreams together.
+
+## Beta readiness for 0.6.54
+
+**Recommended for a closed test with disposable saves. Public beta pending M14.** The regular package passed offline verification. The live check used a separate 0.6.53 walkthrough with the runway fix. Its startup log confirms connections and scheduled services. It provides no evidence of a completed flight or a native passenger purchase.
+
+Use a new city or a copy of a populated city. Keep the original untouched. Releases before 0.6.50 cannot read layout v29. Record the build, active mods, layout, steps and game log with each failure.
+
+| Check before public beta | Required live result |
+| --- | --- |
+| Regular installation and persistence · M08, M13, M14 | Start the regular package, build a connected airport, save after placement, exit and reload. Check the layout, shop totals, queues and ticket assignments. Repeat after an edit. |
+| Real passengers and staff · M01–M05, M09, M17 | In a populated city, follow a CM resident from sidewalk or curb through check-in, screening and gate to takeoff. Check employee access, transit and a missed connection. Record native counts separately from simulated traffic. |
+| Flights and bags · M06–M07, M12, M16, M18 | Observe two aircraft sharing a runway through arrival, unloading, boarding and departure. Match bags to the right aircraft, check a disruption and recovery and dispatch a specialist service alongside public flights. |
+| Retail and budget · M10 | Trace one purchase on each concourse level and one in a terminal. Compare the daily concession fees with the retail line and the net airport entry in the city budget. Reload to rule out duplicate credits. |
+| Walkthrough and performance · M04, M11, M13, M15, M19 | Ride both ways, check the sky tunnel, lighting, sound isolation, rotating previews and vegetation. Compare frame times and memory at the same busy gates with the pack alone and with other mods. |
+
+Keep the public showcase limited to images, guides and reports. This checklist records a recommendation, without distributing a beta build.
+
+## Work after 0.6.54
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M14 | Start the walkthrough ledgers together after construction and record beta checks | Release, walkthrough build and offline suite passed. An early empty settlement reproduced zero same-day sales. The IND and SYD simulation had 2,682 exits, 201 upper, 723 lower and 202 terminal purchases. Receipts matched tills and 3,853 in fees posted once | Confirm the cause and city budget on a live run. The previous session shut down after a pre-construction autosave. The regular package is unchanged |
+| M13 | Prepare the private Airport Pack Workshop listing and TROA INC credits | Verified the 0.6.54 archive and staged its regular DLL and artwork with updated listing text. Five payload hashes, 12 gallery images, 29 local preview links, matching credits and overwrite protection passed | Local preparation only. No Steam submission or live test of the regular package |
 
 ## 0.6.54 offline checkpoints
 
@@ -701,7 +724,7 @@ For each program test a working airport, remove a required asset, restore servic
 | M11 | Panel rows check joins and undo on both floors. Tenant moves exercise 55 unit pairs per hub. Placement, walking and hub tests cover headings, fitted floors and entrances. | Check cursor alignment, undo and vegetation at the perimeter of a rotated build. |
 | M12 | Recovery and inspection tests check closure, delay and return to service. | Confirm the timing of physical responders, tow vehicles and diverted aircraft. |
 | M13 | Save compatibility, stress tests and archive audit cover the published build. | Measure frame times and GPU memory with and without other mods. |
-| M14 | Deferred by request. This row records no live result. | Requires permission to open CM in an isolated city. |
+| M14 | The corrected 0.6.53 walkthrough reached IND check-in. A startup autosave preceded construction, so it provides no evidence of airport persistence. | Run the regular 0.6.54 package in a populated test city. See the beta checklist above. |
 | M15 | Hub tests and staffed desks check the [32 floor plans](FloorAtlas.svg), two claim levels and staffed approaches. | Check visual clearances at the lift, security arches and claim desks. The hubs use scaled layouts and share structural modules. |
 | M16 | Controls and service tests cover mechanical motion and winter holds. | Check smoke, spray, moving surfaces and wheel contact with the runway under changing weather. |
 | M17 | Through trains, service tests and traffic replay cover transfer capacity, paid parking and arrival delays. | Compare curb bookings to actual CM vehicles and sidewalk transfers. |
