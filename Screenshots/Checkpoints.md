@@ -29,3 +29,13 @@ The compact rescue bay takes the first call. The shutter opens before the green 
 The next call goes to the larger base while the nearest crew is busy. Look for the green lights either side of bay 02. These Blender views use the dispatch test’s vehicle positions and shutter heights. Each station animates one truck on its apron. Travel to the incident is simulated.
 
 ![Active bay 02 at the airport crash response base](M12-Response.jpg)
+
+## M18 · Tracking freight
+
+The test saved after FX417 departed, then reloaded before daily close. The register assigned load **2.03-01** to that flight once. All 68 parcels in this load travel together. The other rows show freight still waiting for a departure.
+
+![Sample parcel register showing the first package on flight FX417](M18-Register.png)
+
+The offline view below uses the pack’s roller beds and parcel meshes. Boxes on screen represent district activity. The parcel register holds the individual numbers.
+
+![Two conveyor lanes with labeled parcels passing under the scanners](M18-Sorter.jpg)

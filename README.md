@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,754 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,756 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -52,6 +52,8 @@ Open **Operations → District office → Contracts & boarding** and select **Ca
 Each open Express hub sorts four batches per day. The depot sorts six, the logistics hub twelve and the 747 position three. The ramp handles four per ULD unit, five per lift and six per baggage train. Extra copies count. For example, two Express hubs and one lift can sort eight batches but send only five, even with eight eligible departures. The contract pays for up to twelve dispatched batches per day. Check **Sort**, **Ramp** and **Flights** to find the bottleneck.
 
 Temporary closures pause the contract when a required facility is unavailable. Waiting and sorted batches carry over. Changing carriers or contracts resets the queue. The belts illustrate district activity. Individual parcel labels are decorative.
+
+In the [development build](Screenshots/Checkpoints.md), open **District office → Contracts → Cargo → Parcel register** and select a load. In district 7, for example, parcel **2.03-01-001** belongs to the first load accepted on day 3 of month 2. Use **Next parcel** to inspect the rest of that load. At daily close, the oldest sorted loads are matched to completed contract departures in order. The register shows the waiting and sorted queues plus the latest day’s shipments. Older loads with no intake record are marked **Legacy**.
 
 *Airport Pack 0.6.0 in Citystate Metropolis. The departures hall connects to international arrivals, security, two boarding piers and a raised drop-off road. [Browse in-game screenshots](Screenshots/README.md).*
 
