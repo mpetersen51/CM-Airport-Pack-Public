@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M19 · A stop for coffee
+
+A passenger pulls a checked case to the lower concourse before bag drop. This offline render uses the shop and suitcase meshes at the sampled walking position, with a stand-in traveler and recreated sign lettering. The sound test checks the same route in four orientations by lift and by escalator.
+
+![Traveler approaching the lower concourse coffee shop with a rolling suitcase](M19-UndergroundCase.jpg)
+
 ## M07 · Indianapolis check-in
 
 A traveler with ticket 13 approaches the check-in island with a four-wheel case. The same case appears on the scale with a simulated weight of 18.4 kg. The display returns to zero as the conveyor takes the bag. The traveler and agent are stand-ins.
