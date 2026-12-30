@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M17 · From the Sky tram to street level
+
+Four passengers head for the stairs on this side of the train. Four more use the opposite platform. The replay follows all eight tickets through 48 steps each and into the receiving hall. This view uses their simulated positions after the train has left. The walk between the foot of the stairs and the hall is timed separately.
+
+![Sky tram passengers leaving the platform and descending the station stairs](M17-Descent.jpg)
+
 ## M08 · Destination closed while the tram is moving
 
 The replay closes the first destination after departure. The train passes the closed stop at 150 m with the doors shut. The same passenger steps onto the platform for Sydney T1 at 300 m and retains the original ticket and coffee receipt. This render uses the exit position measured during the replay.
