@@ -570,3 +570,9 @@ Use a city copy. This package retains layout 31 and requires live validation und
 [Offline report](Review/Offline-0.6.79.txt) · [Release checks](Milestones.md#0679-offline-checkpoints) · [Deck view](Screenshots/M13-Deck79.jpg)
 
 Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
+
+## Work after 0.6.79
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M17 | Cars in surface lots and underground garages now follow modeled parking stays, staff use and timed pickups. A continuing ticket keeps its bay when other guests check out. | [Parking turnover](Screenshots/M17-FullLot.jpg). [After four days](Screenshots/M17-DeparturesLot.jpg). All 665 vehicle positions across 16 designs, seven checkout cycles, a full roster reload, zone changes, closures, 1,269 pickups and 50,000 unchanged updates passed. Daily staff and curb assignments refresh at settlement. | Development after 0.6.79. Live verification pending under M14. |

@@ -138,6 +138,14 @@ Offline IND replay during the D4 unload. The sign counts the three matching case
 
 ![Reclaim delivery](M08-Handoff.jpg)
 
+## M17 · Parking turnover
+
+Offline comparison at the Rental car row. The same view shows six remaining bookings on day five after nine checkouts. The row has 15 modeled spaces. Some painted spaces are decorative. These are the pack’s vehicle meshes. CM controls native traffic and can supply car models in game.
+
+![All 15 modeled spaces occupied](M17-FullLot.jpg)
+
+![Six continuing bookings](M17-DeparturesLot.jpg)
+
 ## M13 · Deck view
 
 Offline overview of the ten stairs, raised platform and both viewing scopes. The traveler uses the terminal model extracted from 0.6.79 at the replayed stop. The deck comes from the fixture test on a staged apron.

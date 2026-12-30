@@ -263,6 +263,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M08 | During a partial delivery, the carousel sign counts visible bags for that stand and tells travelers more are coming. Both faces keep the trim clear of the text. | [Reclaim delivery](Screenshots/M08-Handoff.jpg). Both floors and 13 stands passed 50,000 rotating updates and 50,000 steady updates with zero measured allocations after warmup. The count clears after delivery. | Included in 0.6.79. Live verification pending under M14. |
 | M13 | Verify private package 0.6.79 and its five new images. | [Deck view](Screenshots/M13-Deck79.jpg). Compare the archived models with the offline fixture and replay releases 0.6.30 through 0.6.78. See the [report](Review/Offline-0.6.79.txt). | Live checks pending under M14. |
 
+## Work after 0.6.79
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M17 | Cars in surface lots and underground garages now follow modeled parking stays, staff use and timed pickups. A continuing ticket keeps its bay when other guests check out. | [Parking turnover](Screenshots/M17-FullLot.jpg). [After four days](Screenshots/M17-DeparturesLot.jpg). All 665 vehicle positions across 16 designs, seven checkout cycles, a full roster reload, zone changes, closures, 1,269 pickups and 50,000 unchanged updates passed. Daily staff and curb assignments refresh at settlement. | Development after 0.6.79. Live verification pending under M14. |
+
 ## 0.6.79 offline checkpoints
 
 [Results](Review/Offline-0.6.79.txt) · [Deck view](Screenshots/M13-Deck79.jpg)
