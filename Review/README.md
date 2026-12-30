@@ -4,6 +4,7 @@
 
 Each report records the tests run on that build. Package checksums identify the tested builds. The public collection contains documentation and images only. CM gameplay verification is tracked separately under M14.
 
+- [Airport Pack 0.6.70](Offline-0.6.70.txt)
 - [Airport Pack 0.6.69](Offline-0.6.69.txt)
 - [Airport Pack 0.6.68](Offline-0.6.68.txt)
 - [Airport Pack 0.6.67](Offline-0.6.67.txt)

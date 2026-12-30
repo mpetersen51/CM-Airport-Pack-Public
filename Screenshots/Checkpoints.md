@@ -8,6 +8,12 @@ Offline replay of passengers boarding a standalone shuttle. The train and platfo
 
 ![Boarding the shuttle](M13-Platform69.jpg)
 
+## M09 · Perth check-in after two reloads
+
+The offline replay followed a passenger from the Indianapolis entrance to Perth by Sky tram. The same traveler reached the desk after two reloads with an 18.4 kg bag. This render uses the Perth terminal model and a stand-in passenger.
+
+![Perth check-in after two reloads](M09-Origin.jpg)
+
 ## M16 · Placed aircraft liveries
 
 Offline render of two A320s from the same reloaded layout. The near aircraft carries Pacific paint and AP-0157A. The far aircraft carries Cardinal paint and AP-9999A. The labels use the model attachment points and a substitute font.

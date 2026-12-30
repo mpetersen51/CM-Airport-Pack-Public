@@ -1,12 +1,12 @@
 # Airport Pack
 
-**[Browse all 1,853 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,854 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
 Build from a local flying club to an international hub. Explore 32 main terminals, tour the shops and compare aircraft on the ramp. The galleries distinguish staged game scenes, offline model renders and early design studies.
 
-[Latest offline previews](Screenshots/Checkpoints.md) · [0.6.69 report](Review/Offline-0.6.69.txt)
+[Latest offline previews](Screenshots/Checkpoints.md) · [0.6.70 report](Review/Offline-0.6.70.txt)
 
 | Explore | Guides |
 | --- | --- |
@@ -29,7 +29,15 @@ With no construction tool active, click the aircraft itself to see its flight st
 
 Build an airport in **Citystate Metropolis**, from a flying club with a single runway to a hub with widebody gates and international arrivals. Open **Roads → Airport Pack** and choose from **262 modules**, **68 aircraft** and **three complete layouts**. Add a hall, extend a concourse or attach another gate as your city grows.
 
-**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.69.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.70.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+
+### Private test build 0.6.70
+
+**Use a copy of your city.** This build writes layout format 31. Earlier versions cannot open these saves. The test ran offline. Live acceptance is pending under M14.
+
+A CM passenger keeps the same ticket on screen through a rebooking. When a trip leaves the current flight list, the panel labels it separately and excludes it from the count. Transfers now retain their original terminal through save and reload. Earlier saves can only show the hall they recorded.
+
+[Perth check-in after two reloads](Screenshots/M09-Origin.jpg) · [Offline checks](Review/Offline-0.6.70.txt) · [Test plan](Milestones.md#outstanding-work)
 
 ### Private test build 0.6.69
 

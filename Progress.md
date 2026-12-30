@@ -426,3 +426,15 @@ Use a copy of a city. Format 30 saves incomplete baggage deliveries. Builds thro
 [Offline report](Review/Offline-0.6.69.txt) · [Release checks](Milestones.md#0669-offline-checkpoints) · [Shuttle photo](Screenshots/M13-Platform69.jpg)
 
 Layout format 30 is unchanged from 0.6.68. M14 needs live verification before public beta.
+
+## Work after 0.6.69
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M09 | CM passengers keep their original entrance after transfers and reloads. A ticket stays selected when it moves off a flight list. An expired ticket prompts a new selection. | [Perth check-in after two reloads](Screenshots/M09-Origin.jpg). Nine tickets entered from two halls in both Sky tram and subway replays. Checked rebooking, removed and replaced terminals, invalid origins and reused CM agent slots. | Use a separate save. Layout 31 requires 0.6.70 or later. Earlier saves cannot recover missing entry history. Live checks remain under M14. |
+
+## 0.6.70 test package
+
+[Offline report](Review/Offline-0.6.70.txt) · [Release checks](Milestones.md#0670-offline-checkpoints) · [Perth check-in](Screenshots/M09-Origin.jpg)
+
+Use a separate city save. New layout 31 retains the original entrance for transferred passengers. Earlier builds cannot open these saves. M14 needs live verification before public beta.
