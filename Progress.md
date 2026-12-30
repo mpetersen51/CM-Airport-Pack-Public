@@ -555,3 +555,9 @@ Use a city copy. This package retains layout 31 and requires live validation und
 [Offline report](Review/Offline-0.6.78.txt) · [Release checks](Milestones.md#0678-offline-checkpoints) · [Play corner](Screenshots/M13-Play78.jpg)
 
 Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
+
+## Work after 0.6.78
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M15 | Place an observation deck facing the airfield in Arrange floor. Choose Walk inside, climb the steps and press E by either scope. Drag or use the arrows to aim. W and S change zoom from 2× to 10×. Click a scheduled aircraft for its registration, route and status. E returns to your standing position. | [Observation deck scopes](Screenshots/M15-Scopes.jpg). [4× view](Screenshots/M15-Spotting.jpg). Tested both lenses on each side of security in four rotations, 16 deck walks, 160 tread heights, glass stops and zoom limits at four update rates. Live flight selection and exterior visibility still need CM. | Development after 0.6.78. Live verification pending under M14. |

@@ -254,6 +254,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M15 | Tracked passengers can stop at a chapel, nursing pod, pet relief area, play corner or first-class suite. Their ticket shows the visit, and they return to the same side of security. | [Inside the quiet chapel](Screenshots/M15-Chapel.jpg). [First-class suite](Screenshots/M15-Suite.jpg). 40 round trips across five rooms, four orientations and both sides of TSA. Checked 99,744 positions, competing tickets, room removal and reload at the aisle. No sale is recorded. | Included in 0.6.78. Live verification pending under M14. |
 | M13 | Package the 0.6.78 amenity visits and keep visitors and rolling cases level with raised mats | [Play corner](Screenshots/M13-Play78.jpg). Checked the three floor heights during 40 trips and matched five packaged files, 48 earlier releases across 15 layouts and 117 preview hashes. | Live checks pending under M14. |
 
+## Work after 0.6.78
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M15 | Place an observation deck facing the airfield in Arrange floor. Choose Walk inside, climb the steps and press E by either scope. Drag or use the arrows to aim. W and S change zoom from 2× to 10×. Click a scheduled aircraft for its registration, route and status. E returns to your standing position. | [Observation deck scopes](Screenshots/M15-Scopes.jpg). [4× view](Screenshots/M15-Spotting.jpg). Tested both lenses on each side of security in four rotations, 16 deck walks, 160 tread heights, glass stops and zoom limits at four update rates. Live flight selection and exterior visibility still need CM. | Development after 0.6.78. Live verification pending under M14. |
+
 ## 0.6.78 offline checkpoints
 
 [Results](Review/Offline-0.6.78.txt) · [Play corner](Screenshots/M13-Play78.jpg)
