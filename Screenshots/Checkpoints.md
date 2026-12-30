@@ -2,6 +2,22 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M08 · From stand D4 to domestic reclaim
+
+The domestic terminal test follows twelve checked bags on an A320. The renders use the terminal geometry, moving slats and case positions from the offline test. Travelers are omitted so the belt stays in view. The counts cover the whole loop, including the far side behind the sign.
+
+At 20 seconds, all twelve bags are on the return cart.
+
+![Belt 01 before the cart arrives](M08-Waiting.jpg)
+
+At 23.5 seconds, six tags have reached the belt. The first cases round the bend.
+
+![First suitcase tags released on the right side of the carousel](M08-FirstSix.jpg)
+
+At 24 seconds all twelve have been delivered. On a dedicated service road, the cart has to reach the depot before its bags appear.
+
+![Belt 01 from the opposite corner after delivery](M08-Delivered.jpg)
+
 ## M07 · One baggage train, three loads
 
 These offline renders isolate an A320 turnaround at stand A2. The same cart is shown at 6, 14 and 18 seconds on its service clock. The first two trailers hold ten cases each and the last holds four.
