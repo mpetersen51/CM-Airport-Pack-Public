@@ -438,3 +438,9 @@ Layout format 30 is unchanged from 0.6.68. M14 needs live verification before pu
 [Offline report](Review/Offline-0.6.70.txt) · [Release checks](Milestones.md#0670-offline-checkpoints) · [Perth check-in](Screenshots/M09-Origin.jpg)
 
 Use a separate city save. New layout 31 retains the original entrance for transferred passengers. Earlier builds cannot open these saves. M14 needs live verification before public beta.
+
+## Work after 0.6.70
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M05 | When a ticket expires, the passenger panel keeps its number and clears the flight, bag and purchase details. Choose a queue, Previous or Next to inspect another ticket. Arrivals show inbound service and the transfer itinerary includes reclaim. | [Keep the selected receipt at day change](Screenshots/M05-Receipt.jpg). Tracked P000020 from belt 01 to exit, expiry, an empty day and service restart. Verified 5,000 idle frames and explicit reselection. | Development after 0.6.70. Live verification pending under M14. |

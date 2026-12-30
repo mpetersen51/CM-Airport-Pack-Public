@@ -185,6 +185,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | --- | --- | --- | --- |
 | M09 | CM passengers keep their original entrance after transfers and reloads. A ticket stays selected when it moves off a flight list. An expired ticket prompts a new selection. | [Perth check-in after two reloads](Screenshots/M09-Origin.jpg). Nine tickets entered from two halls in both Sky tram and subway replays. Checked rebooking, removed and replaced terminals, invalid origins and reused CM agent slots. | Use a separate save. Layout 31 requires 0.6.70 or later. Earlier saves cannot recover missing entry history. Live checks remain under M14. |
 
+## Work after 0.6.70
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M05 | When a ticket expires, the passenger panel keeps its number and clears the flight, bag and purchase details. Choose a queue, Previous or Next to inspect another ticket. Arrivals show inbound service and the transfer itinerary includes reclaim. | [Keep the selected receipt at day change](Screenshots/M05-Receipt.jpg). Tracked P000020 from belt 01 to exit, expiry, an empty day and service restart. Verified 5,000 idle frames and explicit reselection. | Development after 0.6.70. Live verification pending under M14. |
+
 ## 0.6.70 offline checkpoints
 
 [Results](Review/Offline-0.6.70.txt) · [Perth check-in](Screenshots/M09-Origin.jpg)

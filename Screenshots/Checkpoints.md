@@ -8,6 +8,12 @@ Offline replay of passengers boarding a standalone shuttle. The train and platfo
 
 ![Boarding the shuttle](M13-Platform69.jpg)
 
+## M05 · Keep the selected receipt at day change
+
+Perth belt 01 serving stand P7 in the offline ticket replay. The selected ticket has a checked case on this belt before the day changes.
+
+![Keep the selected receipt at day change](M05-Receipt.jpg)
+
 ## M09 · Perth check-in after two reloads
 
 The offline replay followed a passenger from the Indianapolis entrance to Perth by Sky tram. The same traveler reached the desk after two reloads with an 18.4 kg bag. This render uses the Perth terminal model and a stand-in passenger.
