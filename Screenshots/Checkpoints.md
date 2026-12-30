@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M17 · Inside the tram between stops
+
+Eight ticketed passengers are aboard at the twelve-second mark. This view looks down one car, with the doors closed. The offline replay checks that each traveler keeps the same model through boarding, the ride and the exit. The smaller figures stand in for child models.
+
+![View from the end of the tram past the closed doors and blue seats](M17-Onboard.jpg)
+
 ## M13 · Returning to the same checkout after two reloads
 
 The first save records the passenger at the shop entrance. After payment, a second save includes the purchase and a single pending order. This offline view uses the restored ticket position in the rotated Rolex shop. Stand-ins represent the traveler and clerk.

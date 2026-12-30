@@ -361,3 +361,9 @@ Each entry describes the work verified at that checkpoint. Partial milestones st
 | M03 | Finish passenger approaches without backtracking | 2,420 final steps across 32 hubs. Removed 1,032 reversals and 96 duplicate endpoints. Checked exact kiosk clearance and facing at a rotated shop. [Approach](Screenshots/M03-ShopApproach.jpg) · [Turn](Screenshots/M03-ShopTurn.jpg) | Offline replay with a stand-in actor. M14 live checks pending. |
 | M10 | Walk from the terminal shop entrance to the checkout | 320 visits at 64 vendors, 4,672 storefront probes, counter-only payment and one receipt per visit. Gallery stair, lift and dining returns in the offline suite. [Starbucks](Screenshots/M10-CoffeeCounter.jpg) · [Coach](Screenshots/M10-RetailCounter.jpg) | Development after 0.6.63. M14 live checks pending. |
 | M13 | Verify Airport Pack 0.6.64 with checkout and freight saves | [Offline results](Review/Offline-0.6.64.txt) · [After the second checkout reload](Screenshots/M13-CounterReload.jpg). 34 writers, 13 layouts, 640 checkout reloads, 72 timed runs and 51 distinct previews. | The transfer benchmark ran slower in both batches. M14 still needs live timing, city and installation checks. |
+
+## Work after 0.6.64
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M17 | Tram and subway passenger models keep their car-local position and heading until either changes. | [Cabin](Screenshots/M17-Onboard.jpg). The replay at 15, 30, 60 and 144 Hz verified 46,712 poses and 64 doorway transitions. Transform writes fell from 93,456 to 21,998. Tests include delayed models, hiding and reusing slots for new tickets. | Development after 0.6.64. M14 still needs live boarding and frame times. |
