@@ -21,7 +21,7 @@ See the [main terminal atlas](FloorAtlas.svg) for the separate 34 passenger hall
 | Connections and recheck | `recheck` | 0.11 | 27.00 × 17.25 | 686 | Connected |
 | Passport control | `passport` | 0.11 | 36.00 × 15.00 | 900 | Connected |
 | Airport hotel | `hotel` | 0.11 | 51.00 × 19.50 | 1484 | Connected |
-| Rail interchange | `train` | 0.13 | 72.00 × 19.50 | 2476 | Connected |
+| Rail interchange | `train` | 0.13 | 73.50 × 9.75 | 1157 | Connected |
 | Coach station | `bus` | 0.11 | 33.00 × 11.25 | 610 | Connected |
 | Operations center | `ops` | 0.11 | 30.00 × 23.25 | 1190 | Connected |
 | Air medical center | `med` | 0.11 | 21.00 × 20.25 | 743 | Connected |
@@ -33,7 +33,7 @@ See the [main terminal atlas](FloorAtlas.svg) for the separate 34 passenger hall
 | Widebody hangar | `heavy` | 0.13 | 100.50 × 96.00 | 16741 | Connected |
 | Twin hangars | `twins` | 0.08 | 63.00 × 28.50 | 2741 | Connected |
 | Fire station | `fire` | 0.10 | 31.50 × 24.00 | 1169 | Connected |
-| Crash response base | `fire2` | 0.10 | 57.00 × 31.50 | 2937 | Connected |
+| Crash response base | `fire2` | 0.10 | 57.00 × 31.50 | 2946 | Connected |
 | Air freight depot | `cargo` | 0.08 | 58.50 × 39.00 | 3550 | Connected |
 | Cargo logistics hub | `cargo2` | 0.08 | 105.00 × 58.50 | 10230 | Connected |
 | Bonded customs warehouse | `bonded` | 0.08 | 46.50 × 33.00 | 2329 | Connected |
@@ -86,14 +86,14 @@ See the [main terminal atlas](FloorAtlas.svg) for the separate 34 passenger hall
 | Station skywalk | `railwalk` | 5.26 | 34.50 × 3.00 | 235 | Connected |
 | Baggage reclaim wing | `pavilion` | 0.11 | 30.00 × 19.50 | 1001 | Connected |
 | Airport hotel annex | `suites` | 0.11 | 28.50 × 19.50 | 786 | Connected |
-| Rescue vehicle bay | `rescuebay` | 0.08 | 15.00 × 18.00 | 339 | Connected |
+| Rescue vehicle bay | `rescuebay` | 0.08 | 15.00 × 18.00 | 387 | Connected |
 | Ground equipment bay | `gse` | 0.08 | 25.50 × 24.00 | 788 | Connected |
 | Grand departures hall | `vault` | 5.01 | 54.00 × 22.50 | 2055 | Connected |
 | International arrivals hall | `welcome` | 5.01 | 54.00 × 22.50 | 2055 | Connected |
 | Security atrium | `screening` | 5.01 | 54.00 × 22.50 | 2055 | Connected |
 | Skybridge concourse | `spine` | 4.86 | 18.75 × 54.00 | 1739 | Connected |
 | A320 boarding pier | `a320bay` | 3.07 | 34.50 × 6.75 | 408 | Connected |
-| Elevated tram station | `tramstop` | 0.03 | 33.00 × 18.00 | 962 | Connected |
+| Elevated tram station | `tramstop` | 0.03 | 33.00 × 18.00 | 1032 | Connected |
 | Underground tram station | `metrostop` | 0.03 | 19.50 × 7.50 | 207 | Connected |
 | Pedestrian tunnel entrance | `pedstop` | 0.03 | 19.50 × 7.50 | 207 | Connected |
 | Military apron operations | `baseops` | 0.11 | 28.50 × 21.00 | 899 | Connected |

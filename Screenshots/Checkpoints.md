@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M11 · Rail interchange from the lobby
+
+Offline render from the serviced side of the lobby facing platform 2. The short stairs on the left lead past the back of the seats. The ramp reaches the boarding aisle.
+
+![Rail interchange from the lobby](M11-Rail.jpg)
+
 ## M13 · Airport Pack 0.6.69
 
 Offline replay of passengers boarding a standalone shuttle. The train and platform come from the packaged assembly. The passengers are stand-ins for the in-game models.

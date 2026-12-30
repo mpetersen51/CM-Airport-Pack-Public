@@ -92,8 +92,8 @@ The three airport sets combine the individual models below. Sizes include overha
 | Terminals | BOM  •  Mumbai Terminal 2 | 124.4 × 88.8 | 583022 |  |
 | Terminals | BKK  •  Bangkok Suvarnabhumi Main Terminal | 152.4 × 80.8 | 629030 |  |
 | Terminals | AUH  •  Abu Dhabi Zayed Terminal A | 144.4 × 112.8 | 588066 |  |
-| Terminals | Domestic Terminal • TSA | 72.0 × 48.0 | 213316 |  |
-| Terminals | International Terminal • TSA & CBP | 72.0 × 48.0 | 226904 |  |
+| Terminals | Domestic Terminal • TSA | 72.0 × 48.0 | 210972 |  |
+| Terminals | International Terminal • TSA & CBP | 72.0 × 48.0 | 224560 |  |
 | Terminals | Regional terminal | 39.2 × 21.3 | 25774 | Metropolitan terminal |
 | Terminals | Metropolitan terminal | 84.3 × 32.3 | 92844 | International terminal |
 | Terminals | International terminal | 135.3 × 45.3 | 149990 |  |
@@ -109,7 +109,7 @@ The three airport sets combine the individual models below. Sizes include overha
 | Border | Connections and recheck | 29.6 × 25.4 | 11154 |  |
 | Border | Passport control | 39.6 × 23.4 | 14874 |  |
 | Terminals | Airport hotel | 53.0 × 28.1 | 70700 |  |
-| Terminals | Rail interchange | 74.7 × 28.7 | 18246 |  |
+| Terminals | Rail interchange | 74.7 × 28.7 | 25446 |  |
 | Terminals | Coach station | 36.4 × 19.4 | 11166 |  |
 | Terminals | Operations center | 32.6 × 31.4 | 11538 |  |
 | Terminals | Air medical center | 24.6 × 28.4 | 8614 |  |

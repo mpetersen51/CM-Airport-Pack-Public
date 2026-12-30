@@ -195,6 +195,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M08 | When a hall closes during a local shuttle or Rail interchange trip, an onboard passenger can finish at the open destination, use a replacement hall or return to the origin. | [Return to an open shuttle platform](Screenshots/M08-LocalReturn.jpg). Reproduced the moving passenger reset, then passed 64 closure replays in both directions at four frame rates. Verified the cabin slot, receipt, exit and assigned service. | Included in 0.6.71. Live verification pending under M14. |
 | M13 | The 0.6.71 private package includes local ticket transfers, closure recovery, receipt rollover and frame context. Use a copy of your city. Layout format 31 is unchanged from 0.6.70. | [Indianapolis shuttle in 0.6.71](Screenshots/M13-Shuttle71.jpg). Verified 41 prior writers, 15 historical layouts, the five archive files, 1,685,684 triangles and 384 embedded announcement calls. | Included in 0.6.71. Live verification pending under M14. |
 
+## Work after 0.6.71
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M11 | Enter the Rail interchange through three sliding entrances. Walk up either ramp or take the short stairs behind the benches. Rail beds stay off limits in walking mode. | [Rail interchange from the lobby](Screenshots/M11-Rail.jpg). 48 doorway and 1,616 aisle probes on the exported mesh. Walking tests covered both directions on four ramps and four stair flights, the curb, closed doors and track edges. | Development after 0.6.71. Live verification pending under M14. |
+
 ## 0.6.71 offline checkpoints
 
 [Results](Review/Offline-0.6.71.txt) · [Shuttle at IND](Screenshots/M13-Shuttle71.jpg)

@@ -454,3 +454,9 @@ Use a separate city save. New layout 31 retains the original entrance for transf
 [Offline report](Review/Offline-0.6.71.txt) · [Release checks](Milestones.md#0671-offline-checkpoints) · [Shuttle at IND](Screenshots/M13-Shuttle71.jpg)
 
 Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
+
+## Work after 0.6.71
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M11 | Enter the Rail interchange through three sliding entrances. Walk up either ramp or take the short stairs behind the benches. Rail beds stay off limits in walking mode. | [Rail interchange from the lobby](Screenshots/M11-Rail.jpg). 48 doorway and 1,616 aisle probes on the exported mesh. Walking tests covered both directions on four ramps and four stair flights, the curb, closed doors and track edges. | Development after 0.6.71. Live verification pending under M14. |
