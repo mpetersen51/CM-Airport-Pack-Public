@@ -2,6 +2,14 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M07 · Indianapolis check-in
+
+A traveler with ticket 13 approaches the check-in island with a four-wheel case. The same case appears on the scale with a simulated weight of 18.4 kg. The display returns to zero as the conveyor takes the bag. The traveler and agent are stand-ins.
+
+![Traveler approaching the Indianapolis check-in desks with a blue suitcase](M07-Wheels.jpg)
+
+![The same case on the belt beside the 18.4 kg display](M07-Scale.jpg)
+
 ## M13 · Freight from a 0.6.64 save
 
 The second reload restores parcel 3.05-03-001 on the right-hand conveyor. The scanner and parcel use the restored register. This offline render uses the belt and box geometry from the test and Blender text for the two labels.
