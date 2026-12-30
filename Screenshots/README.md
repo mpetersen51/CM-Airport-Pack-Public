@@ -25,9 +25,23 @@ These offline Blender renders use the exported Airport Pack meshes, including th
 | [Island Twin on floats](Prop-floatplane.jpg) | 2 × 3 | Twin Otter airframe with stepped floats, trusses, rudders and ladders | [Photograph](https://commons.wikimedia.org/wiki/File:TMA_DHC-6_Twin_Otter_at_Velana_International_Airport%2C_May_2017.jpg) · [Aircraft data](https://dehavilland.com/wp-content/uploads/2025/09/DHC_Twin_Otter_GUARDIAN_Spec_Sheet_v14_DIGITAL.pdf#page=1) |
 | [Fire patrol water bomber](Prop-scooper.jpg) | 2 × 4 | CL-415-inspired stepped hull, wing floats, tail finlets and water doors | [Photograph](https://commons.wikimedia.org/wiki/File:Bombardier-415_%28cropped%29.JPG) · [Aircraft data](https://dehavilland.com/cl-415-2/) |
 
-### Freighter loading
+## Freighter loading
 
-[SkyCourier aft door](Loading-408.jpg) · [ATR 72-600F forward door](Loading-atrf.jpg)
+These offline renders show modular stand service. The 747 and 777 load behind the wing, following [Boeing’s door location drawings](https://www.boeing.com/content/dam/boeing/boeingdotcom/commercial/airports/acaps/777_8F_Brochure.pdf#page=7). The narrower jets load just behind the crew door. Door dimensions are rounded for the game models. Sill heights, some longitudinal positions and the loading equipment are approximations.
+
+| Aft main deck | Forward main deck |
+| --- | --- |
+| ![Boeing 747-8F](Loading-747.jpg) | ![Boeing 767-300F](Loading-767.jpg) |
+| [747-8F · Atlas Air](https://www.atlasair.com/wp-content/uploads/2018/01/747-8F-One-Sheet_012418.pdf#page=1) | [767-300F · UPS Air Cargo](https://aircargo.ups.com/en-US/aircraft) |
+| ![Boeing 777F](Loading-777f.jpg) | ![Airbus A330-200F](Loading-a332f.jpg) |
+| [777F · Lufthansa Cargo](https://www.lufthansa-cargo.com/en-US/web/guest/fleet-ulds/fleet/b777f) | [A330-200F · Pacific Airlift](https://www.pacificairlift.com.sg/search/sites/default/files/aircraft_download_pdf/Airbus%20A330-200F.pdf#page=1) |
+
+| Narrowbody conversions | Propeller freighters |
+| --- | --- |
+| ![Boeing 737-800BCF](Loading-738f.jpg) | ![Cessna SkyCourier](Loading-408.jpg) |
+| [737-800BCF · Atlas Air](https://www.atlasairworldwide.com/wp-content/uploads/2019/04/737-800BCF_A4OneSheet_041519.pdf#page=1) | [SkyCourier aft door](Loading-408.jpg) |
+| ![Airbus A321P2F](Loading-a321f.jpg) | ![ATR 72-600F](Loading-atrf.jpg) |
+| [A321P2F · EFW](https://www.elbeflugzeugwerke.com/fileadmin/user_upload/pdf/solutions/freighter-conversion/efw-brochure-freighter-conversion-A320-A321.pdf#page=2) | [ATR 72-600F forward door](Loading-atrf.jpg) |
 
 The door lifts with the exterior paint. The loader moves into position after the opening clears. The pallet rolls back into the hold before the truck leaves. These close-ups show the packed aircraft, hinge, pallet and loader at ten seconds of simulated gate service.
 

@@ -26,12 +26,12 @@ The three airport sets combine the individual models below. Sizes include overha
 | Aircraft | Airbus A321XLR | 44.5 × 35.9 | 31936 |  |
 | Aircraft | Boeing 737 MAX 8 | 39.5 × 36.0 | 33552 |  |
 | Aircraft | Boeing 757-200 | 47.3 × 38.1 | 34616 |  |
-| Aircraft | Boeing 767-300F | 54.9 × 47.7 | 31156 |  |
+| Aircraft | Boeing 767-300F | 54.9 × 47.7 | 33278 |  |
 | Aircraft | Airbus A330-900 | 63.7 × 64.1 | 36084 |  |
 | Aircraft | Boeing 787-9 | 62.8 × 60.2 | 36536 |  |
 | Aircraft | Boeing 777-300ER | 73.9 × 64.9 | 39036 |  |
 | Aircraft | Airbus A350-1000 | 73.8 × 64.8 | 39220 |  |
-| Aircraft | Boeing 747-8F | 76.3 × 68.5 | 58980 |  |
+| Aircraft | Boeing 747-8F | 76.3 × 68.5 | 61270 |  |
 | Aircraft | Airbus A380-800 | 72.7 × 79.8 | 61684 |  |
 | Aircraft | Diamond DA40 NG | 8.1 × 11.6 | 7373 |  |
 | Aircraft | Diamond DA62 | 9.2 × 14.6 | 8418 |  |
@@ -44,18 +44,18 @@ The three airport sets combine the individual models below. Sizes include overha
 | Aircraft | Embraer Phenom 300E | 15.9 × 16.7 | 20360 |  |
 | Aircraft | HondaJet Elite II | 13.0 × 12.5 | 19816 |  |
 | Aircraft | Embraer E190-E2 | 36.2 × 33.8 | 31456 |  |
-| Aircraft | ATR 72-600F | 27.2 × 27.1 | 14938 |  |
+| Aircraft | ATR 72-600F | 27.2 × 27.1 | 15238 |  |
 | Aircraft | Airbus A319neo | 33.8 × 35.9 | 31120 |  |
 | Aircraft | Airbus A350-900 | 66.8 × 64.8 | 36296 |  |
-| Aircraft | Boeing 777F | 63.7 × 64.9 | 33940 |  |
-| Aircraft | Airbus A321P2F | 44.5 × 35.9 | 29036 |  |
-| Aircraft | Airbus A330-200F | 58.8 × 60.4 | 31820 |  |
-| Aircraft | Boeing 737-800BCF | 39.5 × 35.9 | 30860 |  |
+| Aircraft | Boeing 777F | 63.7 × 64.9 | 36206 |  |
+| Aircraft | Airbus A321P2F | 44.5 × 35.9 | 30946 |  |
+| Aircraft | Airbus A330-200F | 58.8 × 60.4 | 34002 |  |
+| Aircraft | Boeing 737-800BCF | 39.5 × 35.9 | 32790 |  |
 | Aircraft | Boeing 787-10 | 68.3 × 60.2 | 36928 |  |
 | Aircraft | Boeing 737-900ER | 42.1 × 35.9 | 33556 |  |
 | Aircraft | Boeing 747-8 Intercontinental | 76.3 × 68.5 | 66404 |  |
 | Aircraft | Airbus BelugaXL | 63.1 × 60.4 | 35534 |  |
-| Aircraft | Cessna SkyCourier | 16.8 × 22.0 | 12124 |  |
+| Aircraft | Cessna SkyCourier | 16.8 × 22.0 | 12424 |  |
 | Aircraft | Bombardier Learjet 45 | 17.8 × 14.6 | 24556 |  |
 | Aircraft | Bombardier Learjet 75 | 17.7 × 15.5 | 24556 |  |
 | Aircraft | Concorde • British Airways | 62.1 × 25.5 | 74502 |  |
@@ -229,7 +229,7 @@ The three airport sets combine the individual models below. Sizes include overha
 | Airfield | 747-8 passenger gate | 96.0 × 120.0 | 105868 |  |
 | Airfield | A380 upper deck gate | 96.0 × 120.0 | 101328 |  |
 | Airfield | 777 long haul gate | 96.0 × 120.0 | 78536 |  |
-| Support | 747-8F freight position | 96.0 × 120.0 | 78880 |  |
+| Support | 747-8F freight position | 96.0 × 120.0 | 81170 |  |
 | Terminals | International gate gallery | 96.1 × 26.6 | 23800 |  |
 | Terminals | Terminal D  •  Widebody gates | 427.2 × 230.0 | 666382 |  |
 | Airports | Regional airfield | 480.6 × 204.5 | 164357 | City gateway |
