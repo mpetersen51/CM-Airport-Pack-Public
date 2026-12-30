@@ -2,6 +2,10 @@
 
 Generated with the built-in imagegen tool. These are design studies, separate from the mesh renders.
 
+## Airport Pack cover
+
+The [Workshop cover](Airport-Pack-cover.png) is generated artwork based on the in-game [gate pushback](../Screenshots/GateClose.jpg) and [grand terminal](../Screenshots/Grand.jpg) screenshots. It combines the gate camera angle with a wider view of the tower and terminal.
+
 ## Hub
 
 Use case: stylized-concept. Wide 16:9 photoreal architectural aerial for Airport Pack, an original modern American international airport in flat green Midwest farmland next to a river city. Golden hour in clear summer air. High angled drone view showing the WHOLE coherent layout as if zoomed in on a very detailed realistic city builder diorama. Foreground curving split level drop-off roads, garage and transit island lead to an iconic luminous glass terminal with three broad gently arched white metal vault roofs, long turquoise clerestories and orange wayfinding accents. Slender flared glass control tower to one side. Two long finger concourses with regularly spaced jet bridges, white twin engine airliners parked nose-in, deep teal tails with a diagonal amber slash, service tugs on apron. Beyond, green strips between one absolutely straight long marked runway with white dashed centerline and a separate parallel taxiway with yellow centerline and curved turnoffs. Distant skyline. Intricate shadows and runway markings, controlled rich natural colors, believable scale, clear composition. No captions, no interface, no text overlays, no real logos.
