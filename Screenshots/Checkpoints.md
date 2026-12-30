@@ -19,3 +19,13 @@ The arriving traveler steps onto the platform before the waiting group boards. B
 The offline panel preview uses the account screen’s layout and sample transactions. District 1 collected $58 in shop fees against $2,100 in other net costs. District 2 contributed $5, bringing the total city debit to $2,037.
 
 ![District accounts for the offline test](M10-Statement.png)
+
+## M12 · Emergency response
+
+The compact rescue bay takes the first call. The shutter opens before the green lights come on and the six-wheel tender moves forward. The remaining door stays shut.
+
+![Six-wheel tender at the threshold of the compact rescue bay](M12-Rescue.jpg)
+
+The next call goes to the larger base while the nearest crew is busy. Look for the green lights either side of bay 02. These Blender views use the dispatch test’s vehicle positions and shutter heights. Each station animates one truck on its apron. Travel to the incident is simulated.
+
+![Active bay 02 at the airport crash response base](M12-Response.jpg)

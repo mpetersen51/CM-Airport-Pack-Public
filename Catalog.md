@@ -141,7 +141,7 @@ The three airport sets combine the individual models below. Sizes include overha
 | Support | Widebody hangar | 101.0 × 97.0 | 57462 |  |
 | Support | Twin hangars | 63.0 × 30.0 | 5738 |  |
 | Support | Fire station | 33.5 × 25.0 | 35446 | Crash response base |
-| Support | Crash response base | 59.3 × 33.0 | 57286 |  |
+| Support | Crash response base | 59.3 × 33.0 | 57406 |  |
 | Support | Air freight depot | 59.0 × 41.0 | 8162 | Cargo logistics hub |
 | Support | Cargo logistics hub | 106.0 × 60.0 | 14258 |  |
 | Support | Bonded customs warehouse | 47.0 × 35.0 | 6402 |  |
@@ -231,7 +231,7 @@ The three airport sets combine the individual models below. Sizes include overha
 | Airfield | 777 long haul gate | 96.0 × 120.0 | 78536 |  |
 | Support | 747-8F freight position | 96.0 × 120.0 | 81170 |  |
 | Terminals | International gate gallery | 96.1 × 26.6 | 23800 |  |
-| Terminals | Terminal D  •  Widebody gates | 427.2 × 230.0 | 666382 |  |
+| Terminals | Terminal D  •  Widebody gates | 427.2 × 230.0 | 666502 |  |
 | Airports | Regional airfield | 480.6 × 204.5 | 164357 | City gateway |
 | Airports | City gateway | 960.6 × 295.4 | 595376 | International hub |
 | Airports | International hub | 1560.6 × 399.9 | 1238706 |  |
@@ -246,7 +246,7 @@ The three airport sets combine the individual models below. Sizes include overha
 | Terminals | Station skywalk | 37.0 × 5.6 | 988 |  |
 | Terminals | Baggage reclaim wing | 32.4 × 27.4 | 10686 |  |
 | Terminals | Airport hotel annex | 31.0 × 28.1 | 24648 |  |
-| Support | Rescue vehicle bay | 16.3 × 20.0 | 2586 |  |
+| Support | Rescue vehicle bay | 16.3 × 20.0 | 18522 |  |
 | Support | Ground equipment bay | 26.0 × 25.0 | 4558 |  |
 | Pavement | Apron infill 16 m | 16.0 × 16.0 | 12 |  |
 | Pavement | Apron slab 64 m | 64.0 × 64.0 | 12 |  |

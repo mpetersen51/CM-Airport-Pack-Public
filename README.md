@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,752 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,754 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -681,7 +681,7 @@ Placed staff contribute to the airport simulation. Citystate employment is handl
 
 ![Open rescue bays and aircraft maintenance hangar](Screenshots/Bays.jpg)
 
-The crash response base combines open and closed stalls with a working shutter and moving rescue truck. Slide the camera down to see the equipment racks, overhead trusses and lighting. The regional and widebody hangars have sliding doors and maintenance floors. Motion runs on a local loop for individually placed buildings. Buildings inside a combined preset retain their fixed poses.
+The crash response base combines open and closed stalls with a working shutter and moving rescue truck. Slide the camera down to see the equipment racks, overhead trusses and lighting. The regional and widebody hangars have sliding doors and maintenance floors. In 0.6.56 the individual buildings cycle on a timer. In the [development previews](Screenshots/Checkpoints.md), an emergency calls the nearest available rescue crew in the district. Aircraft on approach take priority over inspections and repairs. The smaller Rescue vehicle bay, the Crash response base and Terminal D show a green light only when the shutter is clear. One moving truck represents each station’s active crews. Its animation ends on the apron.
 
 ## Ground handling and airfield
 

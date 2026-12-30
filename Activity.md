@@ -82,7 +82,7 @@ This list covers individual placements. Distance, closures, staffing and link st
 | [Pier connector 32 m](Gallery/link.png) | Walking travellers |
 | [Twin-sided gate pier](Gallery/sat.png) | Walking travellers |
 | [Four-way gate junction](Gallery/court.png) | Walking travellers |
-| [Terminal D  •  Widebody gates](Gallery/t4.png) | Aircraft pushback, Jetway movement, Boarding queue, Stand clearance, Live flight display, Walking travellers, Staff patrol, Sliding doors, Moving bags, Beacon lights, Radar tracks, Controller rounds, Turning array, Rescue vehicle rollout, Resident animation, Service route, Local apron activity |
+| [Terminal D  •  Widebody gates](Gallery/t4.png) | Aircraft pushback, Jetway movement, Boarding queue, Stand clearance, Live flight display, Walking travellers, Staff patrol, Sliding doors, Moving bags, Beacon lights, Radar tracks, Controller rounds, Turning array, Bay clearance lights, Dispatch shutter, Rescue vehicle rollout, Resident animation, Service route, Local apron activity |
 | [Custom airport letters](Gallery/letters.png) | Fixed infrastructure |
 | [Glazed entry bay](Gallery/lobby.png) | Walking travellers, Sliding doors |
 | [Concourse bay 16 m](Gallery/mod16.png) | Walking travellers |
@@ -254,7 +254,7 @@ This list covers individual placements. Distance, closures, staffing and link st
 | [Widebody hangar](Gallery/heavy.png) | Maintenance bay reservation, Resident animation, Working bay, Maintenance towing on aligned lanes |
 | [Twin hangars](Gallery/twins.png) | Staff patrol, Opening bays, Cargo dollies, Resident animation |
 | [Fire station](Gallery/fire.png) | Rescue vehicle rollout, Resident animation |
-| [Crash response base](Gallery/fire2.png) | Rescue vehicle rollout, Resident animation, Working bay |
+| [Crash response base](Gallery/fire2.png) | Bay clearance lights, Dispatch shutter, Rescue vehicle rollout, Resident animation |
 | [Air freight depot](Gallery/cargo.png) | Staff patrol, Opening bays, Cargo dollies, Resident animation, Sorting conveyors and freight handling |
 | [Cargo logistics hub](Gallery/cargo2.png) | Staff patrol, Opening bays, Cargo dollies, Resident animation, Sorting conveyors and freight handling |
 | [Bonded customs warehouse](Gallery/bonded.png) | Staff patrol, Opening bays, Cargo dollies, Resident animation |
@@ -265,7 +265,7 @@ This list covers individual placements. Distance, closures, staffing and link st
 | [Refrigerated storage](Gallery/cold.png) | Staff patrol, Opening bays, Cargo dollies, Resident animation |
 | [Fuel farm](Gallery/fuel.png) | Staff patrol, Resident animation |
 | [747-8F freight position](Gallery/dock747.png) | Aircraft pushback, Local apron activity |
-| [Rescue vehicle bay](Gallery/rescuebay.png) | Staff patrol, Opening bays, Cargo dollies |
+| [Rescue vehicle bay](Gallery/rescuebay.png) | Staff patrol, Bay clearance lights, Dispatch shutter, Rescue vehicle rollout |
 | [Ground equipment bay](Gallery/gse.png) | Staff patrol, Opening bays, Cargo dollies, Dispatch on connected service roads |
 | [Apron fuel point](Gallery/jetfuel.png) | Staff patrol |
 | [Military apron operations](Gallery/baseops.png) | Sliding doors, Live flight display, Walking travellers, Resident animation |
