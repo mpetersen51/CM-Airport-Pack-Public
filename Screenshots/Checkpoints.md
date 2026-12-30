@@ -2,6 +2,16 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M17 · From street level to the Sky tram
+
+At 20 seconds, four ticket holders are reaching the top landing on this side of the elevated station. The other four are climbing the opposite stairs. They missed a train 6 seconds earlier.
+
+![Passengers clearing the last flight of stairs at the Sky tram station](M17-Climb.jpg)
+
+By 40 seconds, each of the eight has a waiting spot. Four more tickets are queued at the entrance off camera. In this replay the next train has room for four, and the following train takes the remaining eight. Both images use the simulated ticket positions with stand-in characters.
+
+![Eight passengers at waiting spots on both sides of the guideway](M17-Queue.jpg)
+
 ## M17 · Finding the passenger at the door
 
 The two close-ups use the ticket chosen by **Find rider** during a simulated connection. The locator uses the same platform and car positions as the moving actors. The camera angles here were chosen for the offline renders. The in-game button moves the camera once and leaves the viewing angle to you.

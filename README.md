@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,783 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,785 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -31,7 +31,11 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.59.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
-### Finding a rider in development after 0.6.59
+### Following a rider in development after 0.6.59
+
+At a Sky tram station, ticketed residents climb the stairs, turn around the glass railing and walk to the door they will use. Up to eight people can approach or wait on the two platforms. Extra travelers queue off camera at street level. If a train arrives before a traveler is ready, their ticket stays in the queue.
+
+[![Waiting on both elevated platforms, offline simulation](Screenshots/M17-Queue.jpg)](Screenshots/Checkpoints.md)
 
 Open a Sky tram or Subway line and press **Find rider**. The camera centers once on a visible rider. A CM ticket takes priority over a sample. Among riders of the same type the locator looks for someone crossing the door first. The line briefly shows the ticket number or **Sample rider** with their current activity. If the train is empty in CM only mode, the line tells you.
 
@@ -59,9 +63,9 @@ Choose **CM residents → Demand → CM only** to see only ticketed residents on
 
 [![Passengers boarding next to the stairs at an elevated station](Screenshots/M13-Sky.jpg)](Screenshots/Checkpoints.md)
 
-To try a transfer, connect a main hall with no departures to a hall with a scheduled flight in the same district. Open **CM residents → Locate passenger** to follow a ticket through an intermediate stop or a change between the Sky tram and Subway. Walking time between a hall and its platform is estimated. CM controls which residents visit the airport.
+To try a transfer, connect a main hall with no departures to a hall with a scheduled flight in the same district. Open **CM residents → Locate passenger** to follow a ticket through an intermediate stop or a change between the Sky tram and Subway. The outdoor walk between the hall and the station entrance uses estimated travel time. CM controls which residents visit the airport.
 
-At elevated stations, the stairs and glass lifts now connect the street and both platforms visually. The riders on those stairs are local animations. Residents-only mode hides them. The [offline gallery](Screenshots/Checkpoints.md) also shows the daily shop statement, parcel register and rescue dispatch.
+At elevated stations, the stairs and glass lifts now connect the street and both platforms visually. In 0.6.57, the people on the stairs were local animations. CM only mode hides the local travelers while keeping tracked residents visible on newer builds. The [offline gallery](Screenshots/Checkpoints.md) also shows the daily shop statement, parcel register and rescue dispatch.
 
 ### Boarding and Underground Creator in 0.6.56
 
