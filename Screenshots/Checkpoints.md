@@ -20,6 +20,12 @@ ALL GATES on the closed shuttle at platform B. This offline render uses the mode
 
 ![Fleet resource verification](M13-FleetAssets.jpg)
 
+## M08 · Reclaim after a service interruption
+
+Offline render of the Indianapolis layout after a partial unload and reload. The test sent only the six unfinished bags back out for delivery. Four bags are visible on the lower carousel here.
+
+![Reclaim after a service interruption](M08-Retry.jpg)
+
 ## M13 · Airport Pack 0.6.67
 
 The packaged audio check rejects a closer kitchen one floor away and keeps a nearby source on the current floor. This offline counter view uses the pack’s shop mesh and stand-in figures. The audible result still needs a live walkthrough.
