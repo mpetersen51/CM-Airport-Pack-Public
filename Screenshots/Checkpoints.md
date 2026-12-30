@@ -40,6 +40,12 @@ The same view 1.9 seconds later. All four exiting passengers have passed the thr
 
 ![A passenger in a white jacket crosses into the shuttle](M17-Enter.jpg)
 
+## M08 · Board after service returns
+
+Offline render from the recovery replay. The passenger boards at the original hall after the first train left without them.
+
+![Board after service returns](M08-Rebook.jpg)
+
 ## M13 · Airport Pack 0.6.68
 
 The IND Express opens its doors at the platform. This offline render uses the packaged car, door geometry and sign atlas with sample passengers from the standalone shuttle replay. Passenger models illustrate the simulated positions.
