@@ -293,6 +293,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | ID | Changes | Offline coverage | Remaining |
 | --- | --- | --- | --- |
 | M17 | Passengers now reserve the train side that connects both walking routes. They can switch between a lift and stairs when one approach is blocked. | [Open platform access](Screenshots/M17-ClearLift.jpg). [Stairs at arrival](Screenshots/M17-ClearStairs.jpg) and [Subway lift](Screenshots/M17-OpenLobby.jpg). Tracked 32 Sky tram and 96 subway transfers with partial closures, plus four mixed queues. Passengers wait for a usable door. A missing outdoor section still uses estimated time when no side connects both walks. | Development after 0.6.82. Live verification pending under M14. |
+| M03 | Follow the same ticket around short breaks in the ground between the terminal and station. A continuous barrier still closes the walk. | [Walking around a blocked patch](Screenshots/M03-Detour.jpg). 12 routes around pairs of obstacles, eight complete rail transfers at 15–144 Hz and rejection of closed approaches. Route building allows up to 512 additional terrain samples per walk. | Development after 0.6.82. Live verification pending under M14. |
 
 ## 0.6.82 offline checkpoints
 

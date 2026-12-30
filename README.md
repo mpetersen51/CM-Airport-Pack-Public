@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,910 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,911 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -32,6 +32,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.82.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 ### In development after 0.6.82
+
+- [Walking around a blocked patch](Screenshots/M03-Detour.jpg) · Follow the same ticket around short breaks in the ground between the terminal and station. A continuous barrier still closes the walk.
 
 - [Open platform access](Screenshots/M17-ClearLift.jpg) · Passengers now reserve the train side that connects both walking routes. They can switch between a lift and stairs when one approach is blocked.
 

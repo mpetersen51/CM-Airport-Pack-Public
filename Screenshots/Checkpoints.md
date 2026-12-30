@@ -200,6 +200,12 @@ Offline replay with one open approach. The same ticket uses the Sky tram lift at
 
 ![Open platform access](M17-ClearLift.jpg)
 
+## M03 · Walking around a blocked patch
+
+Offline replay of a rail passenger walking around a blocked area. The pool illustrates the 2.5 m test radius. The passenger position, heading and case come from the transfer simulation.
+
+![Walking around a blocked patch](M03-Detour.jpg)
+
 ## M13 · Test flight
 
 Offline render using the 0.6.82 delivery hall from the verified package and the simulated 787 inspection. The reserved flight earns its fee only after return and daily close.
