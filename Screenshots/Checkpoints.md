@@ -2,6 +2,16 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M15 · Check-in access while editing
+
+The green passenger route ends at the staffed check-in desk. The cyan outline shows the footprint. These offline views use the fixture meshes and floor editor test coordinates.
+
+![Reachable counter and bag rollers](M15-DeskClear.jpg)
+
+Moving the side wall across the passenger approach turns the preview red. The editor names the blocked entrance and keeps the wall at its old position.
+
+![Rejected partition across the passenger approach](M15-Protected.jpg)
+
 ## M13 · Freight after two reloads
 
 From the 0.6.63 DHL save replay, the second load is ready for the ramp. The first has already shipped on D0123. The offline renderer uses the post-reload parcel labels and positions. [See the file comparison across releases](../Review/Freight-Reload.md).

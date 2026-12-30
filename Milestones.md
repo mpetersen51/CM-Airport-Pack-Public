@@ -120,6 +120,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | --- | --- | --- | --- |
 | M18 | Match belt labels and scanner displays to pending parcels | FedEx, UPS, DHL and Amazon Air. 5,837 distinct pending IDs across the four carrier runs and 669,824 belt positions at 15, 30, 60 and 144 Hz. [Waiting for sort](Screenshots/M18-SortScan.jpg) · [Ready for ramp](Screenshots/M18-RampScan.jpg) | Development after 0.6.63. The belts cycle through the district queue. Daily settlement still controls dispatch. Verify label visibility in CM. |
 | M13 | Replay every save writer from 0.6.30 through 0.6.63 | [34 release results](Review/Freight-Reload.md) across 13 layouts. Two reloads per release, ten damaged file checks each and 1,577 queued parcels in each of seven freight runs. [DHL after reload](Screenshots/M13-FreightReload.jpg) | Offline save fixtures only. M14 still needs a populated city. |
+| M15 | Protect terminal routes during individual edits | 64 staffed stations across 32 terminals, both sides of security, a rotated tenant, legacy repairs and undo. [Clear](Screenshots/M15-DeskClear.jpg) · [Blocked](Screenshots/M15-Protected.jpg) | Development after 0.6.63. M14 live checks pending. |
 
 ## 0.6.63 offline checkpoints
 

@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,812 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,814 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -30,6 +30,10 @@ With no construction tool active, click the aircraft itself to see its flight st
 Build an airport in **Citystate Metropolis**, from a flying club with a single runway to a hub with widebody gates and international arrivals. Open **Roads → Airport Pack** and choose from **262 modules**, **68 aircraft** and **three complete layouts**. Add a hall, extend a concourse or attach another gate as your city grows.
 
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.63.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+
+### Terminal editing in development after 0.6.63
+
+Use **Trace passenger access** in Arrange Floor to see proposed entrances in green and security exits in yellow. If an edit would cut off an existing route, the path turns red even with tracing off. Move the fixture or press R to rotate it. [See both check-in previews](Screenshots/Checkpoints.md#m15--check-in-access-while-editing).
 
 ### Freight saves in development after 0.6.63
 
