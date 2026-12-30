@@ -31,6 +31,16 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 
 *Airport Pack 0.6.0 in Citystate Metropolis. The departures hall connects to international arrivals, security, two boarding piers and a raised drop-off road. [Browse in-game screenshots](Screenshots/README.md).*
 
+## Airport Pack 0.6.50 · Offline test build
+
+[Offline results](Review/Offline-0.6.50.txt) · [Milestones and remaining checks](Milestones.md)
+
+Select an aircraft and choose **CM flight list** to see its tracked residents. Use **All flights** to return to the runway list. A list follows one departure and expires at takeoff.
+
+When a modular runway serves several bays, tracked passengers can book the primary flight or either additional aircraft. Each plane has its own seats, baggage tags and boarding queue. Removing a bay returns its passengers to the gate with their existing tickets and sorting progress. In CM-only mode, a loaded plane stays active even if nobody else is waiting.
+
+**Use a copy of your city.** Saving writes layout v29. Builds through 0.6.49 cannot read it. Concessions remain at v3. Tests used simulated traffic with CM closed.
+
 ## Airport Pack 0.6.49 · Offline test build
 
 [Offline results](Review/Offline-0.6.49.txt) · [Milestones and remaining checks](Milestones.md) · [Public photo collection](https://github.com/mpetersen51/CM-Airport-Pack-Public/tree/main/Photos)
