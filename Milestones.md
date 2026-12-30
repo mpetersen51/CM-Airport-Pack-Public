@@ -146,6 +146,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M08 | Show where boarding closed on the passenger ticket and keep the traveler and bag together for the next service. | [Security](Screenshots/M08-Checkpoint.jpg). Tested 544 journeys in 34 halls through two reloads, boarding and seat recovery. Checked parallel flights and full cabins. All 36 past writers passed offline replay. | Development after 0.6.65. Live CM boarding and passenger panel checks remain under M14. |
 | M03 | Locate a traveler in a sky tunnel, on a jet bridge or at an underground shop. Use the connected landing during terminal lift or escalator rides. | [Lower concourse](Screenshots/M03-FindShop.jpg). Checked 341 passage and lift positions, 536 store approaches over both floors, and terminal escalator transfers on 16 paired layouts. | Development after 0.6.65. Confirm camera framing and live passenger visibility in CM under M14. |
 | M17 | Show doorway counts by stop on the tram and subway line controls and ticker panel. Separate tracked CM tickets from sample passengers. | [Boarding](Screenshots/M17-BoardCounts.jpg) and [exiting](Screenshots/M17-DoorCounts.jpg). Eight travelers crossed in both directions at four refresh rates. A canceled rider reduced the expected exits to seven. Paused frames and hidden samples added no counts. | Development after 0.6.65. Counts describe door animations, independent of network demand. M14 still needs observation of live CM riders. |
+| M14 | Add an optional 30-second performance test to Overview. Report whole-game frame times and separate memory readings in the panel and local log. | [Sydney reclaim](Screenshots/M14-FrameTrial.jpg). Synthetic checks at five rates covered frame percentiles, long frames, interrupted samples and bounded storage. No game measurements taken. | Development after 0.6.65. Live M14 verification remains open, including paired runs with and without other mods. |
 
 ## 0.6.65 offline checkpoints
 
@@ -1096,6 +1097,11 @@ The operations tests cover account arithmetic, no duplicate payments, cancellati
 - Exercise old layouts, round trips, corrupt data handling, missing optional mods, controller teardown and packaging. Verify version numbers, asset counts, links and archive contents. Document outstanding risks.
 
 ### M14 • Live checks
+
+In a development build containing the frame test, use **Overview → Performance test → Start test**. There are three seconds to close the panel. Leave the game focused and hold the view steady for another 30 seconds. Reopen the panel to read the last completed result. Changing focus cancels a run. Search the local game log for `[Airport Pack] 30 s frame test` to compare runs.
+
+For each comparison, match the save, camera position, simulation speed, resolution and graphics settings. Record the build and mods. Use the same active gates and the [Sydney carousel](Screenshots/M14-FrameTrial.jpg) with the pack alone and then with additional mods. Report median, P95, P99 and worst frame times, along with frames over 50 ms. P95 is the time within which 95% of sampled frames finished. Managed memory, Unity allocations and graphics driver readings may overlap. Record each separately. An unavailable counter means no reading. These are whole-game observations.
+
 - Only after authorization, use an isolated test city for real CM turnout, boarding continuity, traffic separation, audio, walkthroughs, save/reload, mod compatibility and frame-time captures.
 - Keep screenshots and measured results separate from offline simulations. Record open issues by milestone. Publish only when requested.
 

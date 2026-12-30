@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M14 · Performance test location
+
+Sydney's upper baggage claim gives testers a repeatable view. Center the camera on belt 02 with bags circulating and the international sign visible. This offline render shows where to take a future measurement.
+
+![Belt 02 at Sydney international baggage claim with luggage on the carousel](M14-FrameTrial.jpg)
+
 ## M17 · Watch riders cross the train doors
 
 Select a tram or subway line. The row beside **Follow CM rider** reports entries and exits at the current or most recent stop. The same counts appear on **Tram ticker**. **CM** counts tracked tickets crossing a doorway. **Sample** counts the extra animated passengers in mixed mode. The numbers reset at the next stop. Switching to CM only hides the sample count. Closing the line clears both counts.
