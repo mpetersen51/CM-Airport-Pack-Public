@@ -8,6 +8,12 @@ Offline render of a lower concourse food counter with stand-in figures. The audi
 
 ![Kitchen and cleaning sounds](M19-Kitchen.jpg)
 
+## M08 · Boarding closes during check-in
+
+Offline render of the Indianapolis desk during a missed departure. The test follows the same ticket and checked bag through the next flight. Figures stand in for CM residents.
+
+![Boarding closes during check-in](M08-Desk.jpg)
+
 ## M13 · Airport Pack 0.6.66
 
 The offline replay shows the other end of the sky tram during boarding. The eight ticketed riders occupy four doorways on each side. This render uses stand-in passenger models. The archive checks include the packed timing code, geometry, announcements and luggage sounds.

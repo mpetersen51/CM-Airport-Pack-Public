@@ -154,6 +154,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | ID | Changes | Offline coverage | Remaining |
 | --- | --- | --- | --- |
 | M19 | Nearby kitchens and cleaning machines play on the listener's floor. Changing levels cuts off the previous floor's work sounds. | [Kitchen and cleaning sounds](Screenshots/M19-Kitchen.jpg). 24 combinations of source and listener heights on 5.44 m and 6 m floor spacings, with distance and nearest-source checks. | Development after 0.6.66. Live verification pending under M14. |
+| M08 | Closed flight lists show only CM residents with seats on that aircraft. People who missed it remain in the district list with their tickets and bags. | [Boarding closes during check-in](Screenshots/M08-Desk.jpg). 544 journeys across 34 hall layouts and four simulation rates, with cutoffs at the entrance, check-in and security. Includes a full cabin, repeated reloads and a second missed call after a curb delay. | Development after 0.6.66. Live verification pending under M14. |
 
 ## 0.6.66 offline checkpoints
 
