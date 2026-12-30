@@ -126,6 +126,12 @@ The ten steps, railings and scopes use the observation deck fixture. The second 
 
 ![Left scope at 4× magnification](M15-Spotting.jpg)
 
+## M19 · Plane spotting
+
+Offline replay of a post-security visitor at the left scope. The stand-in uses the simulated position and heading. The A320neo is staged on the apron for scale.
+
+![Plane spotting](M19-DeckVisit.jpg)
+
 ## M13 · Play corner
 
 The passenger and rolling case rise together onto the play mat. This offline view uses the simulated stop and mat height, with terminal furnishings from the fixture replay and a stand-in passenger from the verified 0.6.78 archive.
