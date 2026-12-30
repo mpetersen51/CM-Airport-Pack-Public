@@ -2,6 +2,16 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M17 · Watch riders cross the train doors
+
+Select a tram or subway line. The row beside **Follow CM rider** reports entries and exits at the current or most recent stop. The same counts appear on **Tram ticker**. **CM** counts tracked tickets crossing a doorway. **Sample** counts the extra animated passengers in mixed mode. The numbers reset at the next stop. Switching to CM only hides the sample count. Closing the line clears both counts.
+
+These views use stand-in models at positions from a 60 Hz offline replay. Four of the eight doors face this platform. The full journey recorded eight boardings at the origin and eight exits at the destination.
+
+![Passengers boarding the sky tram at the origin](M17-BoardCounts.jpg)
+
+![Passengers leaving through the open doors at the destination](M17-DoorCounts.jpg)
+
 ## M03 · Find a passenger at an underground shop
 
 The locator opens the occupied floor. This offline view shows a stand-in at the sampled Coach checkout position with the traveler's suitcase. The camera angle illustrates the destination. In CM the locator opens a cutaway. During the terminal lift or escalator ride it shows the connected landing.
