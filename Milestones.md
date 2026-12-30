@@ -239,6 +239,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M04 | Passengers reserve a train door before leaving the terminal, walk to the subway, ride a lift on each end and reach the next terminal on the same ticket. | [Subway lift transfer](Screenshots/M04-SubwayLift.jpg). 96 transfers in both directions at 15, 30, 60 and 144 Hz. Checked spacing, pauses, cancellations, lift capacity, sliding doors and luggage audio by layer. | Included in 0.6.76. Live verification pending under M14. |
 | M13 | Check the 0.6.76 subway station and transfer in the private archive | [Back at street level](Screenshots/M13-Subway76.jpg). Matched five packaged files, replayed all 46 earlier writers across 15 formats and verified 111 preview hashes. | Live acceptance and in-game frame times remain under M14. |
 
+## Work after 0.6.76
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M17 | In Underground view, choose Manage links and select a subway stop. Choose Walk street lobby, Walk platform A or Walk platform B. Use WASD and drag to look. Press E near a down arrow to descend or at STREET to go up. Backspace or right-click returns to the link controls. | [Watch boarding from the subway platform](Screenshots/M17-PlatformWalk.jpg). 32 player lift trips at 15, 30, 60 and 144 Hz. Checked 90,432 platform positions, occupied lift calls, cancellation, both sides of each door and 96 ticketed transfers sharing the lift with a player. | Development after 0.6.76. Live verification pending under M14. |
+
 ## 0.6.76 offline checkpoints
 
 [Results](Review/Offline-0.6.76.txt) · [Back at street level](Screenshots/M13-Subway76.jpg)

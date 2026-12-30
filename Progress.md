@@ -528,3 +528,9 @@ Use a city copy. This package retains layout 31 and requires live validation und
 [Offline report](Review/Offline-0.6.76.txt) · [Release checks](Milestones.md#0676-offline-checkpoints) · [Back at street level](Screenshots/M13-Subway76.jpg)
 
 Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
+
+## Work after 0.6.76
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M17 | In Underground view, choose Manage links and select a subway stop. Choose Walk street lobby, Walk platform A or Walk platform B. Use WASD and drag to look. Press E near a down arrow to descend or at STREET to go up. Backspace or right-click returns to the link controls. | [Watch boarding from the subway platform](Screenshots/M17-PlatformWalk.jpg). 32 player lift trips at 15, 30, 60 and 144 Hz. Checked 90,432 platform positions, occupied lift calls, cancellation, both sides of each door and 96 ticketed transfers sharing the lift with a player. | Development after 0.6.76. Live verification pending under M14. |

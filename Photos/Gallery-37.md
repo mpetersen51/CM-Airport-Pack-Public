@@ -14,5 +14,5 @@
 | [![M17 FindSubway](../Screenshots/M17-FindSubway.jpg)](../Screenshots/M17-FindSubway.jpg)<br>M17 FindSubway | [![M17 FindTram](../Screenshots/M17-FindTram.jpg)](../Screenshots/M17-FindTram.jpg)<br>M17 FindTram |
 | [![M17 HallRide](../Screenshots/M17-HallRide.jpg)](../Screenshots/M17-HallRide.jpg)<br>M17 HallRide | [![M17 Landing](../Screenshots/M17-Landing.jpg)](../Screenshots/M17-Landing.jpg)<br>M17 Landing |
 | [![M17 LiftEntry](../Screenshots/M17-LiftEntry.jpg)](../Screenshots/M17-LiftEntry.jpg)<br>M17 LiftEntry | [![M17 LiftExit](../Screenshots/M17-LiftExit.jpg)](../Screenshots/M17-LiftExit.jpg)<br>M17 LiftExit |
-| [![M17 Onboard](../Screenshots/M17-Onboard.jpg)](../Screenshots/M17-Onboard.jpg)<br>M17 Onboard | [![M17 Queue](../Screenshots/M17-Queue.jpg)](../Screenshots/M17-Queue.jpg)<br>M17 Queue |
-| [![M17 RailBoard](../Screenshots/M17-RailBoard.jpg)](../Screenshots/M17-RailBoard.jpg)<br>M17 RailBoard | [![M17 RailExit](../Screenshots/M17-RailExit.jpg)](../Screenshots/M17-RailExit.jpg)<br>M17 RailExit |
+| [![M17 Onboard](../Screenshots/M17-Onboard.jpg)](../Screenshots/M17-Onboard.jpg)<br>M17 Onboard | [![M17 PlatformWalk](../Screenshots/M17-PlatformWalk.jpg)](../Screenshots/M17-PlatformWalk.jpg)<br>M17 PlatformWalk |
+| [![M17 Queue](../Screenshots/M17-Queue.jpg)](../Screenshots/M17-Queue.jpg)<br>M17 Queue | [![M17 RailBoard](../Screenshots/M17-RailBoard.jpg)](../Screenshots/M17-RailBoard.jpg)<br>M17 RailBoard |

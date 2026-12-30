@@ -96,6 +96,12 @@ The street lift opens for passenger 2 and a rolling suitcase. This offline rende
 
 ![Subway lift transfer](M04-SubwayLift.jpg)
 
+## M17 · Watch boarding from the subway platform
+
+A simulated passenger crosses the train threshold at platform A. This eye-level Blender view uses replayed positions, the actual railcar and the station enclosure. The people are stand-ins for CM characters. Lighting, input and audio still need a live walkthrough.
+
+![Watch boarding from the subway platform](M17-PlatformWalk.jpg)
+
 ## M13 · Back at street level
 
 A passenger steps out of the return lift and into the subway lobby. The station geometry and signs come from the checked 0.6.76 archive. The passenger and luggage positions come from a 60 Hz replay with a stand-in character.
