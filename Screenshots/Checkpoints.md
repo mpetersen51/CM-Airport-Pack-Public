@@ -168,6 +168,14 @@ The same airport shuttle stop, 1.9 seconds apart. The arriving rider steps out b
 
 ![Watch doors from the platform](M17-DoorEntry.jpg)
 
+## M19 · Hear the train from the platform
+
+The Rail interchange at the two door cues. Watch the gap at the central door and the passenger in white. Both offline views use the simulated door opening, passenger positions and walk camera with traveler stand-ins. The timing checks measure the audio controls. Listening in CM is still pending.
+
+![Closing cue after boarding](M19-RailClosing.jpg)
+
+![Hear the train from the platform](M19-RailOpening.jpg)
+
 ## M13 · Garage view
 
 The Garden garage holds 22 paid stays in this test. Three of those cars are on the roof. This offline view uses the model and parking table extracted from the checked 0.6.80 assembly, with fallback cars and studio lighting. CM controls the appearance of native cars during play.

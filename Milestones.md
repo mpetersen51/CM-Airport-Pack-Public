@@ -277,6 +277,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | ID | Changes | Offline coverage | Remaining |
 | --- | --- | --- | --- |
 | M17 | Watch doors now opens a walking view aimed at the selected sill on the Sky tram, subway, airport shuttle and Rail interchange. Walk with WASD and return with Backspace or right-click. | [Watch doors from the platform](Screenshots/M17-DoorEntry.jpg). [Passengers leaving](Screenshots/M17-DoorExit.jpg). Checked 40 door positions, 120 sight lines to the sill and 4,682 stationary targets. Replayed 96 linked closure scenarios and checked the local shuttle ticket view. | Development after 0.6.80. Live verification pending under M14. |
+| M19 | The Sky tram, airport shuttle and Rail interchange now have positional train and door sounds on foot. On all four services the door sound comes from the nearest sill on your side of the train. | [Hear the train from the platform](Screenshots/M19-RailOpening.jpg). [Closing cue](Screenshots/M19-RailClosing.jpg). The 5,452 surface sound samples covered 24 arrivals and departures. Another 24 subway arrival and departure pairs passed. Live listening remains under M14. | Development after 0.6.80. Live verification pending under M14. |
 
 ## 0.6.80 offline checkpoints
 
