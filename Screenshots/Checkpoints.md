@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M13 · Returning to the same checkout after two reloads
+
+The first save records the passenger at the shop entrance. After payment, a second save includes the purchase and a single pending order. This offline view uses the restored ticket position in the rotated Rolex shop. Stand-ins represent the traveler and clerk.
+
+![Traveler and rolling case at the watch counter after the second reload](M13-CounterReload.jpg)
+
 ## M10 · Inside the shop
 
 The terminal shopper walks through the open centre aisle to the counter before payment. These offline renders use the recorded stop and direction, with stand-ins for the customer and clerk.

@@ -1,12 +1,12 @@
 # Airport Pack
 
-**[Browse all 1,820 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,821 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
 Build from a local flying club to an international hub. Explore 32 main terminals, tour the shops and compare aircraft on the ramp. The galleries distinguish staged game scenes, offline model renders and early design studies.
 
-[Latest offline previews](Screenshots/Checkpoints.md) · [0.6.63 report](Review/Offline-0.6.63.txt)
+[Latest offline previews](Screenshots/Checkpoints.md) · [0.6.64 report](Review/Offline-0.6.64.txt)
 
 | Explore | Guides |
 | --- | --- |
@@ -29,19 +29,23 @@ With no construction tool active, click the aircraft itself to see its flight st
 
 Build an airport in **Citystate Metropolis**, from a flying club with a single runway to a hub with widebody gates and international arrivals. Open **Roads → Airport Pack** and choose from **262 modules**, **68 aircraft** and **three complete layouts**. Add a hall, extend a concourse or attach another gate as your city grows.
 
-**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.63.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.64.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
-### Terminal shopping in development after 0.6.63
+### Private test build 0.6.64
+
+[See the restored checkout](Screenshots/Checkpoints.md#m13--returning-to-the-same-checkout-after-two-reloads). The test covered 64 shops and 640 reloads, including pending sales. The offline transfer workload took 2–5% longer in two runs of nine pairs. All passengers arrived on the same simulated schedule. The [live test checklist](Milestones.md#outstanding-work) remains open.
+
+### Terminal shopping in 0.6.64
 
 Travelers visiting a terminal shop walk between the displays and approach the sales counter before paying. Upstairs shoppers can return by the same lift or stairs after dining. [View Starbucks and Coach](Screenshots/Checkpoints.md#m10--inside-the-shop).
 
-### Terminal editing in development after 0.6.63
+### Terminal editing in 0.6.64
 
 When you open a shop or move a tenant into an empty unit, the editor checks the entrance and nearby service routes. It skips undo steps that would seal off the new tenant. [See the coffee shop and retail examples](Screenshots/Checkpoints.md#m11--reopening-a-shop).
 
 Use **Trace passenger access** in Arrange Floor to see proposed entrances in green and security exits in yellow. If an edit would cut off an existing route, the path turns red even with tracing off. Move the fixture or press R to rotate it. [See both check-in previews](Screenshots/Checkpoints.md#m15--check-in-access-while-editing).
 
-### Freight saves in development after 0.6.63
+### Freight saves in 0.6.64
 
 The [offline migration report](Review/Freight-Reload.md) covers the 32-hall test airport saved with each release from 0.6.30 through 0.6.63. It also follows pending DHL parcels, a dispatched load and the next flight through two reloads for all seven versions with a freight register.
 
@@ -143,7 +147,7 @@ Open **Operations → District office → Contracts & boarding** and select **Ca
 
 Each open Express hub sorts four batches per day. The depot sorts six, the logistics hub twelve and the 747 position three. The ramp handles four per ULD unit, five per lift and six per baggage train. Extra copies count. For example, two Express hubs and one lift can sort eight batches but send only five, even with eight eligible departures. The contract pays for up to twelve dispatched batches per day. Check **Sort**, **Ramp** and **Flights** to find the bottleneck.
 
-Temporary closures pause the contract when a required facility is unavailable. Waiting and sorted batches carry over. Changing carriers or contracts resets the queue. In development after 0.6.63, each belt cycles through its share of pending parcel numbers. Move close to a sorter and compare the printed label with the number above the belt. **SORT** means the load awaits sorting. **RAMP** means the load is sorted and awaiting dispatch. Sent loads leave the belts at daily close. A scan displays the current record and never creates a second delivery or payment. [See the two scanner states](Screenshots/Checkpoints.md#m18--parcel-scanners).
+Temporary closures pause the contract when a required facility is unavailable. Waiting and sorted batches carry over. Changing carriers or contracts resets the queue. In 0.6.64, each belt cycles through its share of pending parcel numbers. Move close to a sorter and compare the printed label with the number above the belt. **SORT** means the load awaits sorting. **RAMP** means the load is sorted and awaiting dispatch. Sent loads leave the belts at daily close. A scan displays the current record and never creates a second delivery or payment. [See the two scanner states](Screenshots/Checkpoints.md#m18--parcel-scanners).
 
 In [0.6.57](Screenshots/Checkpoints.md), open **District office → Contracts → Cargo → Parcel register** and select a load. In district 7, for example, parcel **2.03-01-001** belongs to the first load accepted on day 3 of month 2. Use **Next parcel** to inspect the rest of that load. At daily close, the oldest sorted loads are matched to completed contract departures in order. The register shows the waiting and sorted queues plus the latest day’s shipments. Older loads with no intake record are marked **Legacy**.
 
