@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M13 · Airport Pack 0.6.59
+
+Eight cases are on the way back from stand A2. This close-up uses the same 18-second frame as the [wide view](M07-Reclaim.jpg). The case shells and tags use the opaque finish from the mod.
+
+![Returning baggage and individual case tags, offline close-up](M13-Return.jpg)
+
 ## M15 · Clear sightlines above international reclaim
 
 Compare this view with the [earlier Sydney render](M13-Peak.jpg). The camera, gate page, and bag positions are unchanged. The birds now hang clear of the upper sign.
