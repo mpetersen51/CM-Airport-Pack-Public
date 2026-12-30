@@ -184,6 +184,12 @@ Offline renders of the district production line. Four frames fill the rack while
 
 ![Factory floor](M18-Assembly.jpg)
 
+## M10 · Contract income
+
+Offline replay after a 787 test flight. The delivery hall shows an expected $245 at daily close. One replacement frame is due out of inspection, so the projected count stays at one. The contract estimate changes if facilities close before settlement.
+
+![Contract income](M10-Handoff.jpg)
+
 ## M13 · Rail platform
 
 The Rail interchange at boarding, rendered offline using the geometry and displays from the 0.6.81 assembly. The walking camera is at the checked viewing position, with stand-ins for CM residents and staged lighting.

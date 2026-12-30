@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,905 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,906 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -32,6 +32,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.81.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 ### In development after 0.6.81
+
+- [Contract income](Screenshots/M10-Handoff.jpg) · Open Accounts → Contracts to see expected daily income, eligible jobs and capacity warnings for all eight specialist programs.
 
 - [Factory floor](Screenshots/M18-Assembly.jpg) · Watch the assembly and paint cranes pause when work backs up. Check both faces of the floor signs for current stock and the count expected at daily close.
 
