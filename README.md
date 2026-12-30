@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,875 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,876 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -32,6 +32,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.74.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 ### In development after 0.6.74
+
+- [Sky tram street access](Screenshots/M17-SkyStreet.jpg) · Follow a passenger from a terminal door to either stair or lift at the elevated tram, then from the destination station to the next curb. Blocked approaches retain an estimated transfer time.
 
 - [Walk to the station](Screenshots/M03-Forecourt.jpg) · Follow passengers between main terminals and the Rail interchange or Airport shuttle. Clear routes use the distance around airport structures. If the planner cannot find a safe walk, including at a road crossing, the transfer still uses estimated travel time.
 

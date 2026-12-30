@@ -1,14 +1,18 @@
-# Studies and details · 25–39
+# Studies and details · 1–24
 
 [Photo index](README.md) · [Airport Pack](../README.md)
 
 | Preview | Preview |
 | --- | --- |
-| [![view dock748](../Archive/Studies/view-dock748.png)](../Archive/Studies/view-dock748.png)<br>view dock748 | [![view fire2](../Archive/Studies/view-fire2.png)](../Archive/Studies/view-fire2.png)<br>view fire2 |
-| [![view push](../Archive/Studies/view-push.png)](../Archive/Studies/view-push.png)<br>view push | [![view shed](../Archive/Studies/view-shed.png)](../Archive/Studies/view-shed.png)<br>view shed |
-| [![view shuttle](../Archive/Studies/view-shuttle.png)](../Archive/Studies/view-shuttle.png)<br>view shuttle | [![view tank](../Archive/Studies/view-tank.png)](../Archive/Studies/view-tank.png)<br>view tank |
-| [![view traincart](../Archive/Studies/view-traincart.png)](../Archive/Studies/view-traincart.png)<br>view traincart | [![view tramstop](../Archive/Studies/view-tramstop.png)](../Archive/Studies/view-tramstop.png)<br>view tramstop |
-| [![view truck](../Archive/Studies/view-truck.png)](../Archive/Studies/view-truck.png)<br>view truck | [![Bogie](../Archive/Jet062/Bogie.jpg)](../Archive/Jet062/Bogie.jpg)<br>Bogie |
-| [![Engine](../Archive/Jet062/Engine.jpg)](../Archive/Jet062/Engine.jpg)<br>Engine | [![Gateway 0](../Archive/Placement-0.6.18/Gateway-0.jpg)](../Archive/Placement-0.6.18/Gateway-0.jpg)<br>Gateway 0 |
-| [![Gateway 15](../Archive/Placement-0.6.18/Gateway-15.jpg)](../Archive/Placement-0.6.18/Gateway-15.jpg)<br>Gateway 15 | [![Gateway 90](../Archive/Placement-0.6.18/Gateway-90.jpg)](../Archive/Placement-0.6.18/Gateway-90.jpg)<br>Gateway 90 |
-| [![Gateway terminal](../Archive/Placement-0.6.18/Gateway-terminal.jpg)](../Archive/Placement-0.6.18/Gateway-terminal.jpg)<br>Gateway terminal |   |
+| [![Atrium down](../Archive/Studies/Atrium-down.jpg)](../Archive/Studies/Atrium-down.jpg)<br>Atrium down | [![Atrium entry](../Archive/Studies/Atrium-entry.jpg)](../Archive/Studies/Atrium-entry.jpg)<br>Atrium entry |
+| [![Atrium up](../Archive/Studies/Atrium-up.jpg)](../Archive/Studies/Atrium-up.jpg)<br>Atrium up | [![City road](../Archive/Studies/City-road.jpg)](../Archive/Studies/City-road.jpg)<br>City road |
+| [![Concourse boutique](../Archive/Studies/Concourse-boutique.jpg)](../Archive/Studies/Concourse-boutique.jpg)<br>Concourse boutique | [![Concourse espresso](../Archive/Studies/Concourse-espresso.jpg)](../Archive/Studies/Concourse-espresso.jpg)<br>Concourse espresso |
+| [![Concourse food](../Archive/Studies/Concourse-food.jpg)](../Archive/Studies/Concourse-food.jpg)<br>Concourse food | [![Concourse promenade](../Archive/Studies/Concourse-promenade.jpg)](../Archive/Studies/Concourse-promenade.jpg)<br>Concourse promenade |
+| [![Lift cab](../Archive/Studies/Lift-cab.jpg)](../Archive/Studies/Lift-cab.jpg)<br>Lift cab | [![Lift lower](../Archive/Studies/Lift-lower.jpg)](../Archive/Studies/Lift-lower.jpg)<br>Lift lower |
+| [![Lift upper](../Archive/Studies/Lift-upper.jpg)](../Archive/Studies/Lift-upper.jpg)<br>Lift upper | [![Main claim](../Archive/Studies/Main-claim.jpg)](../Archive/Studies/Main-claim.jpg)<br>Main claim |
+| [![Main Concourse Entrance](../Archive/Studies/Main-Concourse-Entrance.jpg)](../Archive/Studies/Main-Concourse-Entrance.jpg)<br>Main Concourse Entrance | [![Main Concourse Landing](../Archive/Studies/Main-Concourse-Landing.jpg)](../Archive/Studies/Main-Concourse-Landing.jpg)<br>Main Concourse Landing |
+| [![Main customs](../Archive/Studies/Main-customs.jpg)](../Archive/Studies/Main-customs.jpg)<br>Main customs | [![Main departures](../Archive/Studies/Main-departures.jpg)](../Archive/Studies/Main-departures.jpg)<br>Main departures |
+| [![Main international](../Archive/Studies/Main-international.jpg)](../Archive/Studies/Main-international.jpg)<br>Main international | [![Main kiosk](../Archive/Studies/Main-kiosk.jpg)](../Archive/Studies/Main-kiosk.jpg)<br>Main kiosk |
+| [![Main precheck](../Archive/Studies/Main-precheck.jpg)](../Archive/Studies/Main-precheck.jpg)<br>Main precheck | [![Main screening](../Archive/Studies/Main-screening.jpg)](../Archive/Studies/Main-screening.jpg)<br>Main screening |
+| [![Main trays](../Archive/Studies/Main-trays.jpg)](../Archive/Studies/Main-trays.jpg)<br>Main trays | [![view arff](../Archive/Studies/view-arff.png)](../Archive/Studies/view-arff.png)<br>view arff |
+| [![view crew](../Archive/Studies/view-crew.png)](../Archive/Studies/view-crew.png)<br>view crew | [![view deice](../Archive/Studies/view-deice.png)](../Archive/Studies/view-deice.png)<br>view deice |

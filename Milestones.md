@@ -227,6 +227,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | --- | --- | --- | --- |
 | M14 | Compare two saved frame tests locally. Reject drifting or mismatched views before comparing frame times and memory growth. | [Belt 02 reference](Screenshots/M14-Compare.jpg). Matched synthetic records including mixed numeric formats and unavailable memory. Rejected 14 changed or incomplete pairs. | Offline tooling only. Populated-city captures, reloads and live acceptance remain open. |
 | M03 | Walk from a terminal to the Airport shuttle or Rail interchange and from the destination station to the receiving curb. The ticket, suitcase, wheel sound and camera follow the measured route. | [Rail forecourt](Screenshots/M03-Forecourt.jpg). 136 rotated hall approaches, 16 door-to-curb journeys, group spacing and 96 mesh probes at the bollards. | For routes without a clear path across airport property, travel time remains estimated. CM terrain, traffic and native buildings need live checks under M14. |
+| M17 | Follow a passenger from a terminal door to either stair or lift at the elevated tram, then from the destination station to the next curb. Blocked approaches retain an estimated transfer time. | [Sky tram street access](Screenshots/M17-SkyStreet.jpg). 32 ticketed journeys at 15, 30, 60 and 144 Hz in both directions, with pauses, route refreshes, obstructions and 642 mesh probes. | Development after 0.6.74. Live verification pending under M14. |
 
 ## 0.6.74 offline checkpoints
 

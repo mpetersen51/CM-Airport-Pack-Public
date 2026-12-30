@@ -72,6 +72,12 @@ A rail passenger approaches the gap in the bollards before entering the lobby. T
 
 ![Rail station forecourt and passenger](M03-Forecourt.jpg)
 
+## M17 · Sky tram street access
+
+The offline replay catches a traveler at the foot of the elevated station stairs. The ticket supplies the position and luggage, and a stand-in represents the CM pedestrian. The glazed lift is visible beyond the platform supports.
+
+![Sky tram street access](M17-SkyStreet.jpg)
+
 ## M13 · Leaving the train in 0.6.74
 
 The rider from the M07 boarding test exits at the far platform with the same suitcase. The offline render pairs the packaged train and platform with recorded rider positions and suitcase geometry. The figures stand in for CM residents.
