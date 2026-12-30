@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M03 · Leaving the counter
+
+The passenger turns toward the open aisle with the case clear of the glass. This offline render uses the actual shop and suitcase meshes during the turn, with stand-in people and recreated lettering.
+
+![Passenger turning away from a coffee counter with the suitcase on the aisle side](M03-CounterTurn.jpg)
+
 ## M19 · A stop for coffee
 
 A passenger pulls a checked case to the lower concourse before bag drop. This offline render uses the shop and suitcase meshes at the sampled walking position, with a stand-in traveler and recreated sign lettering. The sound test checks the same route in four orientations by lift and by escalator.
