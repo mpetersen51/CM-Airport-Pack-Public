@@ -55,3 +55,15 @@ The earlier M13 view helped reveal a handrail poking through a solid platform. B
 ![The new platform opening with glass guards and lighting](M11-Stairs.jpg)
 
 ![Three stair flights from street level with columns clear of the steps](M11-Entrance.jpg)
+
+## M17 · Street to platform
+
+Both elevated platforms have a working lift. The cabin and landing doors open together after the car stops. One simulated rider walks up the stairs and rides down. On the other side the rider takes the lift up and returns by the stairs. These local animations switch off in residents-only mode and add no traffic to the ticket counts.
+
+![Climbing the last flight beside the tram](M17-Ascent.jpg)
+
+![Entering at platform level](M17-Landing.jpg)
+
+![Leaving the same car at street level](M17-Street.jpg)
+
+The test supplied the passenger and door positions for the three renders. It checked 29,880 frames. The geometry test checked 64 paired openings and both shafts. Verifying the resident models in the running city remains part of M14.
