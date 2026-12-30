@@ -152,6 +152,14 @@ Offline view of the Garden garage at the original $12 daily rate. Twenty-two boo
 
 ![Garage accounts](M10-GardenGarage.jpg)
 
+## M11 · Walk to a parked car
+
+An offline camera replay at bay 1 in the underground garage. The same walking controls work in the Garden garage below. Both views use the fallback cars with staged lighting.
+
+![Garden garage, first bay](M11-GardenWalk.jpg)
+
+![Walk to a parked car](M11-Below.jpg)
+
 ## M13 · Deck view
 
 Offline overview of the ten stairs, raised platform and both viewing scopes. The traveler uses the terminal model extracted from 0.6.79 at the replayed stop. The deck comes from the fixture test on a staged apron.

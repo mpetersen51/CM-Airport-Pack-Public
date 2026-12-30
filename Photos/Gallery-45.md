@@ -1,9 +1,10 @@
-# Scenes and close-ups · 433–452
+# Scenes and close-ups · 433–454
 
 [Photo index](README.md) · [Airport Pack](../README.md)
 
 | Preview | Preview |
 | --- | --- |
+| [![TaxiwayPieces](../Screenshots/TaxiwayPieces.jpg)](../Screenshots/TaxiwayPieces.jpg)<br>TaxiwayPieces | [![Tender](../Screenshots/Tender.jpg)](../Screenshots/Tender.jpg)<br>Tender |
 | [![Terminal link detail](../Screenshots/Terminal-link-detail.jpg)](../Screenshots/Terminal-link-detail.jpg)<br>Terminal link detail | [![Terminal link inside](../Screenshots/Terminal-link-inside.jpg)](../Screenshots/Terminal-link-inside.jpg)<br>Terminal link inside |
 | [![Terminal link](../Screenshots/Terminal-link.jpg)](../Screenshots/Terminal-link.jpg)<br>Terminal link | [![Terminal](../Screenshots/Terminal.jpg)](../Screenshots/Terminal.jpg)<br>Terminal |
 | [![Threshold](../Screenshots/Threshold.jpg)](../Screenshots/Threshold.jpg)<br>Threshold | [![Tower](../Screenshots/Tower.jpg)](../Screenshots/Tower.jpg)<br>Tower |
