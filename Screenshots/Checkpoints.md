@@ -234,6 +234,12 @@ Offline view of the garage after several days of turnover and a reload. The simu
 
 ![Same ticket, same parking bay](M10-Stay.jpg)
 
+## M13 · Upper roadway
+
+Offline view of the upper pickup leaving at 05:05:33 after the second reload. The renderer uses the archived roadway and fallback van. Actual CM car models require a live test.
+
+![Upper roadway after a second reload](M13-CurbExit.jpg)
+
 ## M13 · Document reader
 
 The Indianapolis document reader responds to a simulated traveler approaching lane 02. This offline render uses the packaged font atlas. The card is a symbol and contains no personal data.
