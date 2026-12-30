@@ -2,11 +2,11 @@
 
 [Showcase](../README.md) · [Terminal guide](../Review/Terminal-Architecture-32/README.md) · [Scenes by version](../Screenshots/README.md)
 
-Browse 1,706 images. Each page has at most 24 previews. Select a preview to view the full image. The collection includes game captures, offline renders, plan drawings, interface icons and separate concept studies.
+Browse 1,708 images. Each page has at most 24 previews. Select a preview to view the full image. The collection includes game captures, offline renders, plan drawings, interface icons and separate concept studies.
 
 | Collection | Images | Pages |
 | --- | ---: | --- |
-| Concept art | 6 | [1–6](Gallery-01.md) |
+| Concept art | 8 | [1–8](Gallery-01.md) |
 | Pack overview | 7 | [1–7](Gallery-02.md) |
 | Aircraft | 68 | [1–24](Gallery-03.md) [25–48](Gallery-04.md) [49–68](Gallery-05.md) |
 | Asset gallery | 294 | [1–24](Gallery-06.md) [25–48](Gallery-07.md) [49–72](Gallery-08.md) [73–96](Gallery-09.md) [97–120](Gallery-10.md) [121–144](Gallery-11.md) [145–168](Gallery-12.md) [169–192](Gallery-13.md) [193–216](Gallery-14.md) [217–240](Gallery-15.md) [241–264](Gallery-16.md) [265–288](Gallery-17.md) [289–294](Gallery-18.md) |
