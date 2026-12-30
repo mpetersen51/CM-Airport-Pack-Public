@@ -138,6 +138,12 @@ Offline IND replay during the D4 unload. The sign counts the three matching case
 
 ![Reclaim delivery](M08-Handoff.jpg)
 
+## M13 · Deck view
+
+Offline overview of the ten stairs, raised platform and both viewing scopes. The traveler uses the terminal model extracted from 0.6.79 at the replayed stop. The deck comes from the fixture test on a staged apron.
+
+![Deck view](M13-Deck79.jpg)
+
 ## M13 · Play corner
 
 The passenger and rolling case rise together onto the play mat. This offline view uses the simulated stop and mat height, with terminal furnishings from the fixture replay and a stand-in passenger from the verified 0.6.78 archive.
