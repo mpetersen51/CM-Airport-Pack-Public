@@ -200,6 +200,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | ID | Changes | Offline coverage | Remaining |
 | --- | --- | --- | --- |
 | M11 | Enter the Rail interchange through three sliding entrances. Walk up either ramp or take the short stairs behind the benches. Rail beds stay off limits in walking mode. | [Rail interchange from the lobby](Screenshots/M11-Rail.jpg). 48 doorway and 1,616 aisle probes on the exported mesh. Walking tests covered both directions on four ramps and four stair flights, the curb, closed doors and track edges. | Development after 0.6.71. Live verification pending under M14. |
+| M17 | Find rider follows a ticket through the Rail interchange entrance, along the ramp, into the car and back to the curb at the receiving end. Both the signs and the shuttle panel use platform numbers. | [Follow a rail passenger](Screenshots/M17-RailWalk.jpg). [Boarding](Screenshots/M17-RailBoard.jpg) and [leaving](Screenshots/M17-RailExit.jpg). Tested 40 rail tickets in resident-only mode and 40 more in mixed mode, both directions at 15, 30, 60 and 144 FPS. Probed 16 routes against the exported floor. Travel between a separate hall and the curb still uses a time estimate. | Development after 0.6.71. Live verification pending under M14. |
 
 ## 0.6.71 offline checkpoints
 

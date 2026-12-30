@@ -8,6 +8,18 @@ Offline render from the serviced side of the lobby facing platform 2. The short 
 
 ![Rail interchange from the lobby](M11-Rail.jpg)
 
+## M17 · Follow a rail passenger
+
+Offline replay with stand-in travelers. Four tickets approach the first platform. Three reach the train in time for this departure. The others keep their tickets for the next one.
+
+![Follow a rail passenger](M17-RailWalk.jpg)
+
+The replay shows the same three ticket holders boarding at platform 1 and stepping out at platform 2. Both views use the simulated door position.
+
+![Boarding at platform 1](M17-RailBoard.jpg)
+
+![Leaving at platform 2](M17-RailExit.jpg)
+
 ## M13 · Airport Pack 0.6.69
 
 Offline replay of passengers boarding a standalone shuttle. The train and platform come from the packaged assembly. The passengers are stand-ins for the in-game models.
