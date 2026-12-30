@@ -30,6 +30,13 @@ The [0.6.51 checkpoint log](Progress.md) lists the latest work and remaining sco
 
 M13 and M14 apply across the pack, including M15–M19. Dependencies describe the checks needed for completion. Implementation can proceed across the workstreams together.
 
+## Work after 0.6.51
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M11 | Draw joined walls and queue rails with one reversible placement | Release and full offline suite, 4480 rows in 32 halls, counter and exit protection, shared belts, duplicate and stale clicks, save, reload and undo | Shift-click starts a row, R pivots and right-click cancels. Check cursor alignment and connected belts under M14 |
+| M07 | Display passengers and checked bags by aircraft and avoid repeating settled CM cart orders | Release and full offline suite, three simultaneous departures, 2211 passenger ranges, cancellation, reordered takeoff, midnight and reload | Simulated group seats join at final call. Initial cart demand for simulated batches remains shared by runway. Check the aircraft panel and vehicle timing under M14 |
+
 ## 0.6.51 offline checkpoints
 
 [Results and timings](Review/Offline-0.6.51.txt) · [Floor plans](FloorAtlas.svg) · [Per-commit checks](Progress.md)
