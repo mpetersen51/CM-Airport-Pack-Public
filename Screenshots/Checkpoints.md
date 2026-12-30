@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M13 · Boarding a partially full Sky tram in 0.6.60
+
+The traveler in red is stepping through an open door. The traveler in green has a reservation for a later departure. At this instant four tickets are boarding, four are waiting across the two platforms and another four are still on the stairs below the camera. All twelve reached the next hall in the replay.
+
+![Sky tram passengers at the boarding call with room for four](M13-Call.jpg)
+
 ## M09 · From the curb to check-in
 
 Three travelers leave separate seats at the terminal curb. The traffic replay swapped the occupants before releasing them. This view shows their positions 0.6 seconds into a group walk without a road delay.
