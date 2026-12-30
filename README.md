@@ -29,6 +29,14 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 
 **[See all 333 designs with pictures](Gallery.md)** · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
+### Freight operations in the development build
+
+Open **Operations → District office → Contracts & boarding** and select **Cargo**. Choose FedEx, UPS, DHL or Amazon Air. Place an Express parcel hub, a freight depot, a logistics hub or a 747 freight position and at least one piece of freight equipment. Schedule a freighter at a connected stand to see [the eight side-loading aircraft](Screenshots/README.md#freighter-loading). The BelugaXL loads over the cockpit.
+
+Each open Express hub sorts four batches per day. The depot sorts six, the logistics hub twelve and the 747 position three. The ramp handles four per ULD unit, five per lift and six per baggage train. Extra copies count. For example, two Express hubs and one lift can sort eight batches but send only five, even with eight eligible departures. The contract pays for up to twelve dispatched batches per day. Check **Sort**, **Ramp** and **Flights** to find the bottleneck.
+
+Temporary closures pause the contract when a required facility is unavailable. Waiting and sorted batches carry over. Changing carriers or contracts resets the queue. The belts illustrate district activity. Individual parcel labels are decorative.
+
 *Airport Pack 0.6.0 in Citystate Metropolis. The departures hall connects to international arrivals, security, two boarding piers and a raised drop-off road. [Browse in-game screenshots](Screenshots/README.md).*
 
 ## Development changes after 0.6.54
