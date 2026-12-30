@@ -159,6 +159,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M17 | Ready passengers board in queue order at their assigned doors. A longer walk to another door no longer holds the whole platform. A late passenger keeps the reserved spot for the next train. | [Independent tram and subway doors](Screenshots/M17-Ready.jpg). 16 split departures in both directions at 15, 30, 60 and 144 Hz. Two 1,024-passenger runs covered 16 lines with and without station lifts. | Development after 0.6.66. Live verification pending under M14. |
 | M13 | Package Airport Pack 0.6.67 for offline testing. | [Kitchen close-up](Screenshots/M13-Kitchen67.jpg) · [Offline results](Review/Offline-0.6.67.txt). Five archive files, 1,685,684 matching triangles, floor isolation and 1,800 synthetic frames. | Private, unlinked test package. Regular installation, live passenger behavior, audio and frame times remain under M14. |
 
+## Work after 0.6.67
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M16 | All 54 Aircraft designs get an individual registration. Select a parked plane to cycle seven finishes and set an unused number from 0001 to 9999. Special flights retain their original markings. | [Placed aircraft liveries](Screenshots/M16-Paint.jpg). Checked all 54 models, duplicate placement, number conflicts, allocation during a simulated circuit and a save round trip. | Development after 0.6.67. Live verification pending under M14. |
+
 ## 0.6.67 offline checkpoints
 
 [Results](Review/Offline-0.6.67.txt) · [Kitchen close-up](Screenshots/M13-Kitchen67.jpg)

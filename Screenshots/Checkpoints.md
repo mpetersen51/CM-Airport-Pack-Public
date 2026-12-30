@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M16 · Placed aircraft liveries
+
+Offline render of two A320s from the same reloaded layout. The near aircraft carries Pacific paint and AP-0157A. The far aircraft carries Cardinal paint and AP-9999A. The labels use the model attachment points and a substitute font.
+
+![Placed aircraft liveries](M16-Paint.jpg)
+
 ## M13 · Airport Pack 0.6.67
 
 The packaged audio check rejects a closer kitchen one floor away and keeps a nearby source on the current floor. This offline counter view uses the pack’s shop mesh and stand-in figures. The audible result still needs a live walkthrough.
