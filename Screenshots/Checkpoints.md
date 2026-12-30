@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M13 · Airport Pack 0.6.57
+
+This wide view brings together the stair and boarding tests. The station rider uses the lift and stair animation. The group at the tram comes from the transfer stress test. Only the transfer tickets contribute to the arrival total.
+
+![Passengers boarding beside the new stairwell](M13-Sky.jpg)
+
 ## M09 · Boarding the tram
 
 The traveler in green crosses the threshold. The next traveler waits clear of the door. The transfer test follows the ticket through a shared terminal and on to another line.

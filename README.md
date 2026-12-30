@@ -1,10 +1,12 @@
 # Airport Pack
 
-**[Browse all 1,762 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,763 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
 Build from a local flying club to an international hub. Explore 32 main terminals, tour the shops and compare aircraft on the ramp. The galleries distinguish staged game scenes, offline model renders and early design studies.
+
+[Latest offline previews](Screenshots/Checkpoints.md) · [0.6.57 report](Review/Offline-0.6.57.txt)
 
 | Explore | Guides |
 | --- | --- |
@@ -27,7 +29,15 @@ With no construction tool active, click the aircraft itself to see its flight st
 
 Build an airport in **Citystate Metropolis**, from a flying club with a single runway to a hub with widebody gates and international arrivals. Open **Roads → Airport Pack** and choose from **262 modules**, **68 aircraft** and **three complete layouts**. Add a hall, extend a concourse or attach another gate as your city grows.
 
-**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.56.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.57.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+
+### Connecting terminals in 0.6.57
+
+[![Passengers boarding next to the stairs at an elevated station](Screenshots/M13-Sky.jpg)](Screenshots/Checkpoints.md)
+
+To try a transfer, connect a main hall with no departures to a hall with a scheduled flight in the same district. Open **CM residents → Locate passenger** to follow a ticket through an intermediate stop or a change between the Sky tram and Subway. Walking time between a hall and its platform is estimated. CM controls which residents visit the airport.
+
+At elevated stations, the stairs and glass lifts now connect the street and both platforms visually. The riders on those stairs are local animations. Residents-only mode hides them. The [offline gallery](Screenshots/Checkpoints.md) also shows the daily shop statement, parcel register and rescue dispatch.
 
 ### Boarding and Underground Creator in 0.6.56
 
@@ -45,7 +55,7 @@ Select a Sky tram or Subway line under **Transit → Tram ticker**. Automatic sh
 
 Each connected line keeps its own choice in the city save. Walkways have no sign. The standalone station and shuttle displays read AIRPORT EXPRESS. The new 1.435 m track gauge runs under both end platforms.
 
-### Freight operations in the development build
+### Freight operations in 0.6.57
 
 Open **Operations → District office → Contracts & boarding** and select **Cargo**. Choose FedEx, UPS, DHL or Amazon Air. Place an Express parcel hub, a freight depot, a logistics hub or a 747 freight position and at least one piece of freight equipment. Schedule a freighter at a connected stand to see [the eight side-loading aircraft](Screenshots/README.md#freighter-loading). The BelugaXL loads over the cockpit.
 
@@ -53,7 +63,7 @@ Each open Express hub sorts four batches per day. The depot sorts six, the logis
 
 Temporary closures pause the contract when a required facility is unavailable. Waiting and sorted batches carry over. Changing carriers or contracts resets the queue. The belts illustrate district activity. Individual parcel labels are decorative.
 
-In the [development build](Screenshots/Checkpoints.md), open **District office → Contracts → Cargo → Parcel register** and select a load. In district 7, for example, parcel **2.03-01-001** belongs to the first load accepted on day 3 of month 2. Use **Next parcel** to inspect the rest of that load. At daily close, the oldest sorted loads are matched to completed contract departures in order. The register shows the waiting and sorted queues plus the latest day’s shipments. Older loads with no intake record are marked **Legacy**.
+In [0.6.57](Screenshots/Checkpoints.md), open **District office → Contracts → Cargo → Parcel register** and select a load. In district 7, for example, parcel **2.03-01-001** belongs to the first load accepted on day 3 of month 2. Use **Next parcel** to inspect the rest of that load. At daily close, the oldest sorted loads are matched to completed contract departures in order. The register shows the waiting and sorted queues plus the latest day’s shipments. Older loads with no intake record are marked **Legacy**.
 
 *Airport Pack 0.6.0 in Citystate Metropolis. The departures hall connects to international arrivals, security, two boarding piers and a raised drop-off road. [Browse in-game screenshots](Screenshots/README.md).*
 
@@ -683,7 +693,7 @@ Placed staff contribute to the airport simulation. Citystate employment is handl
 
 ![Open rescue bays and aircraft maintenance hangar](Screenshots/Bays.jpg)
 
-The crash response base combines open and closed stalls with a working shutter and moving rescue truck. Slide the camera down to see the equipment racks, overhead trusses and lighting. The regional and widebody hangars have sliding doors and maintenance floors. In 0.6.56 the individual buildings cycle on a timer. In the [development previews](Screenshots/Checkpoints.md), an emergency calls the nearest available rescue crew in the district. Aircraft on approach take priority over inspections and repairs. The smaller Rescue vehicle bay, the Crash response base and Terminal D show a green light only when the shutter is clear. One moving truck represents each station’s active crews. Its animation ends on the apron.
+The crash response base combines open and closed stalls with a working shutter and moving rescue truck. Slide the camera down to see the equipment racks, overhead trusses and lighting. The regional and widebody hangars have sliding doors and maintenance floors. In [0.6.57](Screenshots/Checkpoints.md), an emergency calls the nearest available rescue crew in the district. Aircraft on approach take priority over inspections and repairs. The smaller Rescue vehicle bay, the Crash response base and Terminal D show a green light only when the shutter is clear. One moving truck represents each station’s active crews. Its animation ends on the apron.
 
 ## Ground handling and airfield
 
