@@ -4,6 +4,7 @@
 
 | Preview | Preview |
 | --- | --- |
+| [![M17 PlatformWalk](../Screenshots/M17-PlatformWalk.jpg)](../Screenshots/M17-PlatformWalk.jpg)<br>M17 PlatformWalk | [![M17 Queue](../Screenshots/M17-Queue.jpg)](../Screenshots/M17-Queue.jpg)<br>M17 Queue |
 | [![M17 RailBoard](../Screenshots/M17-RailBoard.jpg)](../Screenshots/M17-RailBoard.jpg)<br>M17 RailBoard | [![M17 RailExit](../Screenshots/M17-RailExit.jpg)](../Screenshots/M17-RailExit.jpg)<br>M17 RailExit |
 | [![M17 RailWalk](../Screenshots/M17-RailWalk.jpg)](../Screenshots/M17-RailWalk.jpg)<br>M17 RailWalk | [![M17 Ready](../Screenshots/M17-Ready.jpg)](../Screenshots/M17-Ready.jpg)<br>M17 Ready |
 | [![M17 Shuttle](../Screenshots/M17-Shuttle.jpg)](../Screenshots/M17-Shuttle.jpg)<br>M17 Shuttle | [![M17 ShuttleDown](../Screenshots/M17-ShuttleDown.jpg)](../Screenshots/M17-ShuttleDown.jpg)<br>M17 ShuttleDown |
@@ -15,4 +16,3 @@
 | [![M18 Register](../Screenshots/M18-Register.png)](../Screenshots/M18-Register.png)<br>M18 Register | [![M18 SortScan](../Screenshots/M18-SortScan.jpg)](../Screenshots/M18-SortScan.jpg)<br>M18 SortScan |
 | [![M18 Sorter](../Screenshots/M18-Sorter.jpg)](../Screenshots/M18-Sorter.jpg)<br>M18 Sorter | [![M19 Boarding](../Screenshots/M19-Boarding.jpg)](../Screenshots/M19-Boarding.jpg)<br>M19 Boarding |
 | [![M19 Delivery](../Screenshots/M19-Delivery.jpg)](../Screenshots/M19-Delivery.jpg)<br>M19 Delivery | [![M19 Gate](../Screenshots/M19-Gate.jpg)](../Screenshots/M19-Gate.jpg)<br>M19 Gate |
-| [![M19 Kitchen](../Screenshots/M19-Kitchen.jpg)](../Screenshots/M19-Kitchen.jpg)<br>M19 Kitchen | [![M19 PlatformCase](../Screenshots/M19-PlatformCase.jpg)](../Screenshots/M19-PlatformCase.jpg)<br>M19 PlatformCase |

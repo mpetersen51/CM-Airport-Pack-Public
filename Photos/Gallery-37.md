@@ -4,9 +4,10 @@
 
 | Preview | Preview |
 | --- | --- |
-| [![M14 View](../Screenshots/M14-View.jpg)](../Screenshots/M14-View.jpg)<br>M14 View | [![M15 DeskClear](../Screenshots/M15-DeskClear.jpg)](../Screenshots/M15-DeskClear.jpg)<br>M15 DeskClear |
-| [![M15 Dulles](../Screenshots/M15-Dulles.jpg)](../Screenshots/M15-Dulles.jpg)<br>M15 Dulles | [![M15 Peak](../Screenshots/M15-Peak.jpg)](../Screenshots/M15-Peak.jpg)<br>M15 Peak |
-| [![M15 Protected](../Screenshots/M15-Protected.jpg)](../Screenshots/M15-Protected.jpg)<br>M15 Protected | [![M16 Paint](../Screenshots/M16-Paint.jpg)](../Screenshots/M16-Paint.jpg)<br>M16 Paint |
+| [![M14 View](../Screenshots/M14-View.jpg)](../Screenshots/M14-View.jpg)<br>M14 View | [![M15 Chapel](../Screenshots/M15-Chapel.jpg)](../Screenshots/M15-Chapel.jpg)<br>M15 Chapel |
+| [![M15 DeskClear](../Screenshots/M15-DeskClear.jpg)](../Screenshots/M15-DeskClear.jpg)<br>M15 DeskClear | [![M15 Dulles](../Screenshots/M15-Dulles.jpg)](../Screenshots/M15-Dulles.jpg)<br>M15 Dulles |
+| [![M15 Peak](../Screenshots/M15-Peak.jpg)](../Screenshots/M15-Peak.jpg)<br>M15 Peak | [![M15 Protected](../Screenshots/M15-Protected.jpg)](../Screenshots/M15-Protected.jpg)<br>M15 Protected |
+| [![M15 Suite](../Screenshots/M15-Suite.jpg)](../Screenshots/M15-Suite.jpg)<br>M15 Suite | [![M16 Paint](../Screenshots/M16-Paint.jpg)](../Screenshots/M16-Paint.jpg)<br>M16 Paint |
 | [![M17 Alight](../Screenshots/M17-Alight.jpg)](../Screenshots/M17-Alight.jpg)<br>M17 Alight | [![M17 Arrival CM](../Screenshots/M17-Arrival-CM.jpg)](../Screenshots/M17-Arrival-CM.jpg)<br>M17 Arrival CM |
 | [![M17 Arrival](../Screenshots/M17-Arrival.jpg)](../Screenshots/M17-Arrival.jpg)<br>M17 Arrival | [![M17 Ascent](../Screenshots/M17-Ascent.jpg)](../Screenshots/M17-Ascent.jpg)<br>M17 Ascent |
 | [![M17 BoardCounts](../Screenshots/M17-BoardCounts.jpg)](../Screenshots/M17-BoardCounts.jpg)<br>M17 BoardCounts | [![M17 Climb](../Screenshots/M17-Climb.jpg)](../Screenshots/M17-Climb.jpg)<br>M17 Climb |
@@ -15,4 +16,3 @@
 | [![M17 FindTram](../Screenshots/M17-FindTram.jpg)](../Screenshots/M17-FindTram.jpg)<br>M17 FindTram | [![M17 HallRide](../Screenshots/M17-HallRide.jpg)](../Screenshots/M17-HallRide.jpg)<br>M17 HallRide |
 | [![M17 Landing](../Screenshots/M17-Landing.jpg)](../Screenshots/M17-Landing.jpg)<br>M17 Landing | [![M17 LiftEntry](../Screenshots/M17-LiftEntry.jpg)](../Screenshots/M17-LiftEntry.jpg)<br>M17 LiftEntry |
 | [![M17 LiftExit](../Screenshots/M17-LiftExit.jpg)](../Screenshots/M17-LiftExit.jpg)<br>M17 LiftExit | [![M17 Onboard](../Screenshots/M17-Onboard.jpg)](../Screenshots/M17-Onboard.jpg)<br>M17 Onboard |
-| [![M17 PlatformWalk](../Screenshots/M17-PlatformWalk.jpg)](../Screenshots/M17-PlatformWalk.jpg)<br>M17 PlatformWalk | [![M17 Queue](../Screenshots/M17-Queue.jpg)](../Screenshots/M17-Queue.jpg)<br>M17 Queue |

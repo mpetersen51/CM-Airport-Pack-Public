@@ -247,6 +247,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M19 | Rolling sound follows the train during platform walks. Door cues play at the stop, with silence on pause or inside the lift. | [Hear the train approach](Screenshots/M19-TrainArrival.jpg). 24 arrivals and 24 departures on 48, 300 and 1,200 m routes in both directions at four update rates. Camera movement and route resets produced no false arrival cues. | Included in 0.6.77. Live verification pending under M14. |
 | M13 | Check the 0.6.77 station walkthrough in the private archive | [Platform view](Screenshots/M13-Platform77.jpg). Matched five packaged files, 47 earlier releases across 15 layouts and 114 preview hashes. | Live checks pending under M14. |
 
+## Work after 0.6.77
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M15 | Tracked passengers can stop at a chapel, nursing pod, pet relief area, play corner or first-class suite. Their ticket shows the visit, and they return to the same side of security. | [Inside the quiet chapel](Screenshots/M15-Chapel.jpg). [First-class suite](Screenshots/M15-Suite.jpg). 40 round trips across five rooms, four orientations and both sides of TSA. Checked 99,744 positions, competing tickets, room removal and reload at the aisle. No sale is recorded. | Development after 0.6.77. Live verification pending under M14. |
+
 ## 0.6.77 offline checkpoints
 
 [Results](Review/Offline-0.6.77.txt) · [Platform view](Screenshots/M13-Platform77.jpg)

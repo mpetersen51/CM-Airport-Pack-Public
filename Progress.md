@@ -542,3 +542,9 @@ Use a city copy. This package retains layout 31 and requires live validation und
 [Offline report](Review/Offline-0.6.77.txt) · [Release checks](Milestones.md#0677-offline-checkpoints) · [Platform view](Screenshots/M13-Platform77.jpg)
 
 Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
+
+## Work after 0.6.77
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M15 | Tracked passengers can stop at a chapel, nursing pod, pet relief area, play corner or first-class suite. Their ticket shows the visit, and they return to the same side of security. | [Inside the quiet chapel](Screenshots/M15-Chapel.jpg). [First-class suite](Screenshots/M15-Suite.jpg). 40 round trips across five rooms, four orientations and both sides of TSA. Checked 99,744 positions, competing tickets, room removal and reload at the aisle. No sale is recorded. | Development after 0.6.77. Live verification pending under M14. |

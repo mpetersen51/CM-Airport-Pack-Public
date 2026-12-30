@@ -108,6 +108,16 @@ Platform B with the train approaching, doors closed. This offline render shows t
 
 ![Hear the train approach](M19-TrainArrival.jpg)
 
+## M15 · Inside the quiet chapel
+
+A visitor pauses between pews before returning to the public aisle. Both offline views use the furnishing meshes and visitor positions from the test, with stand-in people and studio lighting.
+
+![Inside the quiet chapel](M15-Chapel.jpg)
+
+A visitor just inside a first-class suite. Other passengers skip an occupied room.
+
+![First-class suite entrance](M15-Suite.jpg)
+
 ## M13 · Platform view
 
 Looking along platform A toward the exit lift. The railcar comes from the verified 0.6.77 archive. This offline render uses the boarding replay with stand-in travelers and studio lighting.
