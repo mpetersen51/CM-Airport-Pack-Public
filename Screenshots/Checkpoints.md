@@ -2,6 +2,14 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M17 · Subway lift doors
+
+The offline replay follows the same ticket between two stations. The sliding doors respond to the nearest traveler at each entrance. These views show the platform level in development after 0.6.62.
+
+![A passenger with a suitcase steps out of the lift at the departure station](M17-LiftEntry.jpg)
+
+![The same passenger enters the exit lift while the train pulls away](M17-LiftExit.jpg)
+
 ## M14 · Opening day and the next morning
 
 The first [reload scenario](../Review/Opening-Reload.md) connects Indianapolis and Sydney. These Blender views use exported terminal geometry and stand-in passengers. The replay checks the records for each store separately.
