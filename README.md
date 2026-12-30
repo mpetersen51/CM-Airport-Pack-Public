@@ -13,7 +13,7 @@ Build from a local flying club to an international hub. Explore 32 main terminal
 | Operations | [Activity by asset](Activity.md) · [Catalog](Catalog.md) · [Progress](Progress.md) · [Milestones](Milestones.md) |
 | Design | [Concept art](Art/Prompts.md) · [References](References.md) · [Terminal review](Review/Terminal-QA-0.6.26.md) |
 
-This public showcase contains images, guides and test reports only. The release notes describe features at the time of each build. Offline checks use simulated scenarios. The live review remains pending.
+This public showcase contains images, guides and test reports only. The release notes describe features at the time of each build. Offline checks use simulated scenarios. Live testing began in a temporary Indianapolis and Sydney airport. See the milestone log for the checks still open.
 
 ## Airport guide and release notes
 
@@ -30,6 +30,24 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 328 designs with pictures](Gallery.md)** · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 *Airport Pack 0.6.0 in Citystate Metropolis. The departures hall connects to international arrivals, security, two boarding piers and a raised drop-off road. [Browse in-game screenshots](Screenshots/README.md).*
+
+## Airport Pack 0.6.54 · Runway material fix
+
+[Test results](Review/Offline-0.6.54.txt) · [Milestones and remaining checks](Milestones.md)
+
+**Use this build in place of 0.6.53.** Runway wear could interrupt flight updates when a city used custom hubs without the generic domestic terminal. Runways, freight equipment, cargo doors and boarding lifts now share a material set that loads independently.
+
+The separate live walkthrough reached Indianapolis check-in with a sky tunnel to Sydney, a two-level underground mall, 64 shops and two scheduled aircraft. The new test city had no residents and recorded no initial sales. The regular package lets you build your own layout. Layout v29 and concessions v3 are unchanged.
+
+## Airport Pack 0.6.53 · Test build
+
+[Test results](Review/Offline-0.6.53.txt) · [Milestones and remaining checks](Milestones.md)
+
+Use a new test city or a copy of a save. This build uses layout v29 and concessions v3. An older build such as 0.6.25 cannot reopen a layout saved by this version. CM loaded all 328 selections in the startup check. The following scenarios passed in the offline simulation.
+
+- **Gallery dining.** Put a food vendor in an L2 gallery bay and place seats in another empty L2 unit. Keep the path from the aisle to the seat clear. Watch a diner return to the same stairs or lift after eating.
+- **Specialist dispatch.** The contracts panel shows open slots. Booking the last one holds it until return or cancellation. A local factory needs an aircraft ready for inspection before you can book its test flight.
+- **Trams and subways.** Edit a stop while a train is moving. Watch the countdown and the current leg. A train skips boarding at a closed stop. Keep at least two stops open for service.
 
 ## Airport Pack 0.6.52 · Offline test build
 
