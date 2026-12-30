@@ -2,6 +2,16 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M09 · From the curb to check-in
+
+Three travelers leave separate seats at the terminal curb. The traffic replay swapped the occupants before releasing them. This view shows their positions 0.6 seconds into a group walk without a road delay.
+
+![Three travelers walking past their curbside seats](M09-Curb.jpg)
+
+At 3.95 seconds, two have turned toward the doors and the third is approaching the corner. The Blender views use the pack’s terminal and bench meshes with stand-in travelers at simulated positions. CM controls the native seat assignments in play.
+
+![Travelers turning toward the check-in entrance](M09-Turn.jpg)
+
 ## M17 · From street level to the Sky tram
 
 At 20 seconds, four ticket holders are reaching the top landing on this side of the elevated station. The other four are climbing the opposite stairs. They missed a train 6 seconds earlier.
