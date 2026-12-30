@@ -641,3 +641,9 @@ Use a city copy. This package retains layout 31 and requires live validation und
 [Offline report](Review/Offline-0.6.84.txt) · [Release checks](Milestones.md#0684-offline-checkpoints) · [Document reader](Screenshots/M13-Reader84.jpg)
 
 Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
+
+## Work after 0.6.84
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M17 | Keep pickup times, both curb levels, rental shuttle loads and staff parking across same-day reloads. New depots wait for an assignment. | [Arrivals after reload](Screenshots/M17-CurbReturn.jpg). Compared 155,844 site samples over two reloads in two districts. Checked closures, changed uses, a removed curb and a new depot. Missing or rejected dispatch files leave settlement alone. | Development after 0.6.84. Live verification pending under M14. |

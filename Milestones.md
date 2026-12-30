@@ -304,6 +304,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M11 | Watch the document reader, scanner and tray monitor change as passengers pass through each security lane. Closing a lane clears its displays. | [Checkpoint screens](Screenshots/M11-Scan.jpg). [Closed lane](Screenshots/M11-Closed.jpg). Checked all 408 monitors in 34 halls, 544 crossings at 15–144 Hz, six scanning stages and 33 shared pages. | Included in 0.6.84. Live verification pending under M14. |
 | M13 | Verify the 0.6.84 archive and terminal display pages | [Document reader](Screenshots/M13-Reader84.jpg). Compared all pixels on 33 checkpoint pages and 64 tenant pages using a shared diagnostic font pattern. Checked 54 historical writers, 15 save formats and 147 preview hashes. | Live checks pending under M14. |
 
+## Work after 0.6.84
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M17 | Keep pickup times, both curb levels, rental shuttle loads and staff parking across same-day reloads. New depots wait for an assignment. | [Arrivals after reload](Screenshots/M17-CurbReturn.jpg). Compared 155,844 site samples over two reloads in two districts. Checked closures, changed uses, a removed curb and a new depot. Missing or rejected dispatch files leave settlement alone. | Development after 0.6.84. Live verification pending under M14. |
+
 ## 0.6.84 offline checkpoints
 
 [Results](Review/Offline-0.6.84.txt) · [Document reader](Screenshots/M13-Reader84.jpg)

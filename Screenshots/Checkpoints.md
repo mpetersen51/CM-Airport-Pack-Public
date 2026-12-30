@@ -222,6 +222,12 @@ Offline views of lane 02 in Indianapolis. The status and position of the scan fo
 
 ![Checkpoint screens](M11-Scan.jpg)
 
+## M17 · Arrivals after reload
+
+Offline view at 05:03 after the second reload. The lower pickup is stopped beside Airport Express. This replay uses the pack’s fallback van. CM can substitute its own car art. The optional airport-curbs.bin file preserves the day’s dispatches. Older saves start a new timetable at the next settlement.
+
+![Arrivals after reload](M17-CurbReturn.jpg)
+
 ## M13 · Document reader
 
 The Indianapolis document reader responds to a simulated traveler approaching lane 02. This offline render uses the packaged font atlas. The card is a symbol and contains no personal data.
