@@ -2,6 +2,14 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M13 · Airport Pack 0.6.65
+
+[Offline report](../Review/Offline-0.6.65.txt) · [Milestone plan](../Milestones.md#0665-offline-checkpoints)
+
+This angle shows the counter approach, case and neighboring positions together. The test matched every fixture triangle in 67 shops and seven upright cases against the packaged DLL. The offline render uses stand-in people, staged poses and recreated lettering. Live passenger and sound checks remain open.
+
+![Three customers and a suitcase at the lower concourse coffee counter](M13-Counter65.jpg)
+
 ## M04 · Room for three
 
 The ticket holder has the middle position. Each background route approaches a different side of the counter. This staged offline view combines three sampled positions using stand-in travelers, recreated lettering and the shop and luggage meshes. Only the ticket holder contributes an order here.
