@@ -1,4 +1,4 @@
-# Earlier test scenes · 265–288
+# Earlier test scenes · 241–264
 
 [Photo index](README.md) · [Airport Pack](../README.md)
 
@@ -6,15 +6,15 @@ These staged scenes come from earlier test sessions. Layouts and controls can di
 
 | Preview | Preview |
 | --- | --- |
-| [![Freight](../Archive/Session-10/Freight.jpg)](../Archive/Session-10/Freight.jpg)<br>Freight · Session 10 | [![Gateway](../Archive/Session-10/Gateway.jpg)](../Archive/Session-10/Gateway.jpg)<br>Gateway · Session 10 |
-| [![Hotel](../Archive/Session-10/Hotel.jpg)](../Archive/Session-10/Hotel.jpg)<br>Hotel · Session 10 | [![Hub](../Archive/Session-10/Hub.jpg)](../Archive/Session-10/Hub.jpg)<br>Hub · Session 10 |
-| [![Landmark](../Archive/Session-10/Landmark.jpg)](../Archive/Session-10/Landmark.jpg)<br>Landmark · Session 10 | [![Name](../Archive/Session-10/Name.jpg)](../Archive/Session-10/Name.jpg)<br>Name · Session 10 |
-| [![Night](../Archive/Session-10/Night.jpg)](../Archive/Session-10/Night.jpg)<br>Night · Session 10 | [![Plaza](../Archive/Session-10/Plaza.jpg)](../Archive/Session-10/Plaza.jpg)<br>Plaza · Session 10 |
-| [![Queen](../Archive/Session-10/Queen.jpg)](../Archive/Session-10/Queen.jpg)<br>Queen · Session 10 | [![Rail](../Archive/Session-10/Rail.jpg)](../Archive/Session-10/Rail.jpg)<br>Rail · Session 10 |
-| [![Ramp](../Archive/Session-10/Ramp.jpg)](../Archive/Session-10/Ramp.jpg)<br>Ramp · Session 10 | [![Regional](../Archive/Session-10/Regional.jpg)](../Archive/Session-10/Regional.jpg)<br>Regional · Session 10 |
-| [![Rescue](../Archive/Session-10/Rescue.jpg)](../Archive/Session-10/Rescue.jpg)<br>Rescue · Session 10 | [![Summit](../Archive/Session-10/Summit.jpg)](../Archive/Session-10/Summit.jpg)<br>Summit · Session 10 |
-| [![Terminal](../Archive/Session-10/Terminal.jpg)](../Archive/Session-10/Terminal.jpg)<br>Terminal · Session 10 | [![Threshold](../Archive/Session-10/Threshold.jpg)](../Archive/Session-10/Threshold.jpg)<br>Threshold · Session 10 |
-| [![Tower](../Archive/Session-10/Tower.jpg)](../Archive/Session-10/Tower.jpg)<br>Tower · Session 10 | [![Widebody](../Archive/Session-10/Widebody.jpg)](../Archive/Session-10/Widebody.jpg)<br>Widebody · Session 10 |
-| [![Approach](../Archive/Session-11/Approach.jpg)](../Archive/Session-11/Approach.jpg)<br>Approach · Session 11 | [![Cargo](../Archive/Session-11/Cargo.jpg)](../Archive/Session-11/Cargo.jpg)<br>Cargo · Session 11 |
-| [![Customs](../Archive/Session-11/Customs.jpg)](../Archive/Session-11/Customs.jpg)<br>Customs · Session 11 | [![Dusk](../Archive/Session-11/Dusk.jpg)](../Archive/Session-11/Dusk.jpg)<br>Dusk · Session 11 |
-| [![Evening](../Archive/Session-11/Evening.jpg)](../Archive/Session-11/Evening.jpg)<br>Evening · Session 11 | [![Gateway](../Archive/Session-11/Gateway.jpg)](../Archive/Session-11/Gateway.jpg)<br>Gateway · Session 11 |
+| [![Summit](../Archive/Session-09/Summit.jpg)](../Archive/Session-09/Summit.jpg)<br>Summit · Session 09 | [![Terminal](../Archive/Session-09/Terminal.jpg)](../Archive/Session-09/Terminal.jpg)<br>Terminal · Session 09 |
+| [![Threshold](../Archive/Session-09/Threshold.jpg)](../Archive/Session-09/Threshold.jpg)<br>Threshold · Session 09 | [![Tower](../Archive/Session-09/Tower.jpg)](../Archive/Session-09/Tower.jpg)<br>Tower · Session 09 |
+| [![Widebody](../Archive/Session-09/Widebody.jpg)](../Archive/Session-09/Widebody.jpg)<br>Widebody · Session 09 | [![Approach](../Archive/Session-10/Approach.jpg)](../Archive/Session-10/Approach.jpg)<br>Approach · Session 10 |
+| [![ATC](../Archive/Session-10/ATC.jpg)](../Archive/Session-10/ATC.jpg)<br>ATC · Session 10 | [![BlueHour](../Archive/Session-10/BlueHour.jpg)](../Archive/Session-10/BlueHour.jpg)<br>BlueHour · Session 10 |
+| [![Build](../Archive/Session-10/Build.jpg)](../Archive/Session-10/Build.jpg)<br>Build · Session 10 | [![BusinessRamp](../Archive/Session-10/BusinessRamp.jpg)](../Archive/Session-10/BusinessRamp.jpg)<br>BusinessRamp · Session 10 |
+| [![Cab](../Archive/Session-10/Cab.jpg)](../Archive/Session-10/Cab.jpg)<br>Cab · Session 10 | [![Cargo](../Archive/Session-10/Cargo.jpg)](../Archive/Session-10/Cargo.jpg)<br>Cargo · Session 10 |
+| [![Connections](../Archive/Session-10/Connections.jpg)](../Archive/Session-10/Connections.jpg)<br>Connections · Session 10 | [![Control](../Archive/Session-10/Control.jpg)](../Archive/Session-10/Control.jpg)<br>Control · Session 10 |
+| [![Customs](../Archive/Session-10/Customs.jpg)](../Archive/Session-10/Customs.jpg)<br>Customs · Session 10 | [![D1](../Archive/Session-10/D1.jpg)](../Archive/Session-10/D1.jpg)<br>D1 · Session 10 |
+| [![D2](../Archive/Session-10/D2.jpg)](../Archive/Session-10/D2.jpg)<br>D2 · Session 10 | [![Departures](../Archive/Session-10/Departures.jpg)](../Archive/Session-10/Departures.jpg)<br>Departures · Session 10 |
+| [![District](../Archive/Session-10/District.jpg)](../Archive/Session-10/District.jpg)<br>District · Session 10 | [![Doors](../Archive/Session-10/Doors.jpg)](../Archive/Session-10/Doors.jpg)<br>Doors · Session 10 |
+| [![Dusk](../Archive/Session-10/Dusk.jpg)](../Archive/Session-10/Dusk.jpg)<br>Dusk · Session 10 | [![Evening](../Archive/Session-10/Evening.jpg)](../Archive/Session-10/Evening.jpg)<br>Evening · Session 10 |
+| [![Executive](../Archive/Session-10/Executive.jpg)](../Archive/Session-10/Executive.jpg)<br>Executive · Session 10 | [![FlightDeck](../Archive/Session-10/FlightDeck.jpg)](../Archive/Session-10/FlightDeck.jpg)<br>FlightDeck · Session 10 |

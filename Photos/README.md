@@ -2,7 +2,7 @@
 
 [Showcase](../README.md) · [Terminal guide](../Review/Terminal-Architecture-32/README.md) · [Scenes by version](../Screenshots/README.md)
 
-Browse 1,802 images. Each page has at most 24 previews. Select a preview to view the full image. The collection includes game captures, offline renders, plan drawings, interface icons and separate concept studies.
+Browse 1,804 images. Each page has at most 24 previews. Select a preview to view the full image. The collection includes game captures, offline renders, plan drawings, interface icons and separate concept studies.
 
 | Collection | Images | Pages |
 | --- | ---: | --- |
@@ -11,8 +11,8 @@ Browse 1,802 images. Each page has at most 24 previews. Select a preview to view
 | Aircraft | 68 | [1–24](Gallery-03.md) [25–48](Gallery-04.md) [49–68](Gallery-05.md) |
 | Asset gallery | 299 | [1–24](Gallery-06.md) [25–48](Gallery-07.md) [49–72](Gallery-08.md) [73–96](Gallery-09.md) [97–120](Gallery-10.md) [121–144](Gallery-11.md) [145–168](Gallery-12.md) [169–192](Gallery-13.md) [193–216](Gallery-14.md) [217–240](Gallery-15.md) [241–264](Gallery-16.md) [265–288](Gallery-17.md) [289–299](Gallery-18.md) |
 | Terminal architecture | 181 | [1–24](Gallery-19.md) [25–48](Gallery-20.md) [49–72](Gallery-21.md) [73–96](Gallery-22.md) [97–120](Gallery-23.md) [121–144](Gallery-24.md) [145–168](Gallery-25.md) [169–181](Gallery-26.md) |
-| Scenes and close-ups | 359 | [1–24](Gallery-27.md) [25–48](Gallery-28.md) [49–72](Gallery-29.md) [73–96](Gallery-30.md) [97–120](Gallery-31.md) [121–144](Gallery-32.md) [145–168](Gallery-33.md) [169–192](Gallery-34.md) [193–216](Gallery-35.md) [217–240](Gallery-36.md) [241–264](Gallery-37.md) [265–288](Gallery-38.md) [289–312](Gallery-39.md) [313–336](Gallery-40.md) [337–359](Gallery-41.md) |
-| Terminal plans | 34 | [1–24](Gallery-42.md) [25–34](Gallery-43.md) |
-| Studies and details | 39 | [1–24](Gallery-44.md) [25–39](Gallery-45.md) |
-| Model studies | 119 | [1–24](Gallery-46.md) [25–48](Gallery-47.md) [49–72](Gallery-48.md) [73–96](Gallery-49.md) [97–119](Gallery-50.md) |
-| Earlier test scenes | 686 | [1–24](Gallery-51.md) [25–48](Gallery-52.md) [49–72](Gallery-53.md) [73–96](Gallery-54.md) [97–120](Gallery-55.md) [121–144](Gallery-56.md) [145–168](Gallery-57.md) [169–192](Gallery-58.md) [193–216](Gallery-59.md) [217–240](Gallery-60.md) [241–264](Gallery-61.md) [265–288](Gallery-62.md) [289–312](Gallery-63.md) [313–336](Gallery-64.md) [337–360](Gallery-65.md) [361–384](Gallery-66.md) [385–408](Gallery-67.md) [409–432](Gallery-68.md) [433–456](Gallery-69.md) [457–480](Gallery-70.md) [481–504](Gallery-71.md) [505–528](Gallery-72.md) [529–552](Gallery-73.md) [553–576](Gallery-74.md) [577–600](Gallery-75.md) [601–624](Gallery-76.md) [625–648](Gallery-77.md) [649–672](Gallery-78.md) [673–686](Gallery-79.md) |
+| Scenes and close-ups | 361 | [1–24](Gallery-27.md) [25–48](Gallery-28.md) [49–72](Gallery-29.md) [73–96](Gallery-30.md) [97–120](Gallery-31.md) [121–144](Gallery-32.md) [145–168](Gallery-33.md) [169–192](Gallery-34.md) [193–216](Gallery-35.md) [217–240](Gallery-36.md) [241–264](Gallery-37.md) [265–288](Gallery-38.md) [289–312](Gallery-39.md) [313–336](Gallery-40.md) [337–360](Gallery-41.md) [361–361](Gallery-42.md) |
+| Terminal plans | 34 | [1–24](Gallery-43.md) [25–34](Gallery-44.md) |
+| Studies and details | 39 | [1–24](Gallery-45.md) [25–39](Gallery-46.md) |
+| Model studies | 119 | [1–24](Gallery-47.md) [25–48](Gallery-48.md) [49–72](Gallery-49.md) [73–96](Gallery-50.md) [97–119](Gallery-51.md) |
+| Earlier test scenes | 686 | [1–24](Gallery-52.md) [25–48](Gallery-53.md) [49–72](Gallery-54.md) [73–96](Gallery-55.md) [97–120](Gallery-56.md) [121–144](Gallery-57.md) [145–168](Gallery-58.md) [169–192](Gallery-59.md) [193–216](Gallery-60.md) [217–240](Gallery-61.md) [241–264](Gallery-62.md) [265–288](Gallery-63.md) [289–312](Gallery-64.md) [313–336](Gallery-65.md) [337–360](Gallery-66.md) [361–384](Gallery-67.md) [385–408](Gallery-68.md) [409–432](Gallery-69.md) [433–456](Gallery-70.md) [457–480](Gallery-71.md) [481–504](Gallery-72.md) [505–528](Gallery-73.md) [529–552](Gallery-74.md) [553–576](Gallery-75.md) [577–600](Gallery-76.md) [601–624](Gallery-77.md) [625–648](Gallery-78.md) [649–672](Gallery-79.md) [673–686](Gallery-80.md) |

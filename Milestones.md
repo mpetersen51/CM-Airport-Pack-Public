@@ -105,6 +105,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M19 | Announce the flight and gate and highlight the active departure | 384 spoken combinations across 24 airlines and four language settings. Matched 42 embedded speech fragments and checked 32 board pages. Standard calls took at most 7.25 s. [Gate change](Screenshots/M19-Gate.jpg) · [Boarding](Screenshots/M19-Boarding.jpg) | Development after 0.6.61. Verify intelligibility, overlap and throughput during live multilingual operations under M14. |
 | M13 | Package the station lifts, subway walks and flight announcements together | [Offline report](Review/Offline-0.6.62.txt) · [French boarding call](Screenshots/M13-Departure.jpg). Checked 30 previous save writers and 384 announcements using both source audio and embedded audio. | M14 remains open for live acceptance in a populated city. |
 
+## Work after 0.6.62
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M14 | Rehearse opening day and two reloads across 16 pairs of main terminals | Both entrances still reached all 64 underground shops on regular and step-free paths. Across the 32 halls and their concourses, 160 late purchases posted once on day two. [Results](Review/Opening-Reload.md) · [Indianapolis](Screenshots/M14-Indianapolis.jpg) · [Sydney](Screenshots/M14-Sydney.jpg) | Offline component test only. A populated CM save, native payments and live performance remain unverified. |
+
 ## 0.6.62 offline checkpoints
 
 [Results](Review/Offline-0.6.62.txt) · [Departure hall](Screenshots/M13-Departure.jpg)

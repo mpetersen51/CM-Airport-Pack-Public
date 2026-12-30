@@ -2,6 +2,14 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M14 · Opening day and the next morning
+
+The first [reload scenario](../Review/Opening-Reload.md) connects Indianapolis and Sydney. These Blender views use exported terminal geometry and stand-in passengers. The replay checks the records for each store separately.
+
+![Indianapolis departures counters with the upper retail gallery in view](M14-Indianapolis.jpg)
+
+![Costa Coffee and concourse seating at the Sydney terminal](M14-Sydney.jpg)
+
 ## M13 · Airport Pack 0.6.62
 
 The departure board in the Indianapolis model shows the call for boarding group two on Air France flight 103 to Paris. This offline render uses a sample timetable, stand-in passengers and the French board layout from the announcement test. The test reads the speech clips directly from the packaged mod.
