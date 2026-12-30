@@ -2,6 +2,20 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M19 · Indianapolis reclaim screens
+
+These offline views follow the twelve checked bags from stand D4 across the two floors at IND. Each sign uses the status of the tags assigned to that belt. The two faces show the same message. When several stands share a carousel, the header switches stands every five seconds.
+
+![Belt 01 showing D4 bags on the way](M19-Transit.jpg)
+
+On the lower level, the first three of six bags have arrived. The safety line stays on screen as the status changes.
+
+![Belt 01 showing bags arriving from D4](M19-Delivery.jpg)
+
+The upper level handles the other six. The board shows when cases are on the belt. It returns to the terminal’s standard heading after the outstanding claim samples clear.
+
+![Belt 02 showing bags from D4 on the upper carousel](M19-Upper.jpg)
+
 ## M08 · From stand D4 to domestic reclaim
 
 The domestic terminal test follows twelve checked bags on an A320. The renders use the terminal geometry, moving slats and case positions from the offline test. Travelers are omitted so the belt stays in view. The counts cover the whole loop, including the far side behind the sign.

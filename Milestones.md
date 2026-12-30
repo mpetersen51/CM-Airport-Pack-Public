@@ -73,6 +73,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | --- | --- | --- | --- |
 | M07 | Match the baggage cart racks to departure tags and arriving luggage | 239,200 frames over four rates, both trailer sizes, full suite and 18 references passed. [24 outgoing](Screenshots/M07-Outbound.jpg), [empty at the hold](Screenshots/M07-Hold.jpg), [8 returning](Screenshots/M07-Reclaim.jpg). | Up to ten cases per trailer represent the full tag count. Live handling and native traffic still need M14. |
 | M08 | Follow arriving tags from the aircraft hold to the correct reclaim belt | 5,854 frames at four rates, two gates, a blocked service road, cancelled assignments and 20,000 idle checks. Full offline suite and 18 references passed. [Empty](Screenshots/M08-Waiting.jpg) · [First six](Screenshots/M08-FirstSix.jpg) · [Delivered](Screenshots/M08-Delivered.jpg) | Applies to outstanding customs and reclaim tickets. Completed trips use replay and daily settlement stays unchanged. M14 live confirmation pending. |
+| M19 | Show stand and delivery status on both sides of each reclaim sign | Checked 132 sign faces in 34 terminals, two simultaneous stands and 50,000 steady board updates without allocation. Full offline suite and 18 references passed. [On the way](Screenshots/M19-Transit.jpg) · [Arriving](Screenshots/M19-Delivery.jpg) · [Upper belt](Screenshots/M19-Upper.jpg) | Displays sampled outstanding tags by stand. It does not infer an inbound flight number. Font and lighting checks in CM remain under M14. |
 
 ## 0.6.58 offline checkpoints
 
