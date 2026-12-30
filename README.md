@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,894 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,895 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -32,6 +32,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.79.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 ### In development after 0.6.79
+
+- [Garage accounts](Screenshots/M10-GardenGarage.jpg) · In District office → Parking & curb, use Lots to locate a facility and compare paid occupancy, staff spaces, active pickup lanes and daily estimates. Stays lists the lot and bay for each parked ticket. Garage use and connection controls now sit side by side.
 
 - [Parking turnover](Screenshots/M17-FullLot.jpg) · Cars in surface lots and underground garages now follow modeled parking stays, staff use and timed pickups. A continuing ticket keeps its bay when other guests check out.
 

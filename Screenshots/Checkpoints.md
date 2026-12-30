@@ -146,6 +146,12 @@ Offline comparison at the Rental car row. The same view shows six remaining book
 
 ![Six continuing bookings](M17-DeparturesLot.jpg)
 
+## M10 · Garage accounts
+
+Offline view of the Garden garage at the original $12 daily rate. Twenty-two bookings here and nine at the underground garage account for the $372 settlement. Five staff vehicles at a separate lot park for free.
+
+![Garage accounts](M10-GardenGarage.jpg)
+
 ## M13 · Deck view
 
 Offline overview of the ten stairs, raised platform and both viewing scopes. The traveler uses the terminal model extracted from 0.6.79 at the replayed stop. The deck comes from the fixture test on a staged apron.

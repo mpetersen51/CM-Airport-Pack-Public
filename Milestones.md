@@ -268,6 +268,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | ID | Changes | Offline coverage | Remaining |
 | --- | --- | --- | --- |
 | M17 | Cars in surface lots and underground garages now follow modeled parking stays, staff use and timed pickups. A continuing ticket keeps its bay when other guests check out. | [Parking turnover](Screenshots/M17-FullLot.jpg). [After four days](Screenshots/M17-DeparturesLot.jpg). All 665 vehicle positions across 16 designs, seven checkout cycles, a full roster reload, zone changes, closures, 1,269 pickups and 50,000 unchanged updates passed. Daily staff and curb assignments refresh at settlement. | Development after 0.6.79. Live verification pending under M14. |
+| M10 | In District office → Parking & curb, use Lots to locate a facility and compare paid occupancy, staff spaces, active pickup lanes and daily estimates. Stays lists the lot and bay for each parked ticket. Garage use and connection controls now sit side by side. | [Garage accounts](Screenshots/M10-GardenGarage.jpg). The two-district test matched 31 bookings, a $372 settlement, a $434 rate preview and a $252 preview after closure. Staff spaces and pickup zones incurred no parking fees. | Development after 0.6.79. Live verification pending under M14. |
 
 ## 0.6.79 offline checkpoints
 
