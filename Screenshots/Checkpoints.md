@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M13 · Airport Pack 0.6.61
+
+The Sky tram has stopped at the 540 m platform. Eight ticket holders leave in pairs, one on each side at each door position. The four nearest doorways are visible from the stairwell.
+
+![Open Sky tram doors from the station stairs](M13-Transfer.jpg)
+
 ## M17 · Following ticket P000001
 
 The traveler in teal steps through the open door. The replay checks the ticket against the person occupying that door position.
