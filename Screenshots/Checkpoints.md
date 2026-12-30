@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M13 · Through the doorway
+
+The camera is inside the first Sky tram on the 16-line transfer test. A passenger steps across the yellow threshold as the previous rider walks away. This mixed-mode replay uses positions from the same frame as the [platform view](M13-Platform.jpg). The test follows 1,024 tickets over the whole network.
+
+![Boarding seen from inside the Sky tram](M13-Cabin.jpg)
+
 ## M17 · From the Sky tram to street level
 
 Four passengers head for the stairs on this side of the train. Four more use the opposite platform. The replay follows all eight tickets through 48 steps each and into the receiving hall. This view uses their simulated positions after the train has left. The walk between the foot of the stairs and the hall is timed separately.
