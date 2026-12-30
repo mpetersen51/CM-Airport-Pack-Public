@@ -31,6 +31,18 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 
 *Airport Pack 0.6.0 in Citystate Metropolis. The departures hall connects to international arrivals, security, two boarding piers and a raised drop-off road. [Browse in-game screenshots](Screenshots/README.md).*
 
+## Airport Pack 0.6.52 · Offline test build
+
+[Offline results](Review/Offline-0.6.52.txt) · [Milestones and remaining checks](Milestones.md)
+
+**Draw a row of panels.** Choose **Interior & shops → Arrange floor**. Select glass, oak, stone or queue rails. Shift-click the first panel, point along the row and click again to finish. R pivots around the first panel. Right-click cancels. Undo removes the whole row. A red preview explains which panel or passenger route needs clearance. The upper gallery supports glass partitions.
+
+**Watch a stand load.** Select an aircraft to see its own baggage counts during turnaround. Each gate takes a separate group of simulated travelers. CM residents with boarding passes have priority at final call. Anyone displaced keeps their original ticket and returns to the queue. When a flight closes, its manifest shows the confirmed totals.
+
+**Follow a ticket.** Open **Passengers & airline** and select a waiting traveler. Checked bags progress from staging to cart to cargo door to hold. The ticket follows the assigned gate, final seat and departure even if another aircraft leaves first. Cabin bags skip the cart. The simulated loading clock follows the stand’s service cycle.
+
+Use a copy of your city. Layout v29 and concessions v3 are unchanged. Reload restores the queue and reassigns unfinished simulated loads. Inbound cart animations cover fresh arrivals. CM stayed closed during testing.
+
 ## Airport Pack 0.6.51 · Offline test build
 
 [Offline results](Review/Offline-0.6.51.txt) · [Milestones and remaining checks](Milestones.md)
