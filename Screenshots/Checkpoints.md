@@ -47,3 +47,11 @@ The stress test starts 1,024 simulated ticket holders across eight tram lines an
 ![Passengers boarding through several doors in the stress test](M13-Platform.jpg)
 
 [Read the comparison with 0.6.56](../Review/M13-Transfers.md)
+
+## M11 · Open stairs on both platforms
+
+The earlier M13 view helped reveal a handrail poking through a solid platform. Both stairways now have openings, intermediate landings and guards. The offline mesh checks measured at least 2.79 m of clear space overhead and checked both boarding lanes.
+
+![The new platform opening with glass guards and lighting](M11-Stairs.jpg)
+
+![Three stair flights from street level with columns clear of the steps](M11-Entrance.jpg)
