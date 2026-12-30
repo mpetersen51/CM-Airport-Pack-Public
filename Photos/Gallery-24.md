@@ -1,0 +1,18 @@
+# Terminal architecture · 121–144
+
+[Photo index](README.md) · [Airport Pack](../README.md)
+
+| Preview | Preview |
+| --- | --- |
+| [![main iad inside](../Review/Terminal-Architecture-32/main_iad-inside.jpg)](../Review/Terminal-Architecture-32/main_iad-inside.jpg)<br>main iad inside | [![main iad outside](../Review/Terminal-Architecture-32/main_iad-outside.jpg)](../Review/Terminal-Architecture-32/main_iad-outside.jpg)<br>main iad outside |
+| [![main iad](../Review/Terminal-Architecture-32/main_iad.png)](../Review/Terminal-Architecture-32/main_iad.png)<br>main iad | [![main icn inside](../Review/Terminal-Architecture-32/main_icn-inside.jpg)](../Review/Terminal-Architecture-32/main_icn-inside.jpg)<br>main icn inside |
+| [![main icn outside](../Review/Terminal-Architecture-32/main_icn-outside.jpg)](../Review/Terminal-Architecture-32/main_icn-outside.jpg)<br>main icn outside | [![main icn](../Review/Terminal-Architecture-32/main_icn.png)](../Review/Terminal-Architecture-32/main_icn.png)<br>main icn |
+| [![main ind inside](../Review/Terminal-Architecture-32/main_ind-inside.jpg)](../Review/Terminal-Architecture-32/main_ind-inside.jpg)<br>main ind inside | [![main ind outside](../Review/Terminal-Architecture-32/main_ind-outside.jpg)](../Review/Terminal-Architecture-32/main_ind-outside.jpg)<br>main ind outside |
+| [![main ind](../Review/Terminal-Architecture-32/main_ind.png)](../Review/Terminal-Architecture-32/main_ind.png)<br>main ind | [![main ist inside](../Review/Terminal-Architecture-32/main_ist-inside.jpg)](../Review/Terminal-Architecture-32/main_ist-inside.jpg)<br>main ist inside |
+| [![main ist outside](../Review/Terminal-Architecture-32/main_ist-outside.jpg)](../Review/Terminal-Architecture-32/main_ist-outside.jpg)<br>main ist outside | [![main ist](../Review/Terminal-Architecture-32/main_ist.png)](../Review/Terminal-Architecture-32/main_ist.png)<br>main ist |
+| [![main jfk inside](../Review/Terminal-Architecture-32/main_jfk-inside.jpg)](../Review/Terminal-Architecture-32/main_jfk-inside.jpg)<br>main jfk inside | [![main jfk outside](../Review/Terminal-Architecture-32/main_jfk-outside.jpg)](../Review/Terminal-Architecture-32/main_jfk-outside.jpg)<br>main jfk outside |
+| [![main jfk](../Review/Terminal-Architecture-32/main_jfk.png)](../Review/Terminal-Architecture-32/main_jfk.png)<br>main jfk | [![main kix inside](../Review/Terminal-Architecture-32/main_kix-inside.jpg)](../Review/Terminal-Architecture-32/main_kix-inside.jpg)<br>main kix inside |
+| [![main kix outside](../Review/Terminal-Architecture-32/main_kix-outside.jpg)](../Review/Terminal-Architecture-32/main_kix-outside.jpg)<br>main kix outside | [![main kix](../Review/Terminal-Architecture-32/main_kix.png)](../Review/Terminal-Architecture-32/main_kix.png)<br>main kix |
+| [![main lax inside](../Review/Terminal-Architecture-32/main_lax-inside.jpg)](../Review/Terminal-Architecture-32/main_lax-inside.jpg)<br>main lax inside | [![main lax outside](../Review/Terminal-Architecture-32/main_lax-outside.jpg)](../Review/Terminal-Architecture-32/main_lax-outside.jpg)<br>main lax outside |
+| [![main lax](../Review/Terminal-Architecture-32/main_lax.png)](../Review/Terminal-Architecture-32/main_lax.png)<br>main lax | [![main lga inside](../Review/Terminal-Architecture-32/main_lga-inside.jpg)](../Review/Terminal-Architecture-32/main_lga-inside.jpg)<br>main lga inside |
+| [![main lga outside](../Review/Terminal-Architecture-32/main_lga-outside.jpg)](../Review/Terminal-Architecture-32/main_lga-outside.jpg)<br>main lga outside | [![main lga](../Review/Terminal-Architecture-32/main_lga.png)](../Review/Terminal-Architecture-32/main_lga.png)<br>main lga |

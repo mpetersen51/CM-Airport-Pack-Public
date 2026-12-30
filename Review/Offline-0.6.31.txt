@@ -1,0 +1,124 @@
+Airport Pack 0.6.31   |   Offline candidate
+ZIP SHA-256   21E3843FA4410785EF2716D3F69F88E22ACF60825E4A25AFEE12BD1E650C46DF
+Archive size   71,888,459 bytes
+The release DLL, manifest and three images matched the five packaged files.
+Release build   0 errors, MSB3277 for System.IO.Compression
+Layout writer   v11. Shop ledger   v2. Use a copy of a city for live testing.
+CM remained closed. Fixtures supply the traffic array, flight clock and household
+data. They cannot establish actual city turnout, frame time or visual clearance.
+
+Stress comparison
+Tests/ServiceStress.cs was compiled against the source from 3356271 and
+the candidate. The same machine ran each build three times in Release.
+The scenario uses 32 aggregate passenger flows and alternating seat shortages.
+There are 210 demand days followed by 30 days to empty the queues. Each build
+processed 16,128,000 visits. Both finished with zero backlog. The largest queue
+per hall was 2,520 and the oldest sampled queue head was one day.
+Allocated bytes matched at 37,672. Median elapsed time was 13.6 ms before
+and 14.8 ms after. CPU samples have coarse resolution at this duration.
+This measures aggregate passenger logic only. The scene, crew models, routing
+callbacks and rendering are excluded. This is not a game frame benchmark.
+
+An initial priority rebooking pass allocated 1,873,192 bytes and the oldest
+sampled queue head reached two days. The final version reuses the queue and
+protects older groups. The measurements below use that version.
+Baseline 3356271
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 13.6 ms, CPU 15.6 ms, allocated 37672 bytes
+Candidate
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 15.2 ms, CPU 31.2 ms, allocated 37672 bytes
+Baseline 3356271
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 13.6 ms, CPU 31.2 ms, allocated 37672 bytes
+Candidate
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 14.3 ms, CPU 15.6 ms, allocated 37672 bytes
+Baseline 3356271
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 13.5 ms, CPU 15.6 ms, allocated 37672 bytes
+Candidate
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 14.8 ms, CPU 31.2 ms, allocated 37672 bytes
+
+Complete offline suite
+M03 gate walks passed
+M04 transfers passed
+M05 seat inventory passed
+M06 bay assignment passed
+M07 dispatch passed
+M08 rebooking passed
+M10 leases passed
+M12 inspection passed
+M16 winter turns passed
+M17 network passed
+M18 missions passed
+M19 display languages passed
+Operations passed • accounts, 8 contracts, taxi conflicts, slots, lanes, traffic, 32 fit-outs, 14 meshes and v8 rooms
+Passenger service passed • 5,840,000 visits, 145 bytes last day • 120 randomized days, transfers, baggage, delay, reload and gate fallback
+CM resident fixtures passed, 24 orientations, 34 entrances, 136 journeys, identity, queues, flight holds, mixed demand and save continuity
+M01 passed • 15/30/60/144 FPS, bridge clearance, remote boarding, holds, reservation identity and next flight
+Integrated replay passed • CM fixture curb, TSA, bag, sky tunnel interruption, cart hold, bridge, IND seat and settlement
+Traffic callback replay passed with 32,000 fixture slots, direct and curb handoffs, duplicates and stale IDs
+M02 passed • closure, TSA save, hold, service loss, gate recovery, settlement and 4,000 reassignments
+Tour 01 IND SYD / 36 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 02 PER MEL / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 03 BNE ATL / 42 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 04 BUF DTW / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 05 LAX MCO / 36 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 06 DEN DFW / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 07 JFK LGA / 42 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 08 PDX IAD / 40 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 09 AMS LHR / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 10 CDG MAD / 39 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 11 MUC IST / 40 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 12 DXB DOH / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 13 SIN PKX / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 14 HKG KIX / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 15 ICN BOM / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 16 BKK AUH / 36 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+192 passenger routes, 96 joined walks in both directions and 5120 terminal pair placements passed
+2048 vendor assignments passed replacement, settlement, closure and save checks
+32 hub envelopes, 256 bays, 64 retailers, separate tills, saves, rotated links and sky walks passed
+domestic01 • 204628 floor triangles, 125 signs, four rotations, counters, screening and both claim routes passed
+international01 • 218216 floor triangles, 129 signs, four rotations, counters, screening and both claim routes passed
+Modular routing passed • six runways, 24 rotations, joins, closures, curves, stands and reservations
+Free placement passed • undeveloped ground, slopes, shoreline, borders, confirmation and reload
+City access • 4 layouts, 96 headings, curb joins and boundary ends passed
+Ground clearance passed • 24 rotations, tile seams, overlapping slabs, canopy reach and terrain peaks
+Concourse passed • all rooms, bends, district limits, blocked paths, visitor routes, undo and saves
+Concourse passed • all rooms, bends, district limits, blocked paths, visitor routes, undo and saves
+Escalator atrium 57434 triangles
+Elevator Lobby • 6212 triangles
+Elevator Cabin • 5224 triangles
+Elevator Leaf • 636 triangles
+Elevator Enclosure • 1472 triangles
+Two floors passed • both directions and four rotations, blocked landings, erase, undo, v1 and v2 saves
+Concessions passed • daily settlement, access, district isolation, reload and replacement
+Mall passed • 64 vendors, 10 airports, 37024 triangles max per fixture set, 4 escalator orientations, 100000 movement ticks over 4096 tiles in 31 ms, 0 bytes allocated
+Passenger links passed • 23 models, staggered facades, rotated joins and stand allocation
+Walkable floor and spawn clearance passed on 90 production models
+Runway handoffs passed across six strips, 24 rotations and twin thresholds
+Airfield map projection and rendering passed
+District tests passed
+Passenger tests passed
+Air Force One passed • 144 direct runway circuits at 20 Hz
+Airport placement passed • hub0 • 24 headings, R, buttons, pivot, grid and free placement
+Airport placement passed • hub1 • 24 headings, R, buttons, pivot, grid and free placement
+Airport placement passed • hub2 • 24 headings, R, buttons, pivot, grid and free placement
+20 helipad assignments, search, support and helicopter rotors passed
+Motion ranges and routes verified on 134 designs
+Rescue and maintenance mesh ranges verified
+Vapor checks passed on 150 outlets across 65 aircraft
+1300 moving controls across 55 fixed-wing aircraft, 10 rotorcraft and phase checks passed
+Seven wheel meshes, 54 aircraft rigs, ground fleet and rescue trucks verified
+17 sounds and 50 announcements, loop boundaries, event fades and motion triggers verified
+18 airport roles, resident positions in 84 designs
+665 car positions across 16 designs verified
+Airports 3, Runways 18, Terminals 58, Gates 15, Airfield 40, Connections 30, TSA & Border 13, Support 19, Ramp 41, Aircraft 54, Expansion 8, Special flights 11
+Service routes sampled at 10 Hz across 12 layouts
+242 non-aircraft modules verified
+307 assets, 3 sets, 54 airline and general aviation designs, 11 special aircraft and 18 upgrades verified.
+
+Catalog and model checks
+272 screenshots and previews indexed
+1875 local links checked, 310 airport selections illustrated
+Gallery passed Review/Terminal-Architecture-32/index.html
+Gallery passed Review/Terminal-Photos-32.html
+107 tower positions and pedestrian paths clear
+65 GLBs and 5491694 triangles verified
+20 distinct helipads matched with aircraft and GLB files. Marine One has six wheels on the seal.

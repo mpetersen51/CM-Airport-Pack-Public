@@ -1,0 +1,74 @@
+Airport Pack 0.6.30    |    Offline verification
+ZIP SHA-256    9F3E9A693B5AA3715F957F2C7ABEE431EF9B430F81A4CDF8106F749C4C584DC6
+CM stayed closed. The packaged DLL and all four additional archive entries matched the build directory.
+Build succeeded with one MSB3277 assembly resolution warning for System.IO.Compression.
+The simulation checks use test doubles for CM traffic. They cannot verify rendering, city behavior, audio mixing or frame rates in game.
+
+Catalog checks
+1,872 local links and 310 illustrated selections, both terminal galleries, 107 tower positions and paths, 65 aircraft GLBs, 20 helipads
+
+Release test output
+Operations passed • accounts, 8 contracts, taxi conflicts, slots, lanes, traffic, 32 fit-outs, 12 meshes and v8 rooms
+Passenger service passed • 5,840,000 visits, 145 bytes last day • 120 randomized days, transfers, baggage, delay, reload and gate fallback
+CM resident fixtures passed, 24 orientations, 34 entrances, 136 journeys, identity, queues, flight holds, mixed demand and save continuity
+M01 passed • 15/30/60/144 FPS, bridge clearance, remote boarding, holds, reservation identity and next flight
+Traffic callback replay passed with 32,000 fixture slots, direct and curb handoffs, duplicates and stale IDs
+M02 passed • closure, TSA save, hold, service loss, gate recovery, settlement and 4,000 reassignments
+Tour 01 IND SYD / 36 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 02 PER MEL / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 03 BNE ATL / 42 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 04 BUF DTW / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 05 LAX MCO / 36 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 06 DEN DFW / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 07 JFK LGA / 42 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 08 PDX IAD / 40 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 09 AMS LHR / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 10 CDG MAD / 39 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 11 MUC IST / 40 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 12 DXB DOH / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 13 SIN PKX / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 14 HKG KIX / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 15 ICN BOM / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Tour 16 BKK AUH / 36 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+192 passenger routes, 96 joined walks in both directions and 5120 terminal pair placements passed
+2048 vendor assignments passed replacement, settlement, closure and save checks
+32 hub envelopes, 256 bays, 64 retailers, separate tills, saves, rotated links and sky walks passed
+domestic01 • 204628 floor triangles, 125 signs, four rotations, counters, screening and both claim routes passed
+international01 • 218216 floor triangles, 129 signs, four rotations, counters, screening and both claim routes passed
+Modular routing passed • six runways, 24 rotations, joins, closures, curves, stands and reservations
+Free placement passed • undeveloped ground, slopes, shoreline, borders, confirmation and reload
+City access • 4 layouts, 96 headings, curb joins and boundary ends passed
+Ground clearance passed • 24 rotations, tile seams, overlapping slabs, canopy reach and terrain peaks
+Concourse passed • all rooms, bends, district limits, blocked paths, visitor routes, undo and saves
+Concourse passed • all rooms, bends, district limits, blocked paths, visitor routes, undo and saves
+Escalator atrium 57434 triangles
+Elevator Lobby • 6212 triangles
+Elevator Cabin • 5224 triangles
+Elevator Leaf • 636 triangles
+Elevator Enclosure • 1472 triangles
+Two floors passed • both directions and four rotations, blocked landings, erase, undo, v1 and v2 saves
+Concessions passed • daily settlement, access, district isolation, reload and replacement
+Mall passed • 64 vendors, 10 airports, 37024 triangles max per fixture set, 4 escalator orientations, 100000 movement ticks over 4096 tiles in 38 ms, 0 bytes allocated
+Passenger links passed • 23 models, staggered facades, rotated joins and stand allocation
+Walkable floor and spawn clearance passed on 90 production models
+Runway handoffs passed across six strips, 24 rotations and twin thresholds
+Airfield map projection and rendering passed
+District tests passed
+Passenger tests passed
+Air Force One passed • 144 direct runway circuits at 20 Hz
+Airport placement passed • hub0 • 24 headings, R, buttons, pivot, grid and free placement
+Airport placement passed • hub1 • 24 headings, R, buttons, pivot, grid and free placement
+Airport placement passed • hub2 • 24 headings, R, buttons, pivot, grid and free placement
+20 helipad assignments, search, support and helicopter rotors passed
+Motion ranges and routes verified on 134 designs
+Rescue and maintenance mesh ranges verified
+Vapor checks passed on 150 outlets across 65 aircraft
+1300 moving controls across 55 fixed-wing aircraft, 10 rotorcraft and phase checks passed
+Seven wheel meshes, 54 aircraft rigs, ground fleet and rescue trucks verified
+17 sounds and 50 announcements, loop boundaries, event fades and motion triggers verified
+18 airport roles, resident positions in 84 designs
+665 car positions across 16 designs verified
+Airports 3, Runways 18, Terminals 58, Gates 15, Airfield 40, Connections 30, TSA & Border 13, Support 19, Ramp 41, Aircraft 54, Expansion 8, Special flights 11
+Service routes sampled at 10 Hz across 12 layouts
+242 non-aircraft modules verified
+307 assets, 3 sets, 54 airline and general aviation designs, 11 special aircraft and 18 upgrades verified.

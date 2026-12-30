@@ -1,0 +1,18 @@
+# Terminal architecture · 97–120
+
+[Photo index](README.md) · [Airport Pack](../README.md)
+
+| Preview | Preview |
+| --- | --- |
+| [![main buf inside](../Review/Terminal-Architecture-32/main_buf-inside.jpg)](../Review/Terminal-Architecture-32/main_buf-inside.jpg)<br>main buf inside | [![main buf outside](../Review/Terminal-Architecture-32/main_buf-outside.jpg)](../Review/Terminal-Architecture-32/main_buf-outside.jpg)<br>main buf outside |
+| [![main buf](../Review/Terminal-Architecture-32/main_buf.png)](../Review/Terminal-Architecture-32/main_buf.png)<br>main buf | [![main cdg inside](../Review/Terminal-Architecture-32/main_cdg-inside.jpg)](../Review/Terminal-Architecture-32/main_cdg-inside.jpg)<br>main cdg inside |
+| [![main cdg outside](../Review/Terminal-Architecture-32/main_cdg-outside.jpg)](../Review/Terminal-Architecture-32/main_cdg-outside.jpg)<br>main cdg outside | [![main cdg](../Review/Terminal-Architecture-32/main_cdg.png)](../Review/Terminal-Architecture-32/main_cdg.png)<br>main cdg |
+| [![main den inside](../Review/Terminal-Architecture-32/main_den-inside.jpg)](../Review/Terminal-Architecture-32/main_den-inside.jpg)<br>main den inside | [![main den outside](../Review/Terminal-Architecture-32/main_den-outside.jpg)](../Review/Terminal-Architecture-32/main_den-outside.jpg)<br>main den outside |
+| [![main den](../Review/Terminal-Architecture-32/main_den.png)](../Review/Terminal-Architecture-32/main_den.png)<br>main den | [![main dfw inside](../Review/Terminal-Architecture-32/main_dfw-inside.jpg)](../Review/Terminal-Architecture-32/main_dfw-inside.jpg)<br>main dfw inside |
+| [![main dfw outside](../Review/Terminal-Architecture-32/main_dfw-outside.jpg)](../Review/Terminal-Architecture-32/main_dfw-outside.jpg)<br>main dfw outside | [![main dfw](../Review/Terminal-Architecture-32/main_dfw.png)](../Review/Terminal-Architecture-32/main_dfw.png)<br>main dfw |
+| [![main doh inside](../Review/Terminal-Architecture-32/main_doh-inside.jpg)](../Review/Terminal-Architecture-32/main_doh-inside.jpg)<br>main doh inside | [![main doh outside](../Review/Terminal-Architecture-32/main_doh-outside.jpg)](../Review/Terminal-Architecture-32/main_doh-outside.jpg)<br>main doh outside |
+| [![main doh](../Review/Terminal-Architecture-32/main_doh.png)](../Review/Terminal-Architecture-32/main_doh.png)<br>main doh | [![main dtw inside](../Review/Terminal-Architecture-32/main_dtw-inside.jpg)](../Review/Terminal-Architecture-32/main_dtw-inside.jpg)<br>main dtw inside |
+| [![main dtw outside](../Review/Terminal-Architecture-32/main_dtw-outside.jpg)](../Review/Terminal-Architecture-32/main_dtw-outside.jpg)<br>main dtw outside | [![main dtw](../Review/Terminal-Architecture-32/main_dtw.png)](../Review/Terminal-Architecture-32/main_dtw.png)<br>main dtw |
+| [![main dxb inside](../Review/Terminal-Architecture-32/main_dxb-inside.jpg)](../Review/Terminal-Architecture-32/main_dxb-inside.jpg)<br>main dxb inside | [![main dxb outside](../Review/Terminal-Architecture-32/main_dxb-outside.jpg)](../Review/Terminal-Architecture-32/main_dxb-outside.jpg)<br>main dxb outside |
+| [![main dxb](../Review/Terminal-Architecture-32/main_dxb.png)](../Review/Terminal-Architecture-32/main_dxb.png)<br>main dxb | [![main hkg inside](../Review/Terminal-Architecture-32/main_hkg-inside.jpg)](../Review/Terminal-Architecture-32/main_hkg-inside.jpg)<br>main hkg inside |
+| [![main hkg outside](../Review/Terminal-Architecture-32/main_hkg-outside.jpg)](../Review/Terminal-Architecture-32/main_hkg-outside.jpg)<br>main hkg outside | [![main hkg](../Review/Terminal-Architecture-32/main_hkg.png)](../Review/Terminal-Architecture-32/main_hkg.png)<br>main hkg |
