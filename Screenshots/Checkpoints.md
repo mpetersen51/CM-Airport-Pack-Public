@@ -36,6 +36,12 @@ Two passengers descend the outer lane after leaving the train at platform B. The
 
 ![Returning to the street](M17-ShuttleDown.jpg)
 
+## M13 · Rail interchange in 0.6.72
+
+The station and car were extracted from the private 0.6.72 build. The offline replay uses stand-ins at three occupied doors on platform 2.
+
+![Rail interchange in 0.6.72](M13-Interchange72.jpg)
+
 ## M13 · Airport Pack 0.6.69
 
 Offline replay of passengers boarding a standalone shuttle. The train and platform come from the packaged assembly. The passengers are stand-ins for the in-game models.
