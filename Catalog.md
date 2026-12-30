@@ -294,7 +294,7 @@ The three airport sets combine the individual models below. Sizes include overha
 | Terminals | Underground tram tunnel 32 m | 32.0 × 7.0 | 2664 |  |
 | Terminals | Pedestrian transfer tunnel 32 m | 32.0 × 6.7 | 1056 |  |
 | Terminals | Elevated tram station | 34.0 × 18.0 | 12532 |  |
-| Terminals | Underground tram station | 34.0 × 18.0 | 4476 |  |
+| Terminals | Underground tram station | 34.0 × 18.0 | 9100 |  |
 | Terminals | Pedestrian tunnel entrance | 34.0 × 18.0 | 4404 |  |
 | Airfield | White House South Lawn Helipad | 80.0 × 96.0 | 41232 |  |
 | Airfield | Trauma Centre Roof Helipad | 28.3 × 33.8 | 6772 |  |

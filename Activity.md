@@ -196,7 +196,7 @@ This list covers individual placements. Distance, closures, staffing and link st
 | [Underground tram tunnel 32 m](Gallery/tube.png) | Fixed standalone piece. Use Underground Creator for moving links. |
 | [Pedestrian transfer tunnel 32 m](Gallery/footway.png) | Fixed standalone piece. Use Underground Creator for moving links. |
 | [Elevated tram station](Gallery/tramstop.png) | Walking travellers, Platform lifts, Cabin doors, Stair and lift passengers, Landing doors, Resident animation, Transfers on connected lines |
-| [Underground tram station](Gallery/metrostop.png) | Walking travellers, Sliding doors, Resident animation, Transfers on connected lines |
+| [Underground tram station](Gallery/metrostop.png) | Walking travellers, Sliding doors, Subway lift doors, Resident animation, Transfers on connected lines |
 | [Pedestrian tunnel entrance](Gallery/pedstop.png) | Walking travellers, Sliding doors, Resident animation, Transfers on connected lines |
 
 ## Ramp

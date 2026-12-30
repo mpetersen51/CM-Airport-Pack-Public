@@ -84,6 +84,12 @@ Four transfer passengers wait behind the occupied curb. The replay uses the term
 
 ![Joining the terminal queue](M09-CurbLine.jpg)
 
+## M11 · Subway entrance hall
+
+This offline model view shows the entrance leaves slid into their pockets. The opposite doors remain shut. The lift is behind the waiting seats on the right.
+
+![Subway entrance hall](M11-SubwayHall.jpg)
+
 ## M13 · After the lift
 
 The station and passenger models come from the verified 0.6.75 package. An offline test recorded the position of ticket 2 on the way to the receiving terminal. The passenger figure stands in for a CM resident.

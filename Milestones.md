@@ -231,6 +231,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M09 | Passengers stop short of a busy terminal curb and leave room for people walking from the pickup seats. Rolling luggage falls silent while the queue waits. The same person remains visible on the handoff frame. | [Joining the terminal queue](Screenshots/M09-CurbLine.jpg). 1,088 queued transfers across 34 halls at four frame rates, with the register processed in both orders. All resumed after a six-second hold. | Included in 0.6.75. Live verification pending under M14. |
 | M13 | The private 0.6.75 archive includes street walks, curb queues and luggage audio. Use a copy of your city for testing. | [After the lift](Screenshots/M13-Lift75.jpg). Release archive, offline simulations and migration from 45 earlier writers across 15 save layouts. | Included in 0.6.75. Live verification pending under M14. |
 
+## Work after 0.6.75
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M11 | The Underground tram station has clear sliding entrances, recessed lift bays, illuminated directions, seating and tactile thresholds. The four lift doors line up with the platforms below. The footprint remains 34 × 18 metres. | [Subway entrance hall](Screenshots/M11-SubwayHall.jpg). 120 closed and open door checks, 948 floor and headroom probes, and six independent door sensors. Checked the new menu and gallery model. | Development after 0.6.75. Live verification pending under M14. |
+
 ## 0.6.75 offline checkpoints
 
 [Results](Review/Offline-0.6.75.txt) · [After the lift](Screenshots/M13-Lift75.jpg)

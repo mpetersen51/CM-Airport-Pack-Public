@@ -514,3 +514,9 @@ Use a city copy. This package retains layout 31 and requires live validation und
 [Offline report](Review/Offline-0.6.75.txt) · [Release checks](Milestones.md#0675-offline-checkpoints) · [After the lift](Screenshots/M13-Lift75.jpg)
 
 Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
+
+## Work after 0.6.75
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M11 | The Underground tram station has clear sliding entrances, recessed lift bays, illuminated directions, seating and tactile thresholds. The four lift doors line up with the platforms below. The footprint remains 34 × 18 metres. | [Subway entrance hall](Screenshots/M11-SubwayHall.jpg). 120 closed and open door checks, 948 floor and headroom probes, and six independent door sensors. Checked the new menu and gallery model. | Development after 0.6.75. Live verification pending under M14. |
