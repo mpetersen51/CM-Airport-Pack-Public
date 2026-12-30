@@ -26,6 +26,12 @@ Four tracked passenger fixtures board the 160 m shuttle at Indianapolis. A fifth
 
 ![Board the local airport shuttle](M17-HallRide.jpg)
 
+## M08 · Return to an open shuttle platform
+
+A ticketed rider steps back onto the Indianapolis platform after the far hall closes on approach. This offline render shows a stand-in at the recorded exit position. Closing the entire line still cancels the transfer at the last confirmed hall.
+
+![Return to an open shuttle platform](M08-LocalReturn.jpg)
+
 ## M09 · Perth check-in after two reloads
 
 The offline replay followed a passenger from the Indianapolis entrance to Perth by Sky tram. The same traveler reached the desk after two reloads with an 18.4 kg bag. This render uses the Perth terminal model and a stand-in passenger.

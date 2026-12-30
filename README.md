@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,857 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,858 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -32,6 +32,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.70.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 ### In development after 0.6.70
+
+- [Return to an open shuttle platform](Screenshots/M08-LocalReturn.jpg) · When a hall closes during a local shuttle or Rail interchange trip, an onboard passenger can finish at the open destination, use a replacement hall or return to the origin.
 
 - [Board the local airport shuttle](Screenshots/M17-HallRide.jpg) · Airport shuttle and Rail interchange can now carry tracked passengers between nearby main halls. Find rider follows the ticket, and the panel counts CM and sample crossings separately.
 
