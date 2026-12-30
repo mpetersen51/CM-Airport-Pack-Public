@@ -2,13 +2,25 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M15 · Clear sightlines above international reclaim
+
+Compare this view with the [earlier Sydney render](M13-Peak.jpg). The camera, gate page, and bag positions are unchanged. The birds now hang clear of the upper sign.
+
+![Sydney with the suspended artwork lifted above Belt 02](M15-Peak.jpg)
+
+At Washington Dulles, the lower canopy leaves less space directly over the carousel. The artwork follows the aisle above the main terminal sign, clear of the overhead light strip.
+
+![Dulles with the flock suspended over the aisle](M15-Dulles.jpg)
+
+Both are offline renders. The geometry checks cover all 729 folded birds in the 26 international hubs and the original international terminal. Each hall keeps its 27 birds.
+
 ## M13 · Peak demand in Sydney
 
 Thirteen simulated arrivals each contribute one checked bag to each floor. The carts return in reverse order. Both carousels reach all thirteen display positions without a tag appearing twice. The test checks 728 status messages over two page cycles at each step.
 
 ![Sydney upper belt showing the last stand page under peak load](M13-Peak.jpg)
 
-This offline view also revealed that the suspended birds can overlap the upper sign. The carousel data passed. The artwork needs a clearance check.
+This offline view also revealed that the suspended birds can overlap the upper sign. The carousel data passed. [M15 corrected the artwork clearance](M15-Peak.jpg).
 
 ## M19 · Indianapolis reclaim screens
 

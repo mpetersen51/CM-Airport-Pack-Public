@@ -1,4 +1,4 @@
-# Earlier test scenes · 49–72
+# Earlier test scenes · 25–48
 
 [Photo index](README.md) · [Airport Pack](../README.md)
 
@@ -6,15 +6,15 @@ These staged scenes come from earlier test sessions. Layouts and controls can di
 
 | Preview | Preview |
 | --- | --- |
-| [![Customs](../Archive/Session-04/Customs.jpg)](../Archive/Session-04/Customs.jpg)<br>Customs · Session 04 | [![Dusk](../Archive/Session-04/Dusk.jpg)](../Archive/Session-04/Dusk.jpg)<br>Dusk · Session 04 |
-| [![Evening](../Archive/Session-04/Evening.jpg)](../Archive/Session-04/Evening.jpg)<br>Evening · Session 04 | [![Gateway](../Archive/Session-04/Gateway.jpg)](../Archive/Session-04/Gateway.jpg)<br>Gateway · Session 04 |
-| [![Hub](../Archive/Session-04/Hub.jpg)](../Archive/Session-04/Hub.jpg)<br>Hub · Session 04 | [![Plaza](../Archive/Session-04/Plaza.jpg)](../Archive/Session-04/Plaza.jpg)<br>Plaza · Session 04 |
-| [![Ramp](../Archive/Session-04/Ramp.jpg)](../Archive/Session-04/Ramp.jpg)<br>Ramp · Session 04 | [![Regional](../Archive/Session-04/Regional.jpg)](../Archive/Session-04/Regional.jpg)<br>Regional · Session 04 |
-| [![Rescue](../Archive/Session-04/Rescue.jpg)](../Archive/Session-04/Rescue.jpg)<br>Rescue · Session 04 | [![Summit](../Archive/Session-04/Summit.jpg)](../Archive/Session-04/Summit.jpg)<br>Summit · Session 04 |
-| [![Terminal](../Archive/Session-04/Terminal.jpg)](../Archive/Session-04/Terminal.jpg)<br>Terminal · Session 04 | [![AirportMenu](../Archive/Session-05/AirportMenu.jpg)](../Archive/Session-05/AirportMenu.jpg)<br>AirportMenu · Session 05 |
-| [![Airside](../Archive/Session-05/Airside.jpg)](../Archive/Session-05/Airside.jpg)<br>Airside · Session 05 | [![ApronBus](../Archive/Session-05/ApronBus.jpg)](../Archive/Session-05/ApronBus.jpg)<br>ApronBus · Session 05 |
-| [![BackToTolls](../Archive/Session-05/BackToTolls.jpg)](../Archive/Session-05/BackToTolls.jpg)<br>BackToTolls · Session 05 | [![Bags](../Archive/Session-05/Bags.jpg)](../Archive/Session-05/Bags.jpg)<br>Bags · Session 05 |
-| [![Bays](../Archive/Session-05/Bays.jpg)](../Archive/Session-05/Bays.jpg)<br>Bays · Session 05 | [![Boarding](../Archive/Session-05/Boarding.jpg)](../Archive/Session-05/Boarding.jpg)<br>Boarding · Session 05 |
-| [![Cars](../Archive/Session-05/Cars.jpg)](../Archive/Session-05/Cars.jpg)<br>Cars · Session 05 | [![CheckIn](../Archive/Session-05/CheckIn.jpg)](../Archive/Session-05/CheckIn.jpg)<br>CheckIn · Session 05 |
-| [![Chicago](../Archive/Session-05/Chicago.jpg)](../Archive/Session-05/Chicago.jpg)<br>Chicago · Session 05 | [![Club](../Archive/Session-05/Club.jpg)](../Archive/Session-05/Club.jpg)<br>Club · Session 05 |
-| [![Crew](../Archive/Session-05/Crew.jpg)](../Archive/Session-05/Crew.jpg)<br>Crew · Session 05 | [![Curb](../Archive/Session-05/Curb.jpg)](../Archive/Session-05/Curb.jpg)<br>Curb · Session 05 |
+| [![Fleet 787](../Archive/Session-03/Fleet-787.jpg)](../Archive/Session-03/Fleet-787.jpg)<br>Fleet 787 · Session 03 | [![Fleet a320](../Archive/Session-03/Fleet-a320.jpg)](../Archive/Session-03/Fleet-a320.jpg)<br>Fleet a320 · Session 03 |
+| [![Fleet a350](../Archive/Session-03/Fleet-a350.jpg)](../Archive/Session-03/Fleet-a350.jpg)<br>Fleet a350 · Session 03 | [![Fleet a380](../Archive/Session-03/Fleet-a380.jpg)](../Archive/Session-03/Fleet-a380.jpg)<br>Fleet a380 · Session 03 |
+| [![Fleet atr72](../Archive/Session-03/Fleet-atr72.jpg)](../Archive/Session-03/Fleet-atr72.jpg)<br>Fleet atr72 · Session 03 | [![Fleet beluga](../Archive/Session-03/Fleet-beluga.jpg)](../Archive/Session-03/Fleet-beluga.jpg)<br>Fleet beluga · Session 03 |
+| [![Fleet da62](../Archive/Session-03/Fleet-da62.jpg)](../Archive/Session-03/Fleet-da62.jpg)<br>Fleet da62 · Session 03 | [![Fleet g700](../Archive/Session-03/Fleet-g700.jpg)](../Archive/Session-03/Fleet-g700.jpg)<br>Fleet g700 · Session 03 |
+| [![Fleet sf50](../Archive/Session-03/Fleet-sf50.jpg)](../Archive/Session-03/Fleet-sf50.jpg)<br>Fleet sf50 · Session 03 | [![Freight](../Archive/Session-03/Freight.jpg)](../Archive/Session-03/Freight.jpg)<br>Freight · Session 03 |
+| [![Gateway](../Archive/Session-03/Gateway.jpg)](../Archive/Session-03/Gateway.jpg)<br>Gateway · Session 03 | [![Hub](../Archive/Session-03/Hub.jpg)](../Archive/Session-03/Hub.jpg)<br>Hub · Session 03 |
+| [![Night](../Archive/Session-03/Night.jpg)](../Archive/Session-03/Night.jpg)<br>Night · Session 03 | [![Plaza](../Archive/Session-03/Plaza.jpg)](../Archive/Session-03/Plaza.jpg)<br>Plaza · Session 03 |
+| [![Ramp](../Archive/Session-03/Ramp.jpg)](../Archive/Session-03/Ramp.jpg)<br>Ramp · Session 03 | [![Regional](../Archive/Session-03/Regional.jpg)](../Archive/Session-03/Regional.jpg)<br>Regional · Session 03 |
+| [![Rescue](../Archive/Session-03/Rescue.jpg)](../Archive/Session-03/Rescue.jpg)<br>Rescue · Session 03 | [![Summit](../Archive/Session-03/Summit.jpg)](../Archive/Session-03/Summit.jpg)<br>Summit · Session 03 |
+| [![Terminal](../Archive/Session-03/Terminal.jpg)](../Archive/Session-03/Terminal.jpg)<br>Terminal · Session 03 | [![Threshold](../Archive/Session-03/Threshold.jpg)](../Archive/Session-03/Threshold.jpg)<br>Threshold · Session 03 |
+| [![Tower](../Archive/Session-03/Tower.jpg)](../Archive/Session-03/Tower.jpg)<br>Tower · Session 03 | [![Widebody](../Archive/Session-03/Widebody.jpg)](../Archive/Session-03/Widebody.jpg)<br>Widebody · Session 03 |
+| [![Approach](../Archive/Session-04/Approach.jpg)](../Archive/Session-04/Approach.jpg)<br>Approach · Session 04 | [![Cargo](../Archive/Session-04/Cargo.jpg)](../Archive/Session-04/Cargo.jpg)<br>Cargo · Session 04 |
