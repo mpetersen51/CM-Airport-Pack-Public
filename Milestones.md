@@ -221,6 +221,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M19 | Hear the nearest rolling suitcase at rail, shuttle, elevated tram and subway stations. Wheel sounds stop while passengers wait, carry luggage on stairs or leave the platform. | [Wheel sounds on the platform](Screenshots/M19-PlatformCase.jpg). 32 station walks at four refresh rates. Audio logic accepted 5,856 moving samples and suppressed 2,930 stair samples. Listening in CM is still pending. | Included in 0.6.74. Live verification pending under M14. |
 | M13 | Package Airport Pack 0.6.74 with station luggage and platform wheel audio. | [Leaving the train](Screenshots/M13-Exit74.jpg). Compared 1,685,684 triangles, 44 save writers, 15 layouts and 103 distinct preview hashes. | Private build. Live validation pending under M14. |
 
+## Work after 0.6.74
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M14 | Compare two saved frame tests locally. Reject drifting or mismatched views before comparing frame times and memory growth. | [Belt 02 reference](Screenshots/M14-Compare.jpg). Matched synthetic records including mixed numeric formats and unavailable memory. Rejected 14 changed or incomplete pairs. | Offline tooling only. Populated-city captures, reloads and live acceptance remain open. |
+
 ## 0.6.74 offline checkpoints
 
 [Results](Review/Offline-0.6.74.txt) · [Leaving the train](Screenshots/M13-Exit74.jpg)
@@ -1424,6 +1430,15 @@ The operations tests cover account arithmetic, no duplicate payments, cancellati
 - Exercise old layouts, round trips, corrupt data handling, missing optional mods, controller teardown and packaging. Verify version numbers, asset counts, links and archive contents. Document outstanding risks.
 
 ### M14 • Live checks
+
+**Offline log comparison** works on two saved logs in a private checkout with .NET 8. Use copies containing the intended captures. The tool reads only local files, shows both build versions and reports B minus A. Run these commands from the pack root.
+
+```powershell
+dotnet build Tests/Tests.csproj -c Release -p:NuGetAudit=false
+dotnet Tests/bin/Release/net8.0/Tests.dll --compare-frames baseline.log candidate.log
+```
+
+The last completed frame test in each log must be steady. A missing camera, a truncated record, a paused simulation or mismatched view settings returns a nonzero exit code. The comparison uses the same view tolerances as the mod. Memory growth is the change between the start and end of that run. If a counter is unavailable the tool leaves its difference unavailable. Confirm that the city copy, traffic load and mod list match separately. See the [Belt 02 reference view](Screenshots/M14-Compare.jpg).
 
 In a development build containing the frame test, use **Overview → Performance test → Start test**. There are three seconds to close the panel. Leave the game focused and hold the view steady for another 30 seconds. Reopen the panel to read the last completed result. Changing focus cancels a run. Search the local game log for `[Airport Pack] 30 s frame test` to compare runs.
 

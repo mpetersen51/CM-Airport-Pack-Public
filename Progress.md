@@ -498,3 +498,9 @@ Use a city copy. This package retains layout 31 and requires live validation und
 [Offline report](Review/Offline-0.6.74.txt) · [Release checks](Milestones.md#0674-offline-checkpoints) · [Leaving the train](Screenshots/M13-Exit74.jpg)
 
 Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
+
+## Work after 0.6.74
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M14 | Compare two saved frame tests locally. Reject drifting or mismatched views before comparing frame times and memory growth. | [Belt 02 reference](Screenshots/M14-Compare.jpg). Matched synthetic records including mixed numeric formats and unavailable memory. Rejected 14 changed or incomplete pairs. | Offline tooling only. Populated-city captures, reloads and live acceptance remain open. |

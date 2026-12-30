@@ -60,6 +60,12 @@ A rail passenger walks at 1.24 m/s toward the train. The offline simulation sele
 
 ![Wheel sounds on the platform](M19-PlatformCase.jpg)
 
+## M14 · Matching performance views
+
+Use the G13 display and Belt 02 as landmarks when framing repeat runs. This is an offline render of the Sydney test scene. It does not measure game performance.
+
+![Belt 02 and the G13 reclaim sign](M14-Compare.jpg)
+
 ## M13 · Leaving the train in 0.6.74
 
 The rider from the M07 boarding test exits at the far platform with the same suitcase. The offline render pairs the packaged train and platform with recorded rider positions and suitcase geometry. The figures stand in for CM residents.
