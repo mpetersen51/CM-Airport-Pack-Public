@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,918 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,919 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -32,6 +32,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.84.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 ### In development after 0.6.84
+
+- [Same ticket, same parking bay](Screenshots/M10-Stay.jpg) · Restore each tracked car to its saved lot and bay after other drivers check out. Keep the parking estimate and bill unchanged.
 
 - [Arrivals after reload](Screenshots/M17-CurbReturn.jpg) · Keep pickup times, both curb levels, rental shuttle loads and staff parking across same-day reloads. New depots wait for an assignment.
 

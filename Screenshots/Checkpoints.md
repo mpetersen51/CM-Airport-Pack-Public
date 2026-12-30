@@ -228,6 +228,12 @@ Offline view at 05:03 after the second reload. The lower pickup is stopped besid
 
 ![Arrivals after reload](M17-CurbReturn.jpg)
 
+## M10 · Same ticket, same parking bay
+
+Offline view of the garage after several days of turnover and a reload. The simulation restored 29 occupied spaces across all levels. The renderer uses the pack’s fallback cars at the saved bay positions.
+
+![Same ticket, same parking bay](M10-Stay.jpg)
+
 ## M13 · Document reader
 
 The Indianapolis document reader responds to a simulated traveler approaching lane 02. This offline render uses the packaged font atlas. The card is a symbol and contains no personal data.

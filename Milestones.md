@@ -309,6 +309,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | ID | Changes | Offline coverage | Remaining |
 | --- | --- | --- | --- |
 | M17 | Keep pickup times, both curb levels, rental shuttle loads and staff parking across same-day reloads. New depots wait for an assignment. | [Arrivals after reload](Screenshots/M17-CurbReturn.jpg). Compared 155,844 site samples over two reloads in two districts. Checked closures, changed uses, a removed curb and a new depot. Missing or rejected dispatch files leave settlement alone. | Development after 0.6.84. Live verification pending under M14. |
+| M10 | Restore each tracked car to its saved lot and bay after other drivers check out. Keep the parking estimate and bill unchanged. | [Same ticket, same parking bay](Screenshots/M10-Stay.jpg). Verified 4,012 ticket assignments on 16 designs across eight reloads. Tested two districts, a closure, a new use, removal, reordering, invalid bays and duplicate tickets. | Development after 0.6.84. Live verification pending under M14. |
 
 ## 0.6.84 offline checkpoints
 
