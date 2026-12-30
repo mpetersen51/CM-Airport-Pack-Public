@@ -36,6 +36,12 @@ Two passengers descend the outer lane after leaving the train at platform B. The
 
 ![Returning to the street](M17-ShuttleDown.jpg)
 
+## M03 · From the terminal door to the station
+
+Four ticketed travelers cross the central entrance, 13 seconds into an offline rail replay. The door is shown open. People and luggage are stand-ins. The camera covers the station portion of the journey.
+
+![From the terminal door to the station](M03-RailEntrance.jpg)
+
 ## M13 · Rail interchange in 0.6.72
 
 The station and car were extracted from the private 0.6.72 build. The offline replay uses stand-ins at three occupied doors on platform 2.

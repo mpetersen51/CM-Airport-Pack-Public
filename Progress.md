@@ -470,3 +470,9 @@ Use a city copy. This package retains layout 31 and requires live validation und
 [Offline report](Review/Offline-0.6.72.txt) · [Release checks](Milestones.md#0672-offline-checkpoints) · [Rail interchange](Screenshots/M13-Interchange72.jpg)
 
 Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
+
+## Work after 0.6.72
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M03 | Rail interchange and Airport shuttle travel times now include the walk from the terminal entrance to the station curb. The train reservation accounts for the correct staircase and exit. The platform walk counts once. | [From the terminal door to the station](Screenshots/M03-RailEntrance.jpg). Measured 24 door routes in both directions, a full waiting row and a missed departure. The outdoor gap still uses a straight-line time estimate. | Development after 0.6.72. Live verification pending under M14. |

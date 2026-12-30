@@ -205,6 +205,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M17 | Ticketed riders take the covered stairs to their reserved doors. Find rider follows the passenger on both decks and through the train doors. Departing riders use a separate lane to get back to the street. | [Follow a passenger up the shuttle stairs](Screenshots/M17-ShuttleUp.jpg). [Down to street level](Screenshots/M17-ShuttleDown.jpg). Probed 32 paths on the exported mesh. Replayed 80 elevated shuttle tickets across two demand modes, four frame rates and both directions. The walk between separate buildings is timed. | Included in 0.6.72. Live verification pending under M14. |
 | M13 | The 0.6.72 test package adds walking access and tracked boarding at the Rail interchange and elevated Airport shuttle. | [Rail interchange in 0.6.72](Screenshots/M13-Interchange72.jpg). Replayed 42 historical writers across 15 layouts. Compared the packaged files, ticket positions and platform geometry. The public showcase contains images and documentation only. | Included in 0.6.72. Live verification pending under M14. |
 
+## Work after 0.6.72
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M03 | Rail interchange and Airport shuttle travel times now include the walk from the terminal entrance to the station curb. The train reservation accounts for the correct staircase and exit. The platform walk counts once. | [From the terminal door to the station](Screenshots/M03-RailEntrance.jpg). Measured 24 door routes in both directions, a full waiting row and a missed departure. The outdoor gap still uses a straight-line time estimate. | Development after 0.6.72. Live verification pending under M14. |
+
 ## 0.6.72 offline checkpoints
 
 [Results](Review/Offline-0.6.72.txt) · [Rail interchange](Screenshots/M13-Interchange72.jpg)
