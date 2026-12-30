@@ -11,7 +11,7 @@ The [0.6.61 checkpoint log](Progress.md) and [offline report](Review/Offline-0.6
 | M01 | Reliable boarding during holds, refreshes and gate changes | 0.6.28 | Passed offline in 0.6.29 |
 | M02 | Passenger recovery and useful reasons for waiting | M01 | Passed offline in 0.6.29 |
 | M03 | Continuous passenger paths between buildings and gates | M02 | Offline scenarios passed in 0.6.61. Live checks under M14 |
-| M04 | Two-level concourses and accessible transfers | M03 | Offline scenarios passed in 0.6.61. Live checks under M14 |
+| M04 | Two-level concourses and accessible transfers | M03 | Shared station lifts passed offline after 0.6.61. Live checks under M14 |
 | M05 | Individual departures, airlines and player overrides | M01 | Offline scenarios passed in 0.6.61. Live checks under M14 |
 | M06 | Multiple aircraft, safe taxi routes and independent bays | M05 | Offline scenarios passed in 0.6.61. Live checks under M14 |
 | M07 | Baggage, ramp teams and turnaround dependencies | M02, M06 | Offline scenarios passed in 0.6.61. Live checks under M14 |
@@ -95,6 +95,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M04 | Ride both elevated tram station lifts and walk the stairs | 640 trips across 967,424 frames at four rotations and four frame rates. Tested both platforms, door clearance, edge guards, paused clocks and cancellation. Full suite and 18 references passed. [Lift](Screenshots/M04-Lift.jpg) · [Platform](Screenshots/M04-Platform.jpg) | Development after 0.6.60. M14 still needs live camera, input and rider checks. |
 | M17 | Follow a selected CM passenger through the visible transfer leg | 64 trips, 550,352 visible positions. Both directions, mixed and CM only modes, 15/30/60/144 Hz and a separate three-line interchange replay passed. Full suite and 18 references passed. [Door](Screenshots/M17-TicketDoor.jpg) · [Exit](Screenshots/M17-TicketStairs.jpg) | Development after 0.6.60. Follow ends between lines. Live camera smoothness, control placement and CM character appearance still need M14. |
 | M13 | Verify Airport Pack 0.6.61 with passenger tracking and elevated station walks |  and [offline report](Review/Offline-0.6.61.txt) cover 29 previous writers, 12 layout formats and 27 photos. Median transfer time fell from 247 to 210.3 ms. Aggregate time went from 15.5 to 15.8 ms and district time from 119.9 to 120.9 ms. [Destination platform](Screenshots/M13-Transfer.jpg) | M14 requires approval to run CM for live checks. The measurements cover offline simulations only. |
+
+## Work after 0.6.61
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M04 | Share both Sky tram station lifts with step-free ticket holders | 128 trips at four frame rates in both directions, cancellation and queue recovery, 640 player rides and 1,024 arrivals across 16 lines. [Upper landing](Screenshots/M04-Accessible.jpg) · [Street exit](Screenshots/M04-Arrival.jpg) | Development after 0.6.61. M14 still needs a live ride alongside CM residents. |
 
 ## 0.6.61 offline checkpoints
 

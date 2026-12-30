@@ -2,6 +2,18 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M04 · Shared Sky tram lifts
+
+Follow ticket 2 through two elevated stations in the development build after 0.6.61. These offline views use a stand-in traveler and luggage. The doors, cabin height and passenger positions come from the same 60 Hz replay.
+
+**At the departure platform**, the passenger steps out of the lift to walk to their reserved door.
+
+![Ticket 2 stepping onto the departure platform](M04-Accessible.jpg)
+
+**After the train ride**, the same passenger leaves the destination lift at street level.
+
+![Ticket 2 leaving the arrival station at street level](M04-Arrival.jpg)
+
 ## M13 · Airport Pack 0.6.61
 
 The Sky tram has stopped at the 540 m platform. Eight ticket holders leave in pairs, one on each side at each door position. The four nearest doorways are visible from the stairwell.
