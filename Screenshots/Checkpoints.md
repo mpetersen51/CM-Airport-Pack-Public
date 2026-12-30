@@ -42,6 +42,12 @@ Four ticketed travelers cross the central entrance, 13 seconds into an offline r
 
 ![From the terminal door to the station](M03-RailEntrance.jpg)
 
+## M09 · Joining the terminal entrance queue
+
+An offline replay of the receiving curb. Two transfers join two local travelers at the main entrance. The sample models show the measured walking positions. The street between buildings still uses an estimated travel time.
+
+![Joining the terminal entrance queue](M09-TransferCurb.jpg)
+
 ## M13 · Rail interchange in 0.6.72
 
 The station and car were extracted from the private 0.6.72 build. The offline replay uses stand-ins at three occupied doors on platform 2.

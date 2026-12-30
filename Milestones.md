@@ -210,6 +210,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | ID | Changes | Offline coverage | Remaining |
 | --- | --- | --- | --- |
 | M03 | Rail interchange and Airport shuttle travel times now include the walk from the terminal entrance to the station curb. The train reservation accounts for the correct staircase and exit. The platform walk counts once. | [From the terminal door to the station](Screenshots/M03-RailEntrance.jpg). Measured 24 door routes in both directions, a full waiting row and a missed departure. The outdoor gap still uses a straight-line time estimate. | Development after 0.6.72. Live verification pending under M14. |
+| M09 | Arriving riders now walk the last stretch from the terminal curb through the doors. They yield to people already turning in from the benches and keep their original ticket. The inspector explains a blocked curb. | [Joining the terminal entrance queue](Screenshots/M09-TransferCurb.jpg). All 34 halls passed 1,088 transfers with 544 local walkers in both processing orders at four frame rates. The smallest sampled gap outside the doors was 0.849 m. The full suite and release build passed. | Development after 0.6.72. Live verification pending under M14. |
 
 ## 0.6.72 offline checkpoints
 

@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,868 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,869 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -32,6 +32,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.72.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 ### In development after 0.6.72
+
+- [Joining the terminal entrance queue](Screenshots/M09-TransferCurb.jpg) · Arriving riders now walk the last stretch from the terminal curb through the doors. They yield to people already turning in from the benches and keep their original ticket. The inspector explains a blocked curb.
 
 - [From the terminal door to the station](Screenshots/M03-RailEntrance.jpg) · Rail interchange and Airport shuttle travel times now include the walk from the terminal entrance to the station curb. The train reservation accounts for the correct staircase and exit. The platform walk counts once.
 
