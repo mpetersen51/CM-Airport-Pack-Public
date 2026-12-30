@@ -39,3 +39,11 @@ The test saved after FX417 departed, then reloaded before daily close. The regis
 The offline view below uses the pack’s roller beds and parcel meshes. Boxes on screen represent district activity. The parcel register holds the individual numbers.
 
 ![Two conveyor lanes with labeled parcels passing under the scanners](M18-Sorter.jpg)
+
+## M13 · A full platform
+
+The stress test starts 1,024 simulated ticket holders across eight tram lines and eight subway lines. This view shows a group boarding at one of the 16 origin stations. All riders reached their assigned halls and all queues emptied. The last arrival occurred after 568.3 simulated seconds.
+
+![Passengers boarding through several doors in the stress test](M13-Platform.jpg)
+
+[Read the comparison with 0.6.56](../Review/M13-Transfers.md)
