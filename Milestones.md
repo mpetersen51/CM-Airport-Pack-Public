@@ -92,6 +92,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | ID | Changes | Offline coverage | Remaining |
 | --- | --- | --- | --- |
 | M13 | Reuse cabin positions between station calls | The full simulation suite and 18 assembly checks passed. All 16 slots matched across 34,186 frames. [Nine paired runs](Review/M13-Cabin.md) took a median 214.1 ms versus 250.8 ms in 0.6.60. All 1,024 transfers arrived on time. [Cabin](Screenshots/M13-Cruise.jpg) · [Alighting](Screenshots/M13-Alight.jpg) | Development change after 0.6.60. M14 still needs live frame times and a populated save. |
+| M04 | Ride both elevated tram station lifts and walk the stairs | 640 trips across 967,424 frames at four rotations and four frame rates. Tested both platforms, door clearance, edge guards, paused clocks and cancellation. Full suite and 18 references passed. [Lift](Screenshots/M04-Lift.jpg) · [Platform](Screenshots/M04-Platform.jpg) | Development after 0.6.60. M14 still needs live camera, input and rider checks. |
 
 ## 0.6.60 offline checkpoints
 

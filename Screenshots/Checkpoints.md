@@ -2,6 +2,16 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M04 · From the street to the elevated tram
+
+The opening view uses the walking camera’s eye position inside the lift when the doors open at the upper landing. A Sky tram is parked beside the platform for scale.
+
+![Looking out from inside the lift at the tram and opposite platform](M04-Lift.jpg)
+
+Once clear of the doors, turn down the platform to find the stairs on the left. The platform edge and closed lift entrances stop free movement. Press **E** near a lift to ride it.
+
+![View from the upper landing toward the stairs and tram doors](M04-Platform.jpg)
+
 ## M13 · Inside the Sky tram on the way to the next terminal
 
 Eight ticket holders have boarded. The doors are closed and the car has moved 16.7 m from the platform. Four riders are visible in the near car. The offline replay checks each rider’s position relative to the car against a full recalculation on every frame.
