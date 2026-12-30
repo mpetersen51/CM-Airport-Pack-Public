@@ -48,6 +48,12 @@ An offline replay of the receiving curb. Two transfers join two local travelers 
 
 ![Joining the terminal entrance queue](M09-TransferCurb.jpg)
 
+## M13 · Rail entrance in 0.6.73
+
+Offline view from outside the station using geometry extracted from the 0.6.73 assembly. The four sample passengers use positions from the transfer replay at 13 seconds.
+
+![Rail entrance in 0.6.73](M13-Entrance73.jpg)
+
 ## M13 · Rail interchange in 0.6.72
 
 The station and car were extracted from the private 0.6.72 build. The offline replay uses stand-ins at three occupied doors on platform 2.
