@@ -31,6 +31,18 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 
 *Airport Pack 0.6.0 in Citystate Metropolis. The departures hall connects to international arrivals, security, two boarding piers and a raised drop-off road. [Browse in-game screenshots](Screenshots/README.md).*
 
+## Airport Pack 0.6.51 · Offline test build
+
+[Offline results](Review/Offline-0.6.51.txt) · [Milestones and remaining checks](Milestones.md)
+
+**Move a shop between floors.** In any of the 32 main terminals, open **Interior & shops**, select an occupied unit and press **Move / swap**. Change floors if needed, choose another unit and press **Move here** or **Swap units**. Sales history follows each shop. Wait for shoppers to leave and pending purchases to settle. Clear loose furniture from a vacant destination first.
+
+**Share a bench.** Ground-floor diners can turn from the counter toward the seating aisle and reserve any of the seven individual seats on a bench. A saved diner returns to the route junction with their purchase recorded.
+
+**Recover a blocked stand.** When a ramp lane is obstructed, the crew can help another aircraft. Remove the obstruction to put the stand back in line. Maintenance at one Terminal D bay leaves the other two in service.
+
+Use a copy of your city. Layout v29 and concessions v3 are unchanged from 0.6.50. The game stayed closed during testing.
+
 ## Airport Pack 0.6.50 · Offline test build
 
 [Offline results](Review/Offline-0.6.50.txt) · [Milestones and remaining checks](Milestones.md)

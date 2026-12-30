@@ -4,31 +4,55 @@ Starting point **0.6.28**. M numbers track player outcomes across releases. A bu
 
 ## Status and sequence
 
-The [0.6.50 checkpoint log](Progress.md) lists the latest work and remaining scope. An uploaded checkpoint can be a partial implementation. M13 runs after the other offline workstreams. M14 requires explicit approval to run CM.
+The [0.6.51 checkpoint log](Progress.md) lists the latest work and remaining scope. An uploaded checkpoint can be a partial implementation. M13 runs after the other offline workstreams. M14 requires explicit approval to run CM.
 
 | ID | Player outcome | Depends on | Status |
 | --- | --- | --- | --- |
 | M01 | Reliable boarding during holds, refreshes and gate changes | 0.6.28 | Passed offline in 0.6.29 |
 | M02 | Passenger recovery and useful reasons for waiting | M01 | Passed offline in 0.6.29 |
-| M03 | Continuous passenger paths between buildings and gates | M02 | Offline scenarios passed in 0.6.50. Live checks under M14 |
-| M04 | Two-level concourses and accessible transfers | M03 | Offline scenarios passed in 0.6.50. Live checks under M14 |
-| M05 | Individual departures, airlines and player overrides | M01 | Offline scenarios passed in 0.6.50. Live checks under M14 |
-| M06 | Multiple aircraft, safe taxi routes and independent bays | M05 | Offline scenarios passed in 0.6.50. Live checks under M14 |
-| M07 | Baggage, ramp teams and turnaround dependencies | M02, M06 | Offline scenarios passed in 0.6.50. Live checks under M14 |
+| M03 | Continuous passenger paths between buildings and gates | M02 | Offline scenarios passed in 0.6.51. Live checks under M14 |
+| M04 | Two-level concourses and accessible transfers | M03 | Offline scenarios passed in 0.6.51. Live checks under M14 |
+| M05 | Individual departures, airlines and player overrides | M01 | Offline scenarios passed in 0.6.51. Live checks under M14 |
+| M06 | Multiple aircraft, safe taxi routes and independent bays | M05 | Offline scenarios passed in 0.6.51. Live checks under M14 |
+| M07 | Baggage, ramp teams and turnaround dependencies | M02, M06 | Offline scenarios passed in 0.6.51. Live checks under M14 |
 | M08 | Arrivals, customs, missed connections and onward travel | M04, M05, M07 | Ticket simulation passed offline. Native return trips tracked under M09 |
-| M09 | City access and staff journeys | M02, M08 | Offline scenarios passed in 0.6.50. Live checks under M14 |
-| M10 | Shop visits, revenue and airport accounts | M04, M08 | Offline scenarios passed in 0.6.50. Live checks under M14 |
-| M11 | Construction, interiors and environmental polish | M03, M04 | Offline scenarios passed in 0.6.50. See scope below and M14 |
-| M12 | Operational disruptions and emergency response | M06, M07, M09 | Offline scenarios passed in 0.6.50. Live checks under M14 |
-| M13 | Performance, compatibility and release checks | M01–M12 | Offline suite passed in 0.6.50. Live dependencies remain under M14 |
+| M09 | City access and staff journeys | M02, M08 | Offline scenarios passed in 0.6.51. Live checks under M14 |
+| M10 | Shop visits, revenue and airport accounts | M04, M08 | Offline scenarios passed in 0.6.51. Live checks under M14 |
+| M11 | Construction, interiors and environmental polish | M03, M04 | Offline scenarios passed in 0.6.51. See scope below and M14 |
+| M12 | Operational disruptions and emergency response | M06, M07, M09 | Offline scenarios passed in 0.6.51. Live checks under M14 |
+| M13 | Performance, compatibility and release checks | M01–M12 | Offline suite passed in 0.6.51. Live dependencies remain under M14 |
 | M14 | Live validation and release decision | M13, explicit approval to run CM | Deferred |
-| M15 | Terminal architecture and passenger amenities | M04, M11 | Offline scenarios passed in 0.6.50. See scope below and M14 |
-| M16 | Weather, aircraft systems and airfield construction | M06, M07 | Offline scenarios passed in 0.6.50. See scope below and M14 |
-| M17 | Ground access, parking and transit networks | M09, M10 | Offline scenarios passed in 0.6.50. See scope below and M14 |
-| M18 | Eight specialist airport types | M05, M07, M10 | Offline scenarios passed in 0.6.50. See scope below and M14 |
-| M19 | Sound, staff, retail activity and flight information | M05, M11 | Offline scenarios passed in 0.6.50. See scope below and M14 |
+| M15 | Terminal architecture and passenger amenities | M04, M11 | Offline scenarios passed in 0.6.51. See scope below and M14 |
+| M16 | Weather, aircraft systems and airfield construction | M06, M07 | Offline scenarios passed in 0.6.51. See scope below and M14 |
+| M17 | Ground access, parking and transit networks | M09, M10 | Offline scenarios passed in 0.6.51. See scope below and M14 |
+| M18 | Eight specialist airport types | M05, M07, M10 | Offline scenarios passed in 0.6.51. See scope below and M14 |
+| M19 | Sound, staff, retail activity and flight information | M05, M11 | Offline scenarios passed in 0.6.51. See scope below and M14 |
 
 M13 and M14 apply across the pack, including M15–M19. Dependencies describe the checks needed for completion. Implementation can proceed across the workstreams together.
+
+## 0.6.51 offline checkpoints
+
+[Results and timings](Review/Offline-0.6.51.txt) · [Floor plans](FloorAtlas.svg) · [Per-commit checks](Progress.md)
+
+This build retests all 14 workstreams after changes to M07, M11, M19 and M13. Commit IDs point to the implementation tested. The tests use simulated CM traffic callbacks, clocks and ledger events. They establish the outcomes below within the test fixtures. M14 remains deferred.
+
+| ID | Implementation and offline check | Limits or live check |
+| --- | --- | --- |
+| M03 | 6ce3df1 keeps queues together up to the fork, including unequal segment counts on a rebuilt walkway. Tested elevated crossings, forks and lifts | Watch moving crowds on shared approaches |
+| M04 | e98d835 lets step-free shoppers and the player share the gallery lift. Tested four simultaneous visitors per hall, mid-ride reload, a deleted occupant, door timing, one payment per ticket and fitted paths on both levels | Inspect cabin, queue and camera timing in M14 |
+| M05 | 0d7b9b0 adds a CM passenger list for the selected aircraft. Tested all three flights on one runway, selection expiry, an overnight passenger, one settlement and an idle day in CM-only mode | Check the flight panel and service day rollover |
+| M06 | b679afc assigns tracked residents to three aircraft on a shared runway. Verified balanced bookings, independent seats and bag tags, a removed bay, rebooking and credit at takeoff | Follow boarding and baggage carts at adjacent bays in CM |
+| M07 | deff730 releases the crew when a ramp is blocked, keeps equipment active at neighboring bays during repairs and skips unused cart runs. Tested all Terminal D maintenance positions, crew recovery, freight, inbound demand and empty cart routes | Check lane clearance and vehicle visibility. Aggregate bag demand is shared by runway |
+| M09 | 4545362 routes new or displaced arrivals to available flights first. Verified 4,000 reassignments, 32,000 traffic slots, service interruptions, seat limits, district edits and recovery | CM chooses residents and destinations. Check native turnout and reassignment under M14 |
+| M10 | 20f5c15 counts ticket holders currently at terminal and underground counters. Verified kitchen wait, district boundaries, payment, closure, returning shoppers and pending receipts after reload | Counts exclude passers-by and aggregate demand. Historical orders and estimated costs are separate. Verify CM credits in M14 |
+| M11 | 2e7a0a6 moves or swaps tenants across both floors of a main terminal. Checked 1,760 pairs of units and their reverse moves, shopper and payment locks, restored furniture and reload | The two units must be in the same terminal. Check control layout and signs |
+| M12 | 1655815 frees the responder during tow legs. Checked simultaneous repairs on both sides of the workshop interval | Check tug and crew timing |
+| M15 | 529dcdb gives 32 hubs separate check-in layouts and adjusts lane spacing. Verified 192 islands with staff, 128 screening approaches, both claim routes per hub and updated floor plans | These are game-scale designs with shared ports and circulation. Inspect the actual camera views in M14 |
+| M16 | 72dc378 holds late snowfall departures for treatment after ramp clearance. Checked thaw, replacement aircraft and repeat suppression | Weather is simulated. Check live truck and spray effects |
+| M17 | 9d2bd9c adds intermediate platforms on sky trams and subways. Tested two to 42 stops, rotated placement, through loads, reverse trips, shared capacity, closures and restoration of assigned platforms on reload | Straight guideways. Check the controls, platform clearance and moving cars under M14 |
+| M18 | 1b77fee preserves specialist aircraft selection per district through save and reload. Tested removal, explicit automatic selection and invalid records | Verify the panel after loading a live district |
+| M19 | edb761d lets ground-floor diners use individual seats on a shared bench. Verified all seven cushions at four headings, overflow, release and continuous movement from a food counter | Watch posture and crowd spacing. A saved diner resumes at the route junction |
+| M13 | Reopened a cross-floor swap and compared both tenants’ accounts. Full suite, 19 historical writers across 12 layouts, 36 timed runs and archive verification | MSB3277 remains. Offline stress timings exclude rendering. No game launch or installation |
 
 ## 0.6.50 offline checkpoints
 
@@ -585,7 +609,7 @@ For each program test a working airport, remove a required asset, restore servic
 | M08 | Passenger tests cover transfers and settlement over 120 randomized days. | Trace an international rebooking across a city save. |
 | M09 | Resident fixtures and callback replay cover 34 entrances and reused traffic slots. | Establish real turnout, job changes, vehicle handoff and valid CM identities. CM chooses destinations. |
 | M10 | Shop tests cover counter occupancy, lease settlement, blocked stores, replacement and reload. | Match a real purchase and its daily payment with the city budget. |
-| M11 | Placement, walking and hub tests cover headings, fitted floors and entrances. | Check cursor alignment, undo and vegetation at the perimeter of a rotated build. |
+| M11 | Tenant moves exercise 55 unit pairs per hub. Placement, walking and hub tests cover headings, fitted floors and entrances. | Check cursor alignment, undo and vegetation at the perimeter of a rotated build. |
 | M12 | Recovery and inspection tests check closure, delay and return to service. | Confirm the timing of physical responders, tow vehicles and diverted aircraft. |
 | M13 | Save compatibility, stress tests and archive audit cover the published build. | Measure frame times and GPU memory with and without other mods. |
 | M14 | Deferred by request. This row records no live result. | Requires permission to open CM in an isolated city. |
