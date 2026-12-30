@@ -585,3 +585,9 @@ Use a city copy. This package retains layout 31 and requires live validation und
 [Offline report](Review/Offline-0.6.80.txt) · [Release checks](Milestones.md#0680-offline-checkpoints) · [Garage view](Screenshots/M13-Parking80.jpg)
 
 Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
+
+## Work after 0.6.80
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M17 | Watch doors now opens a walking view aimed at the selected sill on the Sky tram, subway, airport shuttle and Rail interchange. Walk with WASD and return with Backspace or right-click. | [Watch doors from the platform](Screenshots/M17-DoorEntry.jpg). [Passengers leaving](Screenshots/M17-DoorExit.jpg). Checked 40 door positions, 120 sight lines to the sill and 4,682 stationary targets. Replayed 96 linked closure scenarios and checked the local shuttle ticket view. | Development after 0.6.80. Live verification pending under M14. |

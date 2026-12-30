@@ -272,6 +272,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M11 | In District office → Parking & curb → Stays, select a parked ticket to start on foot facing its car. Cars block occupied spaces and release them on checkout. | [Walk to a parked car](Screenshots/M11-Below.jpg). [Garden walk](Screenshots/M11-GardenWalk.jpg). All 665 modeled spaces on 42 floors passed the approach and collision checks. A separate occupancy change let the player step out. | Included in 0.6.80. Live verification pending under M14. |
 | M13 | Package 0.6.80 and compare the garage model and parking assignments with the development replay. | [Garage view](Screenshots/M13-Parking80.jpg). Matched the embedded parking table, all 1,685,684 triangles and the 22-car Garden garage replay. | Live checks pending under M14. |
 
+## Work after 0.6.80
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M17 | Watch doors now opens a walking view aimed at the selected sill on the Sky tram, subway, airport shuttle and Rail interchange. Walk with WASD and return with Backspace or right-click. | [Watch doors from the platform](Screenshots/M17-DoorEntry.jpg). [Passengers leaving](Screenshots/M17-DoorExit.jpg). Checked 40 door positions, 120 sight lines to the sill and 4,682 stationary targets. Replayed 96 linked closure scenarios and checked the local shuttle ticket view. | Development after 0.6.80. Live verification pending under M14. |
+
 ## 0.6.80 offline checkpoints
 
 [Results](Review/Offline-0.6.80.txt) · [Garage view](Screenshots/M13-Parking80.jpg)

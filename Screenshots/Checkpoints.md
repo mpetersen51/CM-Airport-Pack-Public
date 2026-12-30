@@ -160,6 +160,14 @@ An offline camera replay at bay 1 in the underground garage. The same walking co
 
 ![Walk to a parked car](M11-Below.jpg)
 
+## M17 · Watch doors from the platform
+
+The same airport shuttle stop, 1.9 seconds apart. The arriving rider steps out before the waiting rider boards. These offline renders use the walk camera position, recorded door and rider poses, staged lights and traveler stand-ins. The native CM models and game camera still need a live check.
+
+![Passenger exiting while another waits](M17-DoorExit.jpg)
+
+![Watch doors from the platform](M17-DoorEntry.jpg)
+
 ## M13 · Garage view
 
 The Garden garage holds 22 paid stays in this test. Three of those cars are on the roof. This offline view uses the model and parking table extracted from the checked 0.6.80 assembly, with fallback cars and studio lighting. CM controls the appearance of native cars during play.
