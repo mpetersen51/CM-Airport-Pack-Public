@@ -160,6 +160,12 @@ An offline camera replay at bay 1 in the underground garage. The same walking co
 
 ![Walk to a parked car](M11-Below.jpg)
 
+## M13 · Garage view
+
+The Garden garage holds 22 paid stays in this test. Three of those cars are on the roof. This offline view uses the model and parking table extracted from the checked 0.6.80 assembly, with fallback cars and studio lighting. CM controls the appearance of native cars during play.
+
+![Garden garage roof with parked cars](M13-Parking80.jpg)
+
 ## M13 · Deck view
 
 Offline overview of the ten stairs, raised platform and both viewing scopes. The traveler uses the terminal model extracted from 0.6.79 at the replayed stop. The deck comes from the fixture test on a staged apron.
