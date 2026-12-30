@@ -20,6 +20,12 @@ Dulles international baggage claim, belt 02 and gate G13. This offline render fr
 
 ![Compare the same scene](M14-View.jpg)
 
+## M17 · Board the local airport shuttle
+
+Four tracked passenger fixtures board the 160 m shuttle at Indianapolis. A fifth waits for the next departure. The offline render uses stand-in people at the recorded doorway positions. CM passenger models and camera behavior still need live verification.
+
+![Board the local airport shuttle](M17-HallRide.jpg)
+
 ## M09 · Perth check-in after two reloads
 
 The offline replay followed a passenger from the Indianapolis entrance to Perth by Sky tram. The same traveler reached the desk after two reloads with an 18.4 kg bag. This render uses the Perth terminal model and a stand-in passenger.
