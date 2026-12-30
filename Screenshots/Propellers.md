@@ -4,6 +4,14 @@
 
 These are offline renders of the exported Airport Pack aircraft. The comparison views use matching cameras and lighting. The mod applies registration numbers and operator colours separately in the game.
 
+## Freighter loading
+
+| SkyCourier aft hold | ATR 72-600F forward hold |
+|---|---|
+| ![SkyCourier loading](Loading-408.jpg) | ![ATR loading](Loading-atrf.jpg) |
+
+These close-ups use the packed meshes at ten seconds of gate service, with the loader docked and pallet fully extended.
+
 ## Before and after
 
 | Earlier model | Updated model |

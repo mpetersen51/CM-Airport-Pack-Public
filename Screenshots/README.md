@@ -25,6 +25,12 @@ These offline Blender renders use the exported Airport Pack meshes, including th
 | [Island Twin on floats](Prop-floatplane.jpg) | 2 × 3 | Twin Otter airframe with stepped floats, trusses, rudders and ladders | [Photograph](https://commons.wikimedia.org/wiki/File:TMA_DHC-6_Twin_Otter_at_Velana_International_Airport%2C_May_2017.jpg) · [Aircraft data](https://dehavilland.com/wp-content/uploads/2025/09/DHC_Twin_Otter_GUARDIAN_Spec_Sheet_v14_DIGITAL.pdf#page=1) |
 | [Fire patrol water bomber](Prop-scooper.jpg) | 2 × 4 | CL-415-inspired stepped hull, wing floats, tail finlets and water doors | [Photograph](https://commons.wikimedia.org/wiki/File:Bombardier-415_%28cropped%29.JPG) · [Aircraft data](https://dehavilland.com/cl-415-2/) |
 
+### Freighter loading
+
+[SkyCourier aft door](Loading-408.jpg) · [ATR 72-600F forward door](Loading-atrf.jpg)
+
+The door lifts with the exterior paint. The loader moves into position after the opening clears. The pallet rolls back into the hold before the truck leaves. These close-ups show the packed aircraft, hinge, pallet and loader at ten seconds of simulated gate service.
+
 ## Airport radars
 
 Offline Blender views of the five placeable meshes. The render uses studio lighting and a grass plane. Each site contributes to the district’s Airside score. The radars have obstruction lights and the exposed ASR-11 assembly turns. The protective enclosures stay still. The score is a simulation value. The towers do not ingest live weather or track aircraft independently.

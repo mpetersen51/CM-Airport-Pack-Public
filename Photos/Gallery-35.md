@@ -4,6 +4,7 @@
 
 | Preview | Preview |
 | --- | --- |
+| [![Pad freight](../Screenshots/Pad-freight.jpg)](../Screenshots/Pad-freight.jpg)<br>Pad freight | [![Pad hotel](../Screenshots/Pad-hotel.jpg)](../Screenshots/Pad-hotel.jpg)<br>Pad hotel |
 | [![Pad ice](../Screenshots/Pad-ice.jpg)](../Screenshots/Pad-ice.jpg)<br>Pad ice | [![Pad lounge](../Screenshots/Pad-lounge.jpg)](../Screenshots/Pad-lounge.jpg)<br>Pad lounge |
 | [![Pad marina](../Screenshots/Pad-marina.jpg)](../Screenshots/Pad-marina.jpg)<br>Pad marina | [![Pad mercy](../Screenshots/Pad-mercy.jpg)](../Screenshots/Pad-mercy.jpg)<br>Pad mercy |
 | [![Pad plaza](../Screenshots/Pad-plaza.jpg)](../Screenshots/Pad-plaza.jpg)<br>Pad plaza | [![Pad ranger](../Screenshots/Pad-ranger.jpg)](../Screenshots/Pad-ranger.jpg)<br>Pad ranger |
@@ -15,4 +16,3 @@
 | [![ParkingHub](../Screenshots/ParkingHub.jpg)](../Screenshots/ParkingHub.jpg)<br>ParkingHub | [![Pedestrian](../Screenshots/Pedestrian.jpg)](../Screenshots/Pedestrian.jpg)<br>Pedestrian |
 | [![Platform](../Screenshots/Platform.jpg)](../Screenshots/Platform.jpg)<br>Platform | [![Plaza](../Screenshots/Plaza.jpg)](../Screenshots/Plaza.jpg)<br>Plaza |
 | [![Previous 172](../Screenshots/Previous-172.jpg)](../Screenshots/Previous-172.jpg)<br>Previous 172 | [![Previous 408](../Screenshots/Previous-408.jpg)](../Screenshots/Previous-408.jpg)<br>Previous 408 |
-| [![Previous dhc6](../Screenshots/Previous-dhc6.jpg)](../Screenshots/Previous-dhc6.jpg)<br>Previous dhc6 | [![Previous king](../Screenshots/Previous-king.jpg)](../Screenshots/Previous-king.jpg)<br>Previous king |
