@@ -14,6 +14,12 @@ Offline render of the Indianapolis desk during a missed departure. The test foll
 
 ![Boarding closes during check-in](M08-Desk.jpg)
 
+## M13 · Reloading a 0.6.66 airport
+
+Offline view from the second reload of the 0.6.66 fixture. The ramp scanner and the parcel label both read 3.05-03-001.
+
+![Reloading a 0.6.66 airport](M13-Writer66.jpg)
+
 ## M13 · Airport Pack 0.6.66
 
 The offline replay shows the other end of the sky tram during boarding. The eight ticketed riders occupy four doorways on each side. This render uses stand-in passenger models. The archive checks include the packed timing code, geometry, announcements and luggage sounds.
