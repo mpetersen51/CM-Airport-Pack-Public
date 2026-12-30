@@ -87,6 +87,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M09 | Keep curb tickets with the right seats and space groups at the entrance | All six seat orders and a mid-walk reload passed. Across 32 group walks at four frame rates the minimum measured separation before the fork was 0.765 m. Full suite and 18 references passed. [Seats](Screenshots/M09-Curb.jpg) · [Turn](Screenshots/M09-Turn.jpg) | CM controls native arrivals. Verify seat changes in a populated city under M14. Older saves partway along the first curb segment may shift by one seat width. |
 | M13 | Package Airport Pack 0.6.60 with curb and transit improvements | The private build and [offline results](Review/Offline-0.6.60.txt) cover 28 historical writers, 12 layout formats, 36 workload runs, 18 transfer runs and 20 verified previews. An active transfer now frees its check-in position immediately. [Boarding call](Screenshots/M13-Call.jpg). | M14 still requires CM, a populated save and live performance measurements. |
 
+## Work after 0.6.60
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M13 | Reuse cabin positions between station calls | The full simulation suite and 18 assembly checks passed. All 16 slots matched across 34,186 frames. [Nine paired runs](Review/M13-Cabin.md) took a median 214.1 ms versus 250.8 ms in 0.6.60. All 1,024 transfers arrived on time. [Cabin](Screenshots/M13-Cruise.jpg) · [Alighting](Screenshots/M13-Alight.jpg) | Development change after 0.6.60. M14 still needs live frame times and a populated save. |
+
 ## 0.6.60 offline checkpoints
 
 [Results](Review/Offline-0.6.60.txt) · [Sky tram boarding](Screenshots/M13-Call.jpg)
