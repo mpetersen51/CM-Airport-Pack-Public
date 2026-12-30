@@ -2,6 +2,18 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M17 · Subway platform walks
+
+In the 60 Hz offline replay, ticket 1 wears teal and pulls a dark suitcase. These Blender cutaways show the platform fixtures and passenger positions from the development build after 0.6.61.
+
+**Before boarding**, passengers leave the entry lobby and take their places beside the reserved doors.
+
+![Passengers approaching the boarding row from the subway lift lobby](M17-SubwayIn.jpg)
+
+**After arrival**, the same group walks toward the exit lobby along the outer aisle. The visible journey ends at the lift doors.
+
+![Ticket 1 walking toward the exit with the train behind the group](M17-SubwayOut.jpg)
+
 ## M04 · Shared Sky tram lifts
 
 Follow ticket 2 through two elevated stations in the development build after 0.6.61. These offline views use a stand-in traveler and luggage. The doors, cabin height and passenger positions come from the same 60 Hz replay.

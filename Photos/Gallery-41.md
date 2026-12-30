@@ -1,9 +1,10 @@
-# Scenes and close-ups · 337–354
+# Scenes and close-ups · 337–356
 
 [Photo index](README.md) · [Airport Pack](../README.md)
 
 | Preview | Preview |
 | --- | --- |
+| [![Terminal link detail](../Screenshots/Terminal-link-detail.jpg)](../Screenshots/Terminal-link-detail.jpg)<br>Terminal link detail | [![Terminal link inside](../Screenshots/Terminal-link-inside.jpg)](../Screenshots/Terminal-link-inside.jpg)<br>Terminal link inside |
 | [![Terminal link](../Screenshots/Terminal-link.jpg)](../Screenshots/Terminal-link.jpg)<br>Terminal link | [![Terminal](../Screenshots/Terminal.jpg)](../Screenshots/Terminal.jpg)<br>Terminal |
 | [![Threshold](../Screenshots/Threshold.jpg)](../Screenshots/Threshold.jpg)<br>Threshold | [![Tower](../Screenshots/Tower.jpg)](../Screenshots/Tower.jpg)<br>Tower |
 | [![TowerCab](../Screenshots/TowerCab.jpg)](../Screenshots/TowerCab.jpg)<br>TowerCab | [![TowerCampus](../Screenshots/TowerCampus.jpg)](../Screenshots/TowerCampus.jpg)<br>TowerCampus |

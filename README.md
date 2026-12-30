@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,797 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,799 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -30,6 +30,10 @@ With no construction tool active, click the aircraft itself to see its flight st
 Build an airport in **Citystate Metropolis**, from a flying club with a single runway to a hub with widebody gates and international arrivals. Open **Roads → Airport Pack** and choose from **262 modules**, **68 aircraft** and **three complete layouts**. Add a hall, extend a concourse or attach another gate as your city grows.
 
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.61.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+
+### Subway platforms in development after 0.6.61
+
+In the rail cutaway, **Locate passenger** and **Follow CM rider** now show the walk from the lift lobby to the boarding queue, through the train and out to the exit lobby. Arrivals walk behind the boarding row. Each waiting passenger keeps a specific door even if they miss a train. The subway walk ends outside the lift doors. [View the offline replay](Screenshots/Checkpoints.md).
 
 ### Sky tram lifts in development after 0.6.61
 
