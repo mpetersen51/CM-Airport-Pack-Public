@@ -48,6 +48,12 @@ An offline replay of the receiving curb. Two transfers join two local travelers 
 
 ![Joining the terminal entrance queue](M09-TransferCurb.jpg)
 
+## M07 · Luggage through the train doors
+
+A suitcase bound for check-in travels with its owner through the open doors. The offline render uses the model and ticket position recorded by the boarding test. Passenger figures stand in for CM residents.
+
+![Luggage through the train doors](M07-TrainCase.jpg)
+
 ## M13 · Rail entrance in 0.6.73
 
 Offline view from outside the station using geometry extracted from the 0.6.73 assembly. The four sample passengers use positions from the transfer replay at 13 seconds.

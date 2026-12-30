@@ -484,3 +484,9 @@ Use a city copy. This package retains layout 31 and requires live validation und
 [Offline report](Review/Offline-0.6.73.txt) · [Release checks](Milestones.md#0673-offline-checkpoints) · [Rail station entrance](Screenshots/M13-Entrance73.jpg)
 
 Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
+
+## Work after 0.6.73
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M07 | Passengers keep the same suitcase on platform walks, during boarding, on board and on exit. They lift it on stairs and leave it at bag drop. | [Luggage through the train doors](Screenshots/M07-TrainCase.jpg). 35,033 suitcase poses at 15, 30, 60 and 144 Hz. The test checked 2,726,322 mesh vertices at the moving doors, stair clearance, rail entrances and slot reuse. | Development after 0.6.73. Live verification pending under M14. |

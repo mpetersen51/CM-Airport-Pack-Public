@@ -213,6 +213,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M09 | Arriving riders now walk the last stretch from the terminal curb through the doors. They yield to people already turning in from the benches and keep their original ticket. The inspector explains a blocked curb. | [Joining the terminal entrance queue](Screenshots/M09-TransferCurb.jpg). All 34 halls passed 1,088 transfers with 544 local walkers in both processing orders at four frame rates. The smallest sampled gap outside the doors was 0.849 m. The full suite and release build passed. | Included in 0.6.73. Live verification pending under M14. |
 | M13 | The private package pairs the revised station walking times with curb arrivals at all 34 halls. | [Rail entrance in 0.6.73](Screenshots/M13-Entrance73.jpg). Verified five archive entries, 43 historical save writers, 15 layout formats and 100 preview hashes. The offline district workload median rose from 134.3 to 138.6 ms. Live frame times remain unmeasured. | Included in 0.6.73. Live verification pending under M14. |
 
+## Work after 0.6.73
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M07 | Passengers keep the same suitcase on platform walks, during boarding, on board and on exit. They lift it on stairs and leave it at bag drop. | [Luggage through the train doors](Screenshots/M07-TrainCase.jpg). 35,033 suitcase poses at 15, 30, 60 and 144 Hz. The test checked 2,726,322 mesh vertices at the moving doors, stair clearance, rail entrances and slot reuse. | Development after 0.6.73. Live verification pending under M14. |
+
 ## 0.6.73 offline checkpoints
 
 [Results](Review/Offline-0.6.73.txt) · [Rail station entrance](Screenshots/M13-Entrance73.jpg)
