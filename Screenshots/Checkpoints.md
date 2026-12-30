@@ -78,6 +78,12 @@ The offline replay catches a traveler at the foot of the elevated station stairs
 
 ![Sky tram street access](M17-SkyStreet.jpg)
 
+## M09 · Joining the terminal queue
+
+Four transfer passengers wait behind the occupied curb. The replay uses the terminal shell, pickup seats, ticket positions and rolling cases at the five-second mark. Stand-ins represent the pedestrians in this offline render.
+
+![Joining the terminal queue](M09-CurbLine.jpg)
+
 ## M13 · Leaving the train in 0.6.74
 
 The rider from the M07 boarding test exits at the far platform with the same suitcase. The offline render pairs the packaged train and platform with recorded rider positions and suitcase geometry. The figures stand in for CM residents.
