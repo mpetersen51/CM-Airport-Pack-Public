@@ -32,6 +32,12 @@ A ticketed rider steps back onto the Indianapolis platform after the far hall cl
 
 ![Return to an open shuttle platform](M08-LocalReturn.jpg)
 
+## M13 · Indianapolis shuttle in 0.6.71
+
+The cab shows NOW AT IND as tracked riders step through the doors. This offline view combines the 0.6.71 archive’s model, door ranges and display atlas with the simulated platform call. Passenger figures are stand-ins.
+
+![Indianapolis shuttle in 0.6.71](M13-Shuttle71.jpg)
+
 ## M09 · Perth check-in after two reloads
 
 The offline replay followed a passenger from the Indianapolis entrance to Perth by Sky tram. The same traveler reached the desk after two reloads with an 18.4 kg bag. This render uses the Perth terminal model and a stand-in passenger.

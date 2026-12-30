@@ -1,12 +1,12 @@
 # Airport Pack
 
-**[Browse all 1,858 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,859 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
 Build from a local flying club to an international hub. Explore 32 main terminals, tour the shops and compare aircraft on the ramp. The galleries distinguish staged game scenes, offline model renders and early design studies.
 
-[Latest offline previews](Screenshots/Checkpoints.md) · [0.6.70 report](Review/Offline-0.6.70.txt)
+[Latest offline previews](Screenshots/Checkpoints.md) · [0.6.71 report](Review/Offline-0.6.71.txt)
 
 | Explore | Guides |
 | --- | --- |
@@ -29,9 +29,11 @@ With no construction tool active, click the aircraft itself to see its flight st
 
 Build an airport in **Citystate Metropolis**, from a flying club with a single runway to a hub with widebody gates and international arrivals. Open **Roads → Airport Pack** and choose from **262 modules**, **68 aircraft** and **three complete layouts**. Add a hall, extend a concourse or attach another gate as your city grows.
 
-**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.70.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.71.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
-### In development after 0.6.70
+### Private test build 0.6.71
+
+- [Indianapolis shuttle in 0.6.71](Screenshots/M13-Shuttle71.jpg) · The 0.6.71 private package includes local ticket transfers, closure recovery, receipt rollover and frame context. Use a copy of your city. Layout format 31 is unchanged from 0.6.70.
 
 - [Return to an open shuttle platform](Screenshots/M08-LocalReturn.jpg) · When a hall closes during a local shuttle or Rail interchange trip, an onboard passenger can finish at the open destination, use a replacement hall or return to the origin.
 
@@ -200,7 +202,7 @@ On arrival by Sky tram, use **Locate passenger** to follow the same resident fro
 
 If a platform closes after departure, a rider can stay aboard and leave at another open hall on the line. The passenger panel shows **Diverted** with the revised stop. Closing the origin after departure leaves the destination intact. A full suspension returns the ticket to its last confirmed hall. [See an alternate arrival](Screenshots/M08-Diversion.jpg).
 
-Choose **CM residents → Demand → CM only** to see only ticketed residents on Sky tram and Subway services. The transport panel counts residents at the train and in its queue even when both counts are zero. The boarding and exit messages follow the visible group. Mixed mode retains sample travelers. In 0.6.70 the two standalone services use samples only. The development build adds ticketed transfers on these services when both ends have a terminal connection. [See the offline comparison](Screenshots/Checkpoints.md).
+Choose **CM residents → Demand → CM only** to see only ticketed residents on Sky tram and Subway services. The transport panel counts residents at the train and in its queue even when both counts are zero. The boarding and exit messages follow the visible group. Mixed mode retains sample travelers. In 0.6.70 the two standalone services use samples only. Version 0.6.71 adds ticketed transfers on these services when both ends have a terminal connection. [See the offline comparison](Screenshots/Checkpoints.md).
 
 ### Connecting terminals in 0.6.57
 
@@ -226,7 +228,7 @@ Select a Sky tram or Subway line under **Transit → Tram ticker**. Automatic sh
 
 Each connected line keeps its own choice in the city save. Walkways have no sign. For the Rail interchange or Airport shuttle line 160 m, select **Tram ticker and riders** in the building panel. Automatic calls platforms A and B on an unlinked service. Choose a preset or type up to 48 characters, then press Apply. Clear the message to restore automatic calls. The standalone shuttle runs whenever the building is open, even without runway jobs. CM-only districts hide sample riders. The new 1.435 m track gauge runs under both end platforms.
 
-**Local transfers in the development build** · Place a different open main hall near each end of the Airport shuttle or Rail interchange. Each platform uses the nearest hall on its side within 240 m of the stop, measured to the hall origin in the same district. Automatic signs then show the two destinations. A passenger without a local departure can transfer to reach a check-in hall, including via another line. Walks between the hall and local platform are timed. The passenger appears during the platform approach. **Watch doors** points to a doorway and **Find rider** follows a visible ticket holder until they leave. Select it again to stop. Without a qualifying trip the train can still run empty.
+**Local transfers in 0.6.71** · Place a different open main hall near each end of the Airport shuttle or Rail interchange. Each platform uses the nearest hall on its side within 240 m of the stop, measured to the hall origin in the same district. Automatic signs then show the two destinations. A passenger without a local departure can transfer to reach a check-in hall, including via another line. Walks between the hall and local platform are timed. The passenger appears during the platform approach. **Watch doors** points to a doorway and **Find rider** follows a visible ticket holder until they leave. Select it again to stop. Without a qualifying trip the train can still run empty.
 
 ### Freight operations in 0.6.57
 
