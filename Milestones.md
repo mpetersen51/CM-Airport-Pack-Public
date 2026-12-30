@@ -4,33 +4,33 @@ Starting point **0.6.28**. M numbers track player outcomes across releases. A bu
 
 ## Status and sequence
 
-The [0.6.67 checkpoint log](Progress.md) and [offline report](Review/Offline-0.6.67.txt) cover the private test package. See the [latest images](Screenshots/Checkpoints.md) and [test results](#0667-offline-checkpoints). M14 still needs a live session.
+The [0.6.68 checkpoint log](Progress.md) and [offline report](Review/Offline-0.6.68.txt) cover the private test package. See the [latest images](Screenshots/Checkpoints.md) and [test results](#0668-offline-checkpoints). M14 still needs a live session.
 
 | ID | Player outcome | Depends on | Status |
 | --- | --- | --- | --- |
 | M01 | Reliable boarding during holds, refreshes and gate changes | 0.6.28 | Passed offline in 0.6.29 |
 | M02 | Passenger recovery and useful reasons for waiting | M01 | Passed offline in 0.6.29 |
-| M03 | Continuous passenger paths between buildings and gates | M02 | Offline scenarios passed in 0.6.67. Live checks under M14 |
-| M04 | Two-level concourses and accessible transfers | M03 | Shared station lifts and shop approaches passed offline in 0.6.67. Live checks under M14 |
-| M05 | Individual departures, airlines and player overrides | M01 | Offline scenarios passed in 0.6.67. Live checks under M14 |
-| M06 | Multiple aircraft, safe taxi routes and independent bays | M05 | Offline scenarios passed in 0.6.67. Live checks under M14 |
-| M07 | Baggage, ramp teams and turnaround dependencies | M02, M06 | Offline scenarios passed in 0.6.67. Live checks under M14 |
-| M08 | Arrivals, customs, missed connections and onward travel | M04, M05, M07 | Ticket simulation passed offline. Native return trips tracked under M09 |
-| M09 | City access and staff journeys | M02, M08 | Offline scenarios passed in 0.6.67. Live checks under M14 |
-| M10 | Shop visits, revenue and airport accounts | M04, M08 | Offline scenarios passed in 0.6.67. Live checks under M14 |
-| M11 | Construction, interiors and environmental polish | M03, M04 | Offline scenarios passed in 0.6.67. See scope below and M14 |
-| M12 | Operational disruptions and emergency response | M06, M07, M09 | Offline scenarios passed in 0.6.67. Live checks under M14 |
-| M13 | Performance, compatibility and release checks | M01–M12 | Offline suite passed in 0.6.67. Live dependencies remain under M14 |
+| M03 | Continuous passenger paths between buildings and gates | M02 | Offline scenarios passed in 0.6.68. Live checks under M14 |
+| M04 | Two-level concourses and accessible transfers | M03 | Shared station lifts and shop approaches passed offline in 0.6.68. Live checks under M14 |
+| M05 | Individual departures, airlines and player overrides | M01 | Offline scenarios passed in 0.6.68. Live checks under M14 |
+| M06 | Multiple aircraft, safe taxi routes and independent bays | M05 | Offline scenarios passed in 0.6.68. Live checks under M14 |
+| M07 | Baggage, ramp teams and turnaround dependencies | M02, M06 | Offline scenarios passed in 0.6.68. Live checks under M14 |
+| M08 | Arrivals, customs, missed connections and onward travel | M04, M05, M07 | Reclaim across delayed service and interrupted deliveries passed offline in 0.6.68. Native return trips tracked under M09 |
+| M09 | City access and staff journeys | M02, M08 | Offline scenarios passed in 0.6.68. Live checks under M14 |
+| M10 | Shop visits, revenue and airport accounts | M04, M08 | Offline scenarios passed in 0.6.68. Live checks under M14 |
+| M11 | Construction, interiors and environmental polish | M03, M04 | Offline scenarios passed in 0.6.68. See scope below and M14 |
+| M12 | Operational disruptions and emergency response | M06, M07, M09 | Offline scenarios passed in 0.6.68. Live checks under M14 |
+| M13 | Performance, compatibility and release checks | M01–M12 | Offline suite passed in 0.6.68. Live dependencies remain under M14 |
 | M14 | Live validation and release decision | M13, approval to run CM | Live IND and SYD test observed. Populated-city and regular package checks pending |
-| M15 | Terminal architecture and passenger amenities | M04, M11 | Offline scenarios passed in 0.6.67. See scope below and M14 |
-| M16 | Weather, aircraft systems and airfield construction | M06, M07 | Offline scenarios passed in 0.6.67. See scope below and M14 |
-| M17 | Ground access, parking and transit networks | M09, M10 | Subway platform walks, boarding turns and ticket tracking passed offline in 0.6.67. Live confirmation pending under M14 |
-| M18 | Eight specialist airport types | M05, M07, M10 | Offline scenarios passed in 0.6.67. See scope below and M14 |
-| M19 | Sound, staff, retail activity and flight information | M05, M11 | Flight-specific calls, board highlights and rolling luggage passed offline in 0.6.67. Live listening pending under M14 |
+| M15 | Terminal architecture and passenger amenities | M04, M11 | Offline scenarios passed in 0.6.68. See scope below and M14 |
+| M16 | Weather, aircraft systems and airfield construction | M06, M07 | Offline scenarios passed in 0.6.68. See scope below and M14 |
+| M17 | Ground access, parking and transit networks | M09, M10 | Subway platform walks, boarding turns and ticket tracking passed offline in 0.6.68. Live confirmation pending under M14 |
+| M18 | Eight specialist airport types | M05, M07, M10 | Offline scenarios passed in 0.6.68. See scope below and M14 |
+| M19 | Sound, staff, retail activity and flight information | M05, M11 | Flight-specific calls, board highlights and rolling luggage passed offline in 0.6.68. Live listening pending under M14 |
 
 M13 and M14 apply across the pack, including M15–M19. Dependencies describe the checks needed for completion. Implementation can proceed across the workstreams together.
 
-## Beta readiness for 0.6.67
+## Beta readiness for 0.6.68
 
 **Closed testing continues. Public beta is pending M14.** The earlier 0.6.55 temporary city loaded 333 selections, 84 placements, seven street sections, both transport links and 64 shops with recorded sales. The Sky tram reached Sydney and opened its doors. A player entered a custom message and reported a good overall test, with no passengers visibly entering the tram. The autosave completed before the first airport street was built.
 
@@ -167,6 +167,35 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M17 | The Rail interchange and Airport shuttle line 160 m run independently of runway jobs. Open Tram ticker and riders for automatic platform calls, presets, custom text and Find rider. Standalone riders are samples and stay hidden in CM-only mode. | [Standalone shuttle signs and riders](Screenshots/M17-Shuttle.jpg). Checked signs at both ends at four frame rates. The four transit models passed 75,118 sampled frames, 392 entries and 320 exits. | Development after 0.6.67. Live verification pending under M14. |
 | M13 | The archive check now matches registration anchors to aircraft and checks sliding door ranges, cab font cells and sign messages directly in the DLL. | [Fleet resource verification](Screenshots/M13-FleetAssets.jpg). Verified the private 0.6.67 archive and the development assembly. Each passed 54 registrations, 16 sliding panels, 94 printable characters and two compiled messages. Motion runs in separate offline simulations. | Development after 0.6.67. Live verification pending under M14. |
 | M08 | Passengers on cart-served flights wait for bag delivery before leaving reclaim or rechecking. Save format v30 preserves unfinished loads. Use a test city or copy because earlier builds cannot open v30 cities. | [Reclaim after a service interruption](Screenshots/M08-Retry.jpg). Blocked service road across midnight, independent stands, cancellation, transfers, partial loads and reload. All 38 earlier writers across 13 layouts upgraded and saved twice. | Development after 0.6.67. Live verification pending under M14. |
+| M13 | Airport Pack 0.6.68 private archive. Use a copy of your city for layout format 30. | [IND Express at the platform](Screenshots/M13-Shuttle68.jpg). Package, 38 save writers, 13 layouts, 32 terminal simulations, fleet resources and 76 photo hashes. | Live verification and release decision remain under M14. |
+
+## 0.6.68 offline checkpoints
+
+[Results](Review/Offline-0.6.68.txt) · [Shuttle at the platform](Screenshots/M13-Shuttle68.jpg)
+
+| ID | Offline result |
+| --- | --- |
+| M01 | Boarding holds, bridge clearance and remote boarding at four refresh rates |
+| M02 | Closure recovery, security and hold restores, settlement and 4,000 reassignments |
+| M03 | 341 passage and lift samples, 536 visits to underground counters and 104,520 paired passenger and suitcase checks |
+| M04 | Two visitor positions in each shop, 129,712 clearance probes and 16 approach routes to lifts and escalators |
+| M05 | Flight lists, ticket inspector and overrides passed |
+| M06 | Multiple flights and independent stand access passed |
+| M07 | 544 drops and 203,456 belt samples in 34 halls, plus 256 staffed approaches and mid-service saves |
+| M08 | 544 journeys through a boarding cutoff at the entrance, counter and security, reload and reassignment. Overnight road blockage, independent carts, partial reload and onward travel passed |
+| M09 | 46,712 rider poses and 64 door transitions. Checked both orders of the Indianapolis and Sydney trip |
+| M10 | 320 terminal checkout visits, daily statements and individual receipts passed |
+| M11 | 1,760 bay pairs, shop histories, blocked edits and undo checks |
+| M12 | Emergency response, vehicle dispatch and closures passed |
+| M13 | Five archive entries, 1,685,684 matching triangles, 38 historical writers, 13 layouts, 640 checkout reloads and 76 preview hashes |
+| M14 | All 16 paired layouts reloaded twice in simulation. Tested timer logic at five frame rates and checked 1,800 synthetic frames from the archive. Live acceptance remains open |
+| M15 | 64 staffed stations, all 32 terminal layouts and upper reclaim checks |
+| M16 | 54 placement and registration checks, 26 propellers, 108 blades, wheel contact and flight controls checked |
+| M17 | 392 entries and 320 exits across four services. Two standalone shuttle signs and rider focus passed. Checked 16 split departures and verified stop counts in both directions at four rates with separate CM and sample activity |
+| M18 | Four carriers, 5,837 pending parcel IDs and eleven historical freight writers |
+| M19 | Floor isolation, 384 PA calls, 32 board pages, 3,912 rolling suitcase samples, 1,428 vertical and 864 counter samples |
+
+Use a copy of your city. This version saves layout format 30 to keep unfinished baggage deliveries. Older builds cannot read the new layout. The 38 older writers cover formats through 29. The 0.6.68 tests also replay partial and completed deliveries from format 30.
 
 ## 0.6.67 offline checkpoints
 
