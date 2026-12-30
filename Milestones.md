@@ -46,6 +46,30 @@ Use a new city or a copy of a populated city. Keep the original untouched. Relea
 
 Keep the public showcase limited to images, guides and reports. This checklist records a recommendation, without distributing a beta build.
 
+## 0.6.55 offline checkpoints
+
+[Results](Review/Offline-0.6.55.txt)
+
+| ID | Verified in the offline suite |
+| --- | --- |
+| M03 | Gate walks and terminal routing |
+| M04 | 128 gallery lift round trips and fallback routes |
+| M05 | Bay lists, expiry and daily flight settlement |
+| M06 | Additional flights, shared runway and blocked sky tunnel |
+| M07 | Owner and luggage matching across 32 halls |
+| M09 | Rail and bus journeys through both entrances |
+| M10 | Order distribution across five flights |
+| M11 | 1,760 tenant moves and 4,480 fixture rows |
+| M12 | Inspection and integrated journey checks |
+| M13 | 23 historical writers, current layout 29, damaged files and reload stability |
+| M15 | 192 staffed islands, 128 screening approaches and 32 upper reclaim layouts |
+| M16 | 26 propellers, eight side loaders, five radar models and bulldozer picking |
+| M17 | Destination messages, gauge and wheel contacts, line edits and closures |
+| M18 | Four freight carriers, 219 belt configurations and hub settlement |
+| M19 | TSA signals, boarding captions, 17 sounds and 64 announcements |
+
+The separate CM test opened both transport links, two terminals and 64 trading shops. The tram reached the end platform and accepted a custom message. Live save recovery, cab legibility, bulldozer input and sustained traffic remain under review.
+
 ## Work after 0.6.54
 
 | ID | Changes | Offline coverage | Remaining |
@@ -64,6 +88,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M16 | Open the ATR and SkyCourier cargo holds and synchronize the loaders | Release and full offline suite passed. Verified 234 rays through the two packed openings, 1,502 gate service poses, 1,311 moving surfaces across 58 fixed-wing models and both loader renders. | Check the door swing, truck approach and pallet movement at a live freight stand. Other side-loading jets still use the exterior panel mechanism. |
 | M16 | Fit working cargo holds to six jets and verify all eight side loaders | Release and full offline suite passed. Checked 936 aperture rays, 6008 service poses, truck and pallet paths, 1317 flight controls, 68 exports and 333 selections. Reviewed [all eight close-ups](Screenshots/README.md#freighter-loading). | Verify in CM at modular stands. The Beluga uses its separate visor. Runway turnarounds have no loader. |
 | M18 | Share parcels across airport hubs and count each open sorter and ramp unit | Release and full offline suite passed for four carriers, 219 queue cases, repeated hubs, closure and reopening, payout limits and removal. Added two Express belts and Sort, Ramp and Flights to the contract panel. | Belt parcels illustrate district activity. Observe belt movement and signs in CM. Individual parcels lack persistent tracking. |
+| M17 | Scroll automatic destinations, presets and custom text on tram cabs and align the tracks | Checked 10 rail heads, eight tread contacts, 72,000 frames of stop changes and line messages. In a temporary CM city the tram reached SYD, opened its doors and accepted a custom caption. Both links opened and 64 shops recorded sales. | Check both cab faces at night, custom messages after a live reload and the revised wide starting view. The original camera started behind station stairs. |
 
 ## 0.6.54 offline checkpoints
 

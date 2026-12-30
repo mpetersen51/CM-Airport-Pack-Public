@@ -258,8 +258,8 @@ The three airport sets combine the individual models below. Sizes include overha
 | Terminals | Curbside waiting island | 16.0 × 3.8 | 300 |  |
 | Border | Gate boarding desk | 3.2 × 0.9 | 36 |  |
 | Support | Apron fuel point | 5.0 × 4.0 | 168 |  |
-| Terminals | Airport shuttle line 160 m | 160.0 × 13.0 | 764 |  |
-| Ramp | Airport express tram | 16.8 × 3.2 | 12220 |  |
+| Terminals | Airport shuttle line 160 m | 160.0 × 13.0 | 3236 |  |
+| Ramp | Airport express tram | 16.8 × 3.2 | 14128 |  |
 | Airfield | Field beacon | 1.8 × 1.8 | 144 |  |
 | Terminals | Grand departures hall | 56.3 × 56.3 | 52706 |  |
 | Terminals | International arrivals hall | 56.3 × 56.3 | 50854 |  |
@@ -290,8 +290,8 @@ The three airport sets combine the individual models below. Sizes include overha
 | Special | R66 Horizon | 11.8 × 2.6 | 37128 |  |
 | Special | H145 Air Ambulance | 12.9 × 10.2 | 60640 |  |
 | Special | Air Force One | 76.3 × 68.5 | 70260 |  |
-| Terminals | Tram guideway 32 m | 32.0 × 4.3 | 504 |  |
-| Terminals | Underground tram tunnel 32 m | 32.0 × 7.0 | 624 |  |
+| Terminals | Tram guideway 32 m | 32.0 × 4.3 | 2544 |  |
+| Terminals | Underground tram tunnel 32 m | 32.0 × 7.0 | 2664 |  |
 | Terminals | Pedestrian transfer tunnel 32 m | 32.0 × 6.7 | 1056 |  |
 | Terminals | Elevated tram station | 34.0 × 18.0 | 2260 |  |
 | Terminals | Underground tram station | 34.0 × 18.0 | 4476 |  |
