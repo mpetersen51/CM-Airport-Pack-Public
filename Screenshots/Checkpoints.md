@@ -2,6 +2,14 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M13 · Peak demand in Sydney
+
+Thirteen simulated arrivals each contribute one checked bag to each floor. The carts return in reverse order. Both carousels reach all thirteen display positions without a tag appearing twice. The test checks 728 status messages over two page cycles at each step.
+
+![Sydney upper belt showing the last stand page under peak load](M13-Peak.jpg)
+
+This offline view also revealed that the suspended birds can overlap the upper sign. The carousel data passed. The artwork needs a clearance check.
+
 ## M19 · Indianapolis reclaim screens
 
 These offline views follow the twelve checked bags from stand D4 across the two floors at IND. Each sign uses the status of the tags assigned to that belt. The two faces show the same message. When several stands share a carousel, the header switches stands every five seconds.
