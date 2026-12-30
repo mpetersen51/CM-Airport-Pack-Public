@@ -90,6 +90,12 @@ This offline model view shows the entrance leaves slid into their pockets. The o
 
 ![Subway entrance hall](M11-SubwayHall.jpg)
 
+## M04 · Subway lift transfer
+
+The street lift opens for passenger 2 and a rolling suitcase. This offline render uses the position, bag and door opening from a 60 Hz transfer. Extra passengers wait in the terminal until space opens.
+
+![Subway lift transfer](M04-SubwayLift.jpg)
+
 ## M13 · After the lift
 
 The station and passenger models come from the verified 0.6.75 package. An offline test recorded the position of ticket 2 on the way to the receiving terminal. The passenger figure stands in for a CM resident.

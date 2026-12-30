@@ -236,6 +236,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | ID | Changes | Offline coverage | Remaining |
 | --- | --- | --- | --- |
 | M11 | The Underground tram station has clear sliding entrances, recessed lift bays, illuminated directions, seating and tactile thresholds. The four lift doors line up with the platforms below. The footprint remains 34 × 18 metres. | [Subway entrance hall](Screenshots/M11-SubwayHall.jpg). 120 closed and open door checks, 948 floor and headroom probes, and six independent door sensors. Checked the new menu and gallery model. | Development after 0.6.75. Live verification pending under M14. |
+| M04 | Passengers reserve a train door before leaving the terminal, walk to the subway, ride a lift on each end and reach the next terminal on the same ticket. | [Subway lift transfer](Screenshots/M04-SubwayLift.jpg). 96 transfers in both directions at 15, 30, 60 and 144 Hz. Checked spacing, pauses, cancellations, lift capacity, sliding doors and luggage audio by layer. | Development after 0.6.75. Live verification pending under M14. |
 
 ## 0.6.75 offline checkpoints
 
