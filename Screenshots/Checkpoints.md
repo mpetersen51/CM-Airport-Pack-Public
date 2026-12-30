@@ -2,6 +2,16 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M17 · Following ticket P000001
+
+The traveler in teal steps through the open door. The replay checks the ticket against the person occupying that door position.
+
+![Ticket P000001 boarding a Sky tram with luggage](M17-TicketDoor.jpg)
+
+At the next stop, the same traveler is on the middle landing. The train has released the slot. The camera now follows the ticket’s position on the destination stairs. Both images use offline camera angles to show the handoff. Camera motion in CM remains a live check.
+
+![Ticket P000001 descending toward the street after leaving the tram](M17-TicketStairs.jpg)
+
 ## M04 · From the street to the elevated tram
 
 The opening view uses the walking camera’s eye position inside the lift when the doors open at the upper landing. A Sky tram is parked beside the platform for scale.

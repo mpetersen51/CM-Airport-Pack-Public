@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,792 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,794 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -30,6 +30,12 @@ With no construction tool active, click the aircraft itself to see its flight st
 Build an airport in **Citystate Metropolis**, from a flying club with a single runway to a hub with widebody gates and international arrivals. Open **Roads → Airport Pack** and choose from **262 modules**, **68 aircraft** and **three complete layouts**. Add a hall, extend a concourse or attach another gate as your city grows.
 
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.60.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+
+### Following a CM passenger · development after 0.6.60
+
+Open **CM residents**, choose a visible passenger and press **Follow selected tram or subway passenger**. Or open the line and choose **Follow CM rider**. The camera recenters as that passenger moves. The line panel shows their ticket number and current activity. Use **Stop following** to release the camera. **Find rider** still centers once.
+
+Following covers one visible transfer leg. It ends when the passenger leaves view at the end of that leg, the service stops, or you change panels. Choose the passenger again for the next line. Sample travelers are excluded from follow mode. [See the boarding and exit sequence](Screenshots/Checkpoints.md).
 
 ### Walking an elevated tram station · development after 0.6.60
 
