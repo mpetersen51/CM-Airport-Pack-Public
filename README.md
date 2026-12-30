@@ -1,12 +1,12 @@
 # Airport Pack
 
-**[Browse all 1,840 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,841 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
 Build from a local flying club to an international hub. Explore 32 main terminals, tour the shops and compare aircraft on the ramp. The galleries distinguish staged game scenes, offline model renders and early design studies.
 
-[Latest offline previews](Screenshots/Checkpoints.md) · [0.6.66 report](Review/Offline-0.6.66.txt)
+[Latest offline previews](Screenshots/Checkpoints.md) · [0.6.67 report](Review/Offline-0.6.67.txt)
 
 | Explore | Guides |
 | --- | --- |
@@ -29,9 +29,13 @@ With no construction tool active, click the aircraft itself to see its flight st
 
 Build an airport in **Citystate Metropolis**, from a flying club with a single runway to a hub with widebody gates and international arrivals. Open **Roads → Airport Pack** and choose from **262 modules**, **68 aircraft** and **three complete layouts**. Add a hall, extend a concourse or attach another gate as your city grows.
 
-**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.66.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.67.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
-### In development after 0.6.66
+### Private test build 0.6.67
+
+[Kitchen close-up](Screenshots/M13-Kitchen67.jpg) · [Offline checks](Review/Offline-0.6.67.txt) · [Test plan](Milestones.md#outstanding-work)
+
+The private package keeps layout version 29. The new checks ran offline. Live boarding, audio, performance and city saves still need verification in CM.
 
 - [Independent tram and subway doors](Screenshots/M17-Ready.jpg) · Ready passengers board in queue order at their assigned doors. A longer walk to another door no longer holds the whole platform. A late passenger keeps the reserved spot for the next train.
 

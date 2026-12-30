@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M13 · Airport Pack 0.6.67
+
+The packaged audio check rejects a closer kitchen one floor away and keeps a nearby source on the current floor. This offline counter view uses the pack’s shop mesh and stand-in figures. The audible result still needs a live walkthrough.
+
+![Lower concourse counter in the 0.6.67 offline test](M13-Kitchen67.jpg)
+
 ## M19 · Kitchen and cleaning sounds
 
 Offline render of a lower concourse food counter with stand-in figures. The audio tests check which source would play. Listening through the game mixer still needs a walkthrough.
