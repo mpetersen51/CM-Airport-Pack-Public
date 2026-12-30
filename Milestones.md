@@ -174,6 +174,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | ID | Changes | Offline coverage | Remaining |
 | --- | --- | --- | --- |
 | M19 | Two flights can share a belt even when one baggage cart is held. The sign and ticket inspector follow the active stand when a cart is canceled or reassigned. | [Shared carousels at Indianapolis](Screenshots/M19-Shared.jpg). [Upper carousel](Screenshots/M19-Upstairs.jpg). A380 and A320 with 705 arrivals, 16 simultaneous stands, three halls, both floors and 50,000 idle refreshes with no roster allocations. | Development after 0.6.68. Live verification pending under M14. |
+| M17 | Select Airport shuttle line 160 m or Rail interchange, then Tram ticker and riders > Watch doors. The camera targets the current or next boarding point. Platform A and B report sample entries and exits separately from CM journeys. | [Watch shuttle doors](Screenshots/M17-Alight.jpg). [Boarding](Screenshots/M17-Enter.jpg). The replay checked 32 complete calls, 32 camera targets, four frame rates, paused frames, service closure and CM-only mode. | Development after 0.6.68. Live verification pending under M14. |
 
 ## 0.6.68 offline checkpoints
 

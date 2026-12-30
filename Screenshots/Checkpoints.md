@@ -30,6 +30,16 @@ The upper carousel shows the A1 page. Its cases are still on the return cart. Th
 
 ![Indianapolis upper belt with the A1 status page](M19-Upstairs.jpg)
 
+## M17 · Watch shuttle doors
+
+Offline replay of the second doorway at Platform A. The passenger in dark clothing steps off first. The white jacket marks the sample passenger waiting to board.
+
+![Watch shuttle doors](M17-Alight.jpg)
+
+The same view 1.9 seconds later. All four exiting passengers have passed the threshold, and boarding is under way. The two images use sample passenger models and the simulated door and passenger positions. Check the in-game camera in M14.
+
+![A passenger in a white jacket crosses into the shuttle](M17-Enter.jpg)
+
 ## M13 · Airport Pack 0.6.68
 
 The IND Express opens its doors at the platform. This offline render uses the packaged car, door geometry and sign atlas with sample passengers from the standalone shuttle replay. Passenger models illustrate the simulated positions.

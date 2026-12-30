@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,848 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,850 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -32,6 +32,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.68.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 ### In development after 0.6.68
+
+- [Watch shuttle doors](Screenshots/M17-Alight.jpg) · Select Airport shuttle line 160 m or Rail interchange, then Tram ticker and riders > Watch doors. The camera targets the current or next boarding point. Platform A and B report sample entries and exits separately from CM journeys.
 
 - [Shared carousels at Indianapolis](Screenshots/M19-Shared.jpg) · Two flights can share a belt even when one baggage cart is held. The sign and ticket inspector follow the active stand when a cart is canceled or reassigned.
 
