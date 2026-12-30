@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M13 · Freight after two reloads
+
+From the 0.6.63 DHL save replay, the second load is ready for the ramp. The first has already shipped on D0123. The offline renderer uses the post-reload parcel labels and positions. [See the file comparison across releases](../Review/Freight-Reload.md).
+
+![DHL intake label and scanner showing 3.05-02-001 after two reloads](M13-FreightReload.jpg)
+
 ## M18 · Parcel scanners
 
 District 7 after its second daily close. These offline close-ups use the belt geometry, parcel positions and register numbers from the FedEx replay. Blender renders the lettering. Both sides of the reader show the most recent parcel to cross the sensor.
