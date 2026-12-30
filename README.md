@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,855 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,856 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -32,6 +32,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.70.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 ### In development after 0.6.70
+
+- [Compare the same scene](Screenshots/M14-View.jpg) · The frame test flags camera and setup changes during a recording. The local log includes the starting view and build.
 
 - [Keep the selected receipt at day change](Screenshots/M05-Receipt.jpg) · When a ticket expires, the passenger panel keeps its number and clears the flight, bag and purchase details. Choose a queue, Previous or Next to inspect another ticket. Arrivals show inbound service and the transfer itinerary includes reclaim.
 

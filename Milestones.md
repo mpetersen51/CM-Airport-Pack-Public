@@ -47,7 +47,7 @@ M13 and M14 apply across the pack, including M15–M19. Dependencies describe th
 | M18 | Verify all eight specialist programs alongside public flights. Remove and restore a required facility and check single payment. For cargo, match an intake label to the departure board after settlement. Save before daily close and verify the register after reload. Match a printed parcel number to its two-sided scanner and register entry. Check that sent parcels clear the belts. |
 | M19 | Check gate calls, languages, staff, sound isolation and changing displays during live operations and at night. |
 
-Use a new city or a copy of a populated city. Keep the original untouched. Releases before 0.6.50 cannot read layout v29. Record the build, active mods, layout, steps and game log with each failure.
+Use a new city or a copy of a populated city. Keep the original untouched. Releases before 0.6.70 cannot read layout v31. Record the build, active mods, layout, steps and game log with each failure.
 
 | Check before public beta | Required live result |
 | --- | --- |
@@ -190,6 +190,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | ID | Changes | Offline coverage | Remaining |
 | --- | --- | --- | --- |
 | M05 | When a ticket expires, the passenger panel keeps its number and clears the flight, bag and purchase details. Choose a queue, Previous or Next to inspect another ticket. Arrivals show inbound service and the transfer itinerary includes reclaim. | [Keep the selected receipt at day change](Screenshots/M05-Receipt.jpg). Tracked P000020 from belt 01 to exit, expiry, an empty day and service restart. Verified 5,000 idle frames and explicit reselection. | Development after 0.6.70. Live verification pending under M14. |
+| M14 | The frame test flags camera and setup changes during a recording. The local log includes the starting view and build. | [Compare the same scene](Screenshots/M14-View.jpg). Synthetic 15, 30, 60, 144 and 240 Hz streams passed. Checks cover drift, angle wrap, temporary changes, missing cameras, projection changes, focus loss and restarts. | Development after 0.6.70. Live verification pending under M14. |
 
 ## 0.6.70 offline checkpoints
 
@@ -1284,6 +1285,8 @@ The operations tests cover account arithmetic, no duplicate payments, cancellati
 ### M14 • Live checks
 
 In a development build containing the frame test, use **Overview → Performance test → Start test**. There are three seconds to close the panel. Leave the game focused and hold the view steady for another 30 seconds. Reopen the panel to read the last completed result. Changing focus cancels a run. Search the local game log for `[Airport Pack] 30 s frame test` to compare runs.
+
+In builds with view tracking, compare runs with `flags None`. The local log records the mod version, district, site count, resolution, Unity quality index and time scale, camera position and rotation, and vertical field of view or orthographic size. The test checks every sample against the starting view. Moving over 0.5 world units, turning more than 0.5° on an axis, switching projection, changing the lens by more than 0.01, losing the camera or changing the tracked settings flags the run even if you switch back. You can still read the measurements. Repeat flagged runs before making a fixed-view comparison. Record the save, mod list, CM simulation speed and individual graphics options separately.
 
 For each comparison, match the save, camera position, simulation speed, resolution and graphics settings. Record the build and mods. Use the same active gates and the [Sydney carousel](Screenshots/M14-FrameTrial.jpg) with the pack alone and then with additional mods. Report median, P95, P99 and worst frame times, along with frames over 50 ms. P95 is the time within which 95% of sampled frames finished. Managed memory, Unity allocations and graphics driver readings may overlap. Record each separately. An unavailable counter means no reading. These are whole-game observations.
 

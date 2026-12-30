@@ -14,6 +14,12 @@ Perth belt 01 serving stand P7 in the offline ticket replay. The selected ticket
 
 ![Keep the selected receipt at day change](M05-Receipt.jpg)
 
+## M14 · Compare the same scene
+
+Dulles international baggage claim, belt 02 and gate G13. This offline render from the 13-stand scenario gives a reference for framing a future test. Live frame times and memory comparisons remain open.
+
+![Compare the same scene](M14-View.jpg)
+
 ## M09 · Perth check-in after two reloads
 
 The offline replay followed a passenger from the Indianapolis entrance to Perth by Sky tram. The same traveler reached the desk after two reloads with an 18.4 kg bag. This render uses the Perth terminal model and a stand-in passenger.
