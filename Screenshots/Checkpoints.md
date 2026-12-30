@@ -84,6 +84,12 @@ Four transfer passengers wait behind the occupied curb. The replay uses the term
 
 ![Joining the terminal queue](M09-CurbLine.jpg)
 
+## M13 · After the lift
+
+The station and passenger models come from the verified 0.6.75 package. An offline test recorded the position of ticket 2 on the way to the receiving terminal. The passenger figure stands in for a CM resident.
+
+![After the lift](M13-Lift75.jpg)
+
 ## M13 · Leaving the train in 0.6.74
 
 The rider from the M07 boarding test exits at the far platform with the same suitcase. The offline render pairs the packaged train and platform with recorded rider positions and suitcase geometry. The figures stand in for CM residents.
