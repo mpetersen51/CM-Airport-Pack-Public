@@ -296,6 +296,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M03 | Follow the same ticket around short breaks in the ground between the terminal and station. A continuous barrier still closes the walk. | [Walking around a blocked patch](Screenshots/M03-Detour.jpg). 12 routes around pairs of obstacles, eight complete rail transfers at 15–144 Hz and rejection of closed approaches. Route building allows up to 512 additional terrain samples per walk. | Included in 0.6.83. Live verification pending under M14. |
 | M13 | Verify the 0.6.83 archive, alternate entrances and street approaches | [Subway exit](Screenshots/M13-Exit83.jpg). Replayed 128 station transfers during partial closures and eight rail detours. Checked 53 historical writers, 15 save formats and 142 preview hashes. | Live checks pending under M14. |
 
+## Work after 0.6.83
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M15 | Look for rotating shop and product displays on the glass divider next to security. Each side points to reachable tenants on that side of the checkpoint. | [Concourse advertising](Screenshots/M15-Coffee.jpg). [Gate side](Screenshots/M15-Watch.jpg). Checked 192 reachable leases across all 32 hubs, 64 brands, tenant replacements, blocked access and 50,000 cached page selections with no allocation. | Development after 0.6.83. Live verification pending under M14. |
+
 ## 0.6.83 offline checkpoints
 
 [Results](Review/Offline-0.6.83.txt) · [Subway exit](Screenshots/M13-Exit83.jpg)

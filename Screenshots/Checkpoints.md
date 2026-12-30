@@ -206,6 +206,14 @@ Offline replay of a rail passenger walking around a blocked area. The pool illus
 
 ![Walking around a blocked patch](M03-Detour.jpg)
 
+## M15 · Concourse advertising
+
+Offline Indianapolis refit with Starbucks in public bay L1 and Rolex in gate-side bay L3. The screens use the installed tenant names, products and bay numbers. Each face cycles every nine seconds and goes dark when the hall closes or it runs out of reachable shops.
+
+![Gate-side watch display](M15-Watch.jpg)
+
+![Concourse advertising](M15-Coffee.jpg)
+
 ## M13 · Subway exit
 
 A passenger steps out of the lift into the open street lobby after a transfer with one approach blocked. Offline render with the 0.6.83 archive meshes and simulated door opening, suitcase and passenger position.

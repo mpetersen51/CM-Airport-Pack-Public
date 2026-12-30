@@ -627,3 +627,9 @@ Use a city copy. This package retains layout 31 and requires live validation und
 [Offline report](Review/Offline-0.6.83.txt) · [Release checks](Milestones.md#0683-offline-checkpoints) · [Subway exit](Screenshots/M13-Exit83.jpg)
 
 Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
+
+## Work after 0.6.83
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M15 | Look for rotating shop and product displays on the glass divider next to security. Each side points to reachable tenants on that side of the checkpoint. | [Concourse advertising](Screenshots/M15-Coffee.jpg). [Gate side](Screenshots/M15-Watch.jpg). Checked 192 reachable leases across all 32 hubs, 64 brands, tenant replacements, blocked access and 50,000 cached page selections with no allocation. | Development after 0.6.83. Live verification pending under M14. |
