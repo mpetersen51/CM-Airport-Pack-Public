@@ -2,6 +2,16 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M11 · Reopening a shop
+
+A glass partition blocked this vacant ground-floor bay. After clearing the entrance, the player can move Starbucks down from the gallery. Its till and sales history move with it. The green line shows the passenger approach in the offline test.
+
+![Starbucks after clearing the partition](M11-OpenCoffee.jpg)
+
+The same bay accepts Coach after the coffee shop closes. Undo still works for unrelated furniture edits and skips the old partition across the entrance.
+
+![Coach in the reopened unit with a clear route](M11-OpenRetail.jpg)
+
 ## M15 · Check-in access while editing
 
 The green passenger route ends at the staffed check-in desk. The cyan outline shows the footprint. These offline views use the fixture meshes and floor editor test coordinates.
