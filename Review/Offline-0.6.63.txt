@@ -1,0 +1,798 @@
+Airport Pack 0.6.63 | Offline verification
+Archive SHA-256   D3F163B0FC89847F5866E7580A4B935B983E564B2F969B179CE4E722D1FB31C6
+Archive size      78066762 bytes
+Release build and 18 CM assembly references checked. No required mod dependencies.
+MSB3277 on System.IO.Compression in CM references and CS0649 in fixtures. No compile errors.
+The timings below cover offline simulations on the test machine. They do not measure frame rate in CM.
+
+Historical release writers and current save reader
+100 simulated scene cycles passed with duplicate event registration
+100 simulated scene cycles passed with duplicate event registration
+10 damaged city and ledger fixtures rejected
+layout.bin 10921 to 12962 bytes, stable after reload
+concessions.bin 36 to 40 bytes, stable after reload
+M13 passed 0.6.31 v11 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+100 simulated scene cycles passed with duplicate event registration
+10 damaged city and ledger fixtures rejected
+layout.bin 12077 to 12962 bytes, stable after reload
+concessions.bin 36 to 40 bytes, stable after reload
+M13 passed 0.6.32 v16 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+100 simulated scene cycles passed with duplicate event registration
+10 damaged city and ledger fixtures rejected
+layout.bin 12237 to 12962 bytes, stable after reload
+concessions.bin 36 to 40 bytes, stable after reload
+M13 passed 0.6.33 v18 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+100 simulated scene cycles passed with duplicate event registration
+10 damaged city and ledger fixtures rejected
+layout.bin 12273 to 12962 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.34 v19 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+100 simulated scene cycles passed with duplicate event registration
+10 damaged city and ledger fixtures rejected
+layout.bin 12533 to 12962 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.35 v21 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+100 simulated scene cycles passed with duplicate event registration
+10 damaged city and ledger fixtures rejected
+layout.bin 12693 to 12962 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.36 v22 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+100 simulated scene cycles passed with duplicate event registration
+10 damaged city and ledger fixtures rejected
+layout.bin 12693 to 12962 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.37 v23 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+100 simulated scene cycles passed with duplicate event registration
+10 damaged city and ledger fixtures rejected
+layout.bin 12853 to 12962 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.39 v24 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+10 damaged city and ledger fixtures rejected
+layout.bin 12972 to 13078 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.40 v25 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+10 damaged city and ledger fixtures rejected
+layout.bin 12977 to 13081 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.41 v26 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+10 damaged city and ledger fixtures rejected
+layout.bin 12977 to 13081 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.42 v26 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+10 damaged city and ledger fixtures rejected
+layout.bin 12977 to 13081 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.43 v26 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+10 damaged city and ledger fixtures rejected
+layout.bin 14741 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.44 v28 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+10 damaged city and ledger fixtures rejected
+layout.bin 14741 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.45 v28 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+10 damaged city and ledger fixtures rejected
+layout.bin 14741 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.46 v28 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+10 damaged city and ledger fixtures rejected
+layout.bin 14741 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.47 v28 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M17 through platforms passed after save, closure and reopening
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M17 through platforms passed after save, closure and reopening
+10 damaged city and ledger fixtures rejected
+layout.bin 14741 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.48 v28 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+10 damaged city and ledger fixtures rejected
+layout.bin 14741 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.49 v28 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+10 damaged city and ledger fixtures rejected
+layout.bin 14745 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.50 v29 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+10 damaged city and ledger fixtures rejected
+layout.bin 14745 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.51 v29 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+10 damaged city and ledger fixtures rejected
+layout.bin 14745 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.52 v29 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+10 damaged city and ledger fixtures rejected
+layout.bin 14745 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.53 v29 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+10 damaged city and ledger fixtures rejected
+layout.bin 14745 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.54 v29 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+10 damaged city and ledger fixtures rejected
+layout.bin 14745 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.55 v29 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+10 damaged city and ledger fixtures rejected
+layout.bin 14745 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.56 v29 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+10 damaged city and ledger fixtures rejected
+layout.bin 14745 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.57 v29 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+10 damaged city and ledger fixtures rejected
+layout.bin 14745 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.58 v29 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+10 damaged city and ledger fixtures rejected
+layout.bin 14745 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.59 v29 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+10 damaged city and ledger fixtures rejected
+layout.bin 14745 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.60 v29 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+10 damaged city and ledger fixtures rejected
+layout.bin 14745 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.61 v29 to v29, 32 halls, ledgers, placement and service references
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+100 simulated scene cycles passed with duplicate event registration
+Held ticket and flight match across reload
+M13 floor exchange passed with two shop histories after reload
+M17 through platforms passed after save, closure and reopening
+M13 saved additional manifests passed across two bays and six residents
+M13 restored four wall panels and reassigned nine staged travelers without duplicate unloading
+10 damaged city and ledger fixtures rejected
+layout.bin 14745 to 14745 bytes, stable after reload
+concessions.bin 40 to 40 bytes, stable after reload
+M13 passed 0.6.62 v29 to v29, 32 halls, ledgers, placement and service references
+
+Main hall geometry comparison
+Hub | open triangles | closed triangles | change across both meshes
+main_ind 274850 322954 0
+main_per 304702 351398 0
+main_syd 313250 367002 0
+main_mel 279622 356838 0
+main_bne 280286 348414 0
+main_atl 313194 430794 0
+main_buf 258402 293114 0
+main_dtw 311154 374634 0
+main_lax 300818 351482 0
+main_mco 317054 361702 0
+main_den 280294 318946 0
+main_dfw 306058 360570 0
+main_jfk 324370 378058 0
+main_lga 277086 324302 0
+main_pdx 280762 354394 0
+main_iad 309378 367546 0
+main_ams 332646 388110 0
+main_lhr 326018 379122 0
+main_cdg 296982 348206 0
+main_mad 324418 431234 0
+main_muc 312526 357998 0
+main_ist 332674 382946 0
+main_dxb 313090 387282 0
+main_doh 326842 379434 0
+main_sin 323062 386950 0
+main_pkx 304442 363410 0
+main_hkg 325978 386634 0
+main_kix 309378 380482 0
+main_icn 324794 372914 0
+main_bom 303162 346530 0
+main_bkk 331106 393922 0
+main_auh 300938 354042 0
+Baseline triangles 21520700
+Candidate triangles 21520700
+Candidate closed triangles 11701364
+All 32 designs counted once. Excludes separate fixtures, actors and vehicles.
+
+Nine measured runs per workload after warmup, alternating order. Concurrent desktop activity can affect timings.
+
+Offline previews | SHA-256
+d409d89f36d47516fb2540ca827284b025b0bc9958e1b06e7e9425b0c8ba8121  Screenshots/M07-Outbound.jpg
+db1ad8dc82ebd6d4a5fe8f2c90358b133bdfb897adcef8dce617e3734919e68c  Screenshots/M07-Hold.jpg
+3cf27512c36eebc5c7f58e27d1fa44d81cf3a31d66d38f8ccd09e79b85be2ee1  Screenshots/M07-Reclaim.jpg
+609eb9dc40055f268ce98990873590eb85c698fbb9922195f60bd847d6eb5aad  Screenshots/M08-Waiting.jpg
+5faaef696534ca9bc4c5fb81b772fb0c2e9c418c22cf9b88a90de1d07e2819e3  Screenshots/M08-FirstSix.jpg
+824f083b0d9c3c0f6c16fc90fedb0924a1b26df14b311f675375131656b69e00  Screenshots/M08-Delivered.jpg
+6a1ade8cae80757fee7b3f7e38abc137861d24cd0ceb68a583e0cd102986fff8  Screenshots/M19-Transit.jpg
+cf9286419bd148124701900b1cc79c0dd29e50a62f95a1c47492a40decd5b312  Screenshots/M19-Delivery.jpg
+49fe3116e3be52bd284cccbb975655aad4a29f7940ac047f8c58a7166dcdb62c  Screenshots/M19-Upper.jpg
+2520e2d8227a19c8486a9dd9545477f6796379b9d58d55d346a9ce0d8f94482b  Screenshots/M13-Peak.jpg
+de766175fb0d39278efebd8eee3873676a815d44575cf4c3394e10d59b52480d  Screenshots/M15-Peak.jpg
+a0a1ceb959e067be94bd791f04f57e8eee9ae4cca756c55d0fbb97f52bafc4c4  Screenshots/M15-Dulles.jpg
+bd0830df9be8748211675436bc47c0f56043bd1be4eb9d9ce914bf1b7e611348  Screenshots/M13-Return.jpg
+66657509cc372f07c3773284ffc55505e6830d5f80a11a7f14201198d2796ba5  Screenshots/M17-FindTram.jpg
+bd943edb411ccd3c785ade62aa825dd4021652ff9b2d4f9bc9935972c847e129  Screenshots/M17-FindSubway.jpg
+b06b8503001fd9f199a2a50b8578ec3ac86487580bf6e37a2ca501178a4469d5  Screenshots/M17-Climb.jpg
+2463a82c83d8d33a9864590010862a36b49d13025144543fae6b3d2e94e32c5d  Screenshots/M17-Queue.jpg
+4c48ae4c307d1ec18b7475391dc69d4566ac88bd5bb7d3f14ef09bb27ad39adc  Screenshots/M09-Curb.jpg
+ed0d79f57b89cbe416c2222815a5a476e7a9244abb02c3ef21ea076e3ce96b76  Screenshots/M09-Turn.jpg
+de5e297fcc027b68333271355149b48e9027b26c079c3885bc0b9ef9881c6bd5  Screenshots/M13-Call.jpg
+d8fd604f3f09946105095d6772c1de26e698e530fb3a7cc7ba4fd26933854c4c  Screenshots/M13-Cruise.jpg
+0aa6d96eef530a108193972eeae806b9547de9d8a5a8f628593a3e8a0e1cc637  Screenshots/M13-Alight.jpg
+6a37f48a7629aea05f9e3fbc376d1c23b04dc5e503b8f74b0a402373d6383c38  Screenshots/M04-Lift.jpg
+9a44a5c716d5197a1ad3bb1cb1a76b7ea1b24826954b512df4ec6ae67b126ed5  Screenshots/M04-Platform.jpg
+ec8490e26fd7c19f17eb6272b25ce92e12b4d212d94fb3fa65b98d8687073ed3  Screenshots/M17-TicketDoor.jpg
+7ddfaa94ea031e4457cc15a19a39230347b813dbd1e3a8db5542fcc4f55a5b98  Screenshots/M17-TicketStairs.jpg
+40f1b60565c5ca8765e49751ab92b8d6da685254d3ccade628a183b61d85bac2  Screenshots/M13-Transfer.jpg
+6ae1f641ebd62f455d4a711fc1fc9e6f9c844f621530cc38a6135ac41e95b563  Screenshots/M13-Departure.jpg
+8f5bc70c3b62fa381b5d2e3eed65a688633fb1ad0e7d6c766d53a504fad82a0d  Screenshots/M19-Gate.jpg
+1a6c0532e8adbaf43c67f03198bfa3badeb5cc58e0056ef7fa188be3ebdea902  Screenshots/M19-Boarding.jpg
+d9180f4a0959b45c8df630fc87102b88ad3045508bee60fa789696f13d99898a  Screenshots/M17-SubwayIn.jpg
+a2bfd72ef00a7845bd7deda05405906e6d535a173919dc8a22421f4f0abd43b3  Screenshots/M17-SubwayOut.jpg
+42016e725b5e3a1cd3acccaf84e970169f7600ccabd973ec15e57615f9e8252b  Screenshots/M04-Accessible.jpg
+940b1ae07be9ae2eff418f415e70d31d9ae3839c61169e13965c42857de69cc9  Screenshots/M04-Arrival.jpg
+f6b1880b4689878bc7336ce25f1f39d1240a0a7e8bbab1ca09ae99783ab33283  Screenshots/M17-LiftEntry.jpg
+bd0b9e18a004983a4f10cb362e656f37f1714cb7b52317ebd6de847a70fc96ec  Screenshots/M17-LiftExit.jpg
+12b43c0fc07c9e0a00582ac30d199a183fde263d7b292fa0ad6156be39746222  Screenshots/M09-YoungBoard.jpg
+e566c22b73f421cb4432d76f94de8a943f380d5af800134d59454941a4aa584c  Screenshots/M09-YoungExit.jpg
+4554d2ac2e819cdb983c17a254dbc8a479aa239a35da85bef821c4d574d34b5b  Screenshots/M13-BoardingLine.jpg
+Aggregate median 15.6 ms baseline and 15.3 ms candidate.
+District median 124.1 ms baseline and 121.2 ms candidate.
+
+Raw performance runs
+Candidate 0.6.63
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 15.2 ms, CPU 15.6 ms, allocated 37672 bytes
+Baseline dfdd61c
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 15.5 ms, CPU 31.2 ms, allocated 37672 bytes
+Baseline dfdd61c
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 15.4 ms, CPU 31.2 ms, allocated 37672 bytes
+Candidate 0.6.63
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 15.3 ms, CPU 31.2 ms, allocated 37672 bytes
+Candidate 0.6.63
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 15.8 ms, CPU 31.2 ms, allocated 37672 bytes
+Baseline dfdd61c
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 15.6 ms, CPU 31.2 ms, allocated 37672 bytes
+Baseline dfdd61c
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 18.8 ms, CPU 31.2 ms, allocated 37672 bytes
+Candidate 0.6.63
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 16.6 ms, CPU 31.2 ms, allocated 37672 bytes
+Candidate 0.6.63
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 15.3 ms, CPU 15.6 ms, allocated 37672 bytes
+Baseline dfdd61c
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 16.2 ms, CPU 31.2 ms, allocated 37672 bytes
+Baseline dfdd61c
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 15.4 ms, CPU 31.2 ms, allocated 37672 bytes
+Candidate 0.6.63
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 15.3 ms, CPU 31.2 ms, allocated 37672 bytes
+Candidate 0.6.63
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 18.8 ms, CPU 31.2 ms, allocated 37672 bytes
+Baseline dfdd61c
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 16.1 ms, CPU 31.2 ms, allocated 37672 bytes
+Baseline dfdd61c
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 15.5 ms, CPU 15.6 ms, allocated 37672 bytes
+Candidate 0.6.63
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 15.4 ms, CPU 31.2 ms, allocated 37672 bytes
+Candidate 0.6.63
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 15.1 ms, CPU 15.6 ms, allocated 37672 bytes
+Baseline dfdd61c
+32 halls, 240 days, 16128000 visits, peak queue per hall 2520, oldest sampled queue head 1 days, final backlog 0, elapsed 15.6 ms, CPU 31.2 ms, allocated 37672 bytes
+Candidate 0.6.63
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 118.2 ms, CPU 109.4 ms, allocated 840992 bytes, heap delta 848032 bytes
+Baseline dfdd61c
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 121.5 ms, CPU 109.4 ms, allocated 840992 bytes, heap delta 848032 bytes
+Baseline dfdd61c
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 124.1 ms, CPU 125.0 ms, allocated 840992 bytes, heap delta 848032 bytes
+Candidate 0.6.63
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 121.2 ms, CPU 109.4 ms, allocated 840992 bytes, heap delta 848032 bytes
+Candidate 0.6.63
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 118.3 ms, CPU 109.4 ms, allocated 840992 bytes, heap delta 848032 bytes
+Baseline dfdd61c
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 122.6 ms, CPU 125.0 ms, allocated 840992 bytes, heap delta 848032 bytes
+Baseline dfdd61c
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 120.5 ms, CPU 125.0 ms, allocated 840992 bytes, heap delta 848032 bytes
+Candidate 0.6.63
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 156.7 ms, CPU 140.6 ms, allocated 840992 bytes, heap delta 848032 bytes
+Candidate 0.6.63
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 119.9 ms, CPU 125.0 ms, allocated 840992 bytes, heap delta 848032 bytes
+Baseline dfdd61c
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 126.6 ms, CPU 125.0 ms, allocated 840992 bytes, heap delta 848032 bytes
+Baseline dfdd61c
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 127.9 ms, CPU 125.0 ms, allocated 840992 bytes, heap delta 848032 bytes
+Candidate 0.6.63
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 133.8 ms, CPU 140.6 ms, allocated 840992 bytes, heap delta 848032 bytes
+Candidate 0.6.63
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 118.9 ms, CPU 109.4 ms, allocated 840992 bytes, heap delta 848032 bytes
+Baseline dfdd61c
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 125.5 ms, CPU 125.0 ms, allocated 840992 bytes, heap delta 848032 bytes
+Baseline dfdd61c
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 121.2 ms, CPU 125.0 ms, allocated 840992 bytes, heap delta 848032 bytes
+Candidate 0.6.63
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 131.8 ms, CPU 140.6 ms, allocated 840992 bytes, heap delta 848032 bytes
+Candidate 0.6.63
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 146.8 ms, CPU 156.2 ms, allocated 840992 bytes, heap delta 848032 bytes
+Baseline dfdd61c
+District: 1536000 visits, 1536 clearances, 128 tills, fees 1917134, peak queue 690, maximum wait 3 days, final backlog 0, elapsed 147.3 ms, CPU 140.6 ms, allocated 840992 bytes, heap delta 848032 bytes
+
+Full offline suite
+M09 rider display passed 46712 pose checks and 64 doorway transitions
+M19 PA passed 384 calls, 24 airlines, 32 board pages, 0 short alternatives, longest 7.25 s, 42 phrases, embedded False
+M17 subway passed 16 trips, 19244 platform positions, 15 Hz reverse False
+M17 subway passed 16 trips, 38492 platform positions, 30 Hz reverse False
+M17 subway passed 16 trips, 76984 platform positions, 60 Hz reverse False
+M17 subway passed 16 trips, 184746 platform positions, 144 Hz reverse False
+M17 subway passed 16 trips, 19244 platform positions, 15 Hz reverse True
+M17 subway passed 16 trips, 38492 platform positions, 30 Hz reverse True
+M17 subway passed 16 trips, 76984 platform positions, 60 Hz reverse True
+M17 subway passed 16 trips, 184746 platform positions, 144 Hz reverse True
+M04 lift passengers passed 16 trips, 12878 step-free positions, peak queue 2, 15 Hz reverse False
+M04 lift passengers passed 16 trips, 25741 step-free positions, peak queue 2, 30 Hz reverse False
+M04 lift passengers passed 16 trips, 51486 step-free positions, peak queue 2, 60 Hz reverse False
+M04 lift passengers passed 16 trips, 123520 step-free positions, peak queue 2, 144 Hz reverse False
+M04 lift passengers passed 16 trips, 12878 step-free positions, peak queue 2, 15 Hz reverse True
+M04 lift passengers passed 16 trips, 25741 step-free positions, peak queue 2, 30 Hz reverse True
+M04 lift passengers passed 16 trips, 51486 step-free positions, peak queue 2, 60 Hz reverse True
+M04 lift passengers passed 16 trips, 123520 step-free positions, peak queue 2, 144 Hz reverse True
+M04 lift transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 548.5 s, final arrival 609.8 s, elapsed 284.5 ms, CPU 312.5 ms, allocated 7750304 bytes
+M10 daily statement passed. Four sale locations, mixed district settings, one debit 2037, one credit 110, zero day, two reloads and three damaged reports.
+M17 street and platform access passed, 29880 frames, both directions at 15/30/60/144 FPS
+M04 station lift passed 640 trips, 786680 frames, two platforms, four rotations, stairs and edge guards
+M13 cabin replay passed, 34186 frames, 22174 reused poses across all 16 slots, 4 cancellations
+M17 rider locator passed, 75118 sampled frames in both demand modes
+M17 boarding passed, 75118 frames, 392 entries, 320 exits across Sky tram, Subway, Shuttle and Rail at 15/30/60/144 FPS
+M17 ascent passed, 96 tickets, 48 steps each, missed call, capacity changes and both directions at 15/30/60/144 Hz
+M17 ticket camera passed 16582 visible positions, 8 trips at 15 Hz reverse False
+M17 ticket camera passed 33158 visible positions, 8 trips at 30 Hz reverse False
+M17 ticket camera passed 66310 visible positions, 8 trips at 60 Hz reverse False
+M17 ticket camera passed 159126 visible positions, 8 trips at 144 Hz reverse False
+M17 ticket camera passed 16582 visible positions, 8 trips at 15 Hz reverse True
+M17 ticket camera passed 33158 visible positions, 8 trips at 30 Hz reverse True
+M17 ticket camera passed 66310 visible positions, 8 trips at 60 Hz reverse True
+M17 ticket camera passed 159126 visible positions, 8 trips at 144 Hz reverse True
+M17 descent passed, 64 passengers, 48 steps each, both directions at 15/30/60/144 Hz
+M08 train closures passed, 96 replays, boarding, origin, destination, late approach, terminal and suspended line
+M09 / M17 tramstop passed. Nine tickets across both directions, identity through aircraft boarding, closure, reload and suspension.
+M17 tramstop reverse=False passed. Six through riders, inserted call, reduced load and queued rider.
+M17 tramstop reverse=True passed. Six through riders, inserted call, reduced load and queued rider.
+M09 / M17 metrostop passed. Nine tickets across both directions, identity through aircraft boarding, closure, reload and suspension.
+M17 metrostop reverse=False passed. Six through riders, inserted call, reduced load and queued rider.
+M17 metrostop reverse=True passed. Six through riders, inserted call, reduced load and queued rider.
+M09 CM only passed, reverse=False, 270 waiting, 75 boarding, 962 riding and 231 alighting frames
+M09 / M17 reverse=False passed. Three lines, missed connection, alternate route, reload and one ticket.
+M09 CM only passed, reverse=True, 270 waiting, 73 boarding, 962 riding and 233 alighting frames
+M09 / M17 reverse=True passed. Three lines, missed connection, alternate route, reload and one ticket.
+M18 parcel register passed, four carriers, named flights, closure, full queues, reload and damaged records
+M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 194.2 ms, CPU 187.5 ms, allocated 7323384 bytes
+M13 extension reader v9 to v29, 409 truncations and invalid parking rejected
+Staffed service passed on 64 desks with 256 approaches, returns and mid-service saves
+Airport bulldozer press, hold, release, cancellation and native drag checks passed
+M11 tenant moves passed / 1760 bay pairs across all 32 hubs, shopper and settlement locks, sales, furniture and reload
+M11 fixture rows passed / 4480 two-panel rows, protected shops, equipment, rails, upper stairs, undo and reload
+M07 manifest loads passed / boarding, cancellation, taxi order, rollover, 2211 group slices and settled CM bag exclusion
+M07 stand loads passed / 384 departure and occupancy orders, mixed arrivals, cancellations, late bags, rollover and reload
+M07 cart loads passed, 239200 frames, 10 and 30 rack positions, 4 rates, 496 faces per case
+M13 peak reclaim passed, 13 stands, 26 checked bags, 728 board comparisons
+M08 inbound reclaim passed, 5854 frames, 2 gates, 4 rates, 20000 idle checks
+M19 carousel signs passed, simultaneous G12 + G03B, two floors, 50000 stable frames with zero allocations
+M05 ticket inspector passed / bag clock, gate change, seat, cancellation, overnight rebooking and 5000 idle frames
+M03 gate walks passed
+M04 transfers passed
+M05 seat inventory passed
+M06 bay assignment passed
+M07 checked 599 aircraft, pad and vehicle combinations at 30 Hz
+M07 bay dispatch passed / three workshop locations, blocked lane recovery and cart demand
+M07 dispatch passed
+M08 rebooking passed
+M19 upstairs dining passed / 64 return journeys across 32 halls, four bench orientations, glass barriers and undo
+M04 gallery lifts passed • 128 round trips, shared cabin, ticket reload, step-free fallback and receipts
+M19 dining passed / all seven cushions at four rotations, overflow, release and a continuous counter-to-seat walk
+M10 counter occupancy passed • terminal and underground shoppers, queue, payment, closure and district boundaries
+M10 leases passed
+M11 vacant floor passed • 256 L1 bays, four rotations, occupancy, reload and undo
+M11 equipment passed
+M15 atrium geometry passed
+M12 rescue dispatch passed, 6225 frames, nearest station, overflow, closure, reversal and tow legs
+M12 inspection passed
+M16 winter turns passed
+M17 moving edits passed / 72000 frames of stop changes, shortened routes, braking and reopening
+M17 through trains passed across 2 to 42 platforms, shared loads, closures and parallel lines
+M17 network passed
+M18 missions passed
+M19 PA captions passed for 32 priority, language and boarding group combinations
+M19 display languages and 32,000 companion poses passed
+M19 TSA queue passed • 272 shared lane configurations and both overhead signals
+Operations passed • accounts, 8 contracts, taxi conflicts, slots, lanes, traffic, 32 fit-outs, 15 meshes and v8 rooms
+M10 distribution passed / 120 single orders across five flights, 360 low-volume days, 151 customers
+M07 matched owners and tags across 1–32 halls, both carousels and exit
+Passenger service passed • 5,840,000 visits, 145 bytes last day • 120 randomized days, transfers, baggage, delay, reload and gate fallback
+CM resident fixtures passed, 24 orientations, 34 entrances, 136 journeys, identity, queues, flight holds, mixed demand and save continuity
+M01 passed • 15/30/60/144 FPS, bridge clearance, remote boarding, holds, reservation identity and next flight
+M09 curb. Six seat orders, reload and 32 group runs. Minimum separation 0.765 m.
+M09 rail to bus to pedestrian crossing passed within one sweep
+Combined replay passed • curb ticket 8, two mall decks, sale, TSA, bag, blocked gate, competing arrival, specialist job and district ledger
+Integrated receipt passed • rotated hub, blocked road, cart tag, named departure and budget
+Integrated replay passed • CM fixture curb, TSA, bag, sky tunnel interruption, cart hold, bridge, IND seat and settlement
+Traffic callback replay passed with 32,000 fixture slots, direct and curb handoffs, duplicates and stale IDs
+M09 service selection passed across interruptions, seats, holds and boundaries
+M02 passed • closure, TSA save, hold, service loss, gate recovery, settlement and 4,000 reassignments
+M05 flight lists passed / selected bay, departure expiry, CM-only service and daily settlement
+M06 additional flights passed / three queues, bay tags, saved seats, removal, rebooking and single departure credit
+M09 dual entrance replay passed / main_ind, main_syd, bus and rail, hold, reassignment and reopening
+M09 dual entrance replay passed / main_syd, main_ind, bus and rail, hold, reassignment and reopening
+M06 two-hub service passed / both gate orders, eight walks, runway lock and closed tunnel
+M14 fixture passed / IND and SYD share two runway exits with distinct boarding gates
+M14 simulated opening / arrivals 2837, exited 2682, upper 201, lower 724, terminal 202, fees 3871
+M14 component reload passed main_ind main_syd / 2 reloads, 64 stores, both approaches, 10 late sales, fees 3871 then 173
+Tour 01 IND SYD / 36 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+M14 simulated opening / arrivals 2804, exited 2494, upper 188, lower 673, terminal 187, fees 3613
+M14 component reload passed main_per main_mel / 2 reloads, 64 stores, both approaches, 10 late sales, fees 3613 then 173
+Tour 02 PER MEL / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+M14 simulated opening / arrivals 2837, exited 2682, upper 199, lower 715, terminal 213, fees 3781
+M14 component reload passed main_bne main_atl / 2 reloads, 64 stores, both approaches, 10 late sales, fees 3781 then 172
+Tour 03 BNE ATL / 42 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+M14 simulated opening / arrivals 2837, exited 2682, upper 198, lower 709, terminal 220, fees 3793
+M14 component reload passed main_buf main_dtw / 2 reloads, 64 stores, both approaches, 10 late sales, fees 3793 then 174
+Tour 04 BUF DTW / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+M14 simulated opening / arrivals 2804, exited 2494, upper 188, lower 678, terminal 182, fees 3601
+M14 component reload passed main_lax main_mco / 2 reloads, 64 stores, both approaches, 10 late sales, fees 3601 then 172
+Tour 05 LAX MCO / 36 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+M14 simulated opening / arrivals 2837, exited 2682, upper 204, lower 734, terminal 189, fees 3980
+M14 component reload passed main_den main_dfw / 2 reloads, 64 stores, both approaches, 10 late sales, fees 3980 then 172
+Tour 06 DEN DFW / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+M14 simulated opening / arrivals 2837, exited 2682, upper 204, lower 734, terminal 189, fees 3973
+M14 component reload passed main_jfk main_lga / 2 reloads, 64 stores, both approaches, 10 late sales, fees 3973 then 172
+Tour 07 JFK LGA / 42 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+M14 simulated opening / arrivals 2837, exited 2682, upper 204, lower 734, terminal 189, fees 3981
+M14 component reload passed main_pdx main_iad / 2 reloads, 64 stores, both approaches, 10 late sales, fees 3981 then 172
+Tour 08 PDX IAD / 40 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+M14 simulated opening / arrivals 2804, exited 2494, upper 191, lower 687, terminal 170, fees 3685
+M14 component reload passed main_ams main_lhr / 2 reloads, 64 stores, both approaches, 10 late sales, fees 3685 then 173
+Tour 09 AMS LHR / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+M14 simulated opening / arrivals 2804, exited 2494, upper 194, lower 697, terminal 157, fees 3789
+M14 component reload passed main_cdg main_mad / 2 reloads, 64 stores, both approaches, 10 late sales, fees 3789 then 172
+Tour 10 CDG MAD / 39 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+M14 simulated opening / arrivals 2804, exited 2494, upper 188, lower 676, terminal 184, fees 3606
+M14 component reload passed main_muc main_ist / 2 reloads, 64 stores, both approaches, 10 late sales, fees 3606 then 174
+Tour 11 MUC IST / 40 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+M14 simulated opening / arrivals 2804, exited 2494, upper 188, lower 677, terminal 183, fees 3575
+M14 component reload passed main_dxb main_doh / 2 reloads, 64 stores, both approaches, 10 late sales, fees 3575 then 173
+Tour 12 DXB DOH / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+M14 simulated opening / arrivals 2804, exited 2494, upper 188, lower 678, terminal 182, fees 3552
+M14 component reload passed main_sin main_pkx / 2 reloads, 64 stores, both approaches, 10 late sales, fees 3552 then 173
+Tour 13 SIN PKX / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+M14 simulated opening / arrivals 2804, exited 2494, upper 188, lower 675, terminal 185, fees 3606
+M14 component reload passed main_hkg main_kix / 2 reloads, 64 stores, both approaches, 10 late sales, fees 3606 then 173
+Tour 14 HKG KIX / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+M14 simulated opening / arrivals 2804, exited 2494, upper 188, lower 675, terminal 185, fees 3601
+M14 component reload passed main_icn main_bom / 2 reloads, 64 stores, both approaches, 10 late sales, fees 3601 then 173
+Tour 15 ICN BOM / 38 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+M14 simulated opening / arrivals 2804, exited 2494, upper 188, lower 675, terminal 185, fees 3608
+M14 component reload passed main_bkk main_auh / 2 reloads, 64 stores, both approaches, 10 late sales, fees 3608 then 173
+Tour 16 BKK AUH / 36 m sky tunnel / 64 storefronts / 2 lift and 2 escalator connections to main halls
+Corridor probes 2405595, shop paths 2048, amenity doors 29, failed paths 0
+M15 mobile clearance passed, 27 halls, 729 birds, minimum sign gap 0.70 m, roof gap 0.96 m
+M13 cutaway indices passed • 32 main halls, four material groups
+M15 departures passed • 32 distinct check-in layouts, 192 staffed islands, 128 screening approaches
+M15 upper reclaim passed • 32 airside stair approaches, L1 routes and L2 lift connections
+192 passenger routes, 96 joined walks in both directions and 5120 terminal pair placements passed
+2816 vendor assignments passed replacement, settlement, closure and save checks
+32 hub envelopes, 352 bays, 64 retailers, separate tills, saves, rotated links and sky walks passed
+domestic01 • 204700 floor triangles, 126 signs, four rotations, counters, screening and both claim routes passed
+international01 • 218288 floor triangles, 130 signs, four rotations, counters, screening and both claim routes passed
+Modular routing passed • six runways, 24 rotations, joins, closures, curves, stands and reservations
+Water bomber drop passed at four runway offsets, 96 parcels at 30 Hz
+Free placement passed • undeveloped ground, slopes, shoreline, borders, confirmation and reload
+City access • 4 layouts, 96 headings, curb joins and boundary ends passed
+Ground clearance passed • 24 rotations, tile seams, overlapping slabs, canopy reach and terrain peaks
+Concourse passed • all rooms, bends, district limits, blocked paths, visitor routes, undo and saves
+Concourse passed • all rooms, bends, district limits, blocked paths, visitor routes, undo and saves
+Escalator atrium 57434 triangles
+Elevator Lobby • 6212 triangles
+Elevator Cabin • 5224 triangles
+Elevator Leaf • 636 triangles
+Elevator Enclosure • 1472 triangles
+Two floors passed • both directions and four rotations, blocked landings, erase, undo, v1 and v2 saves
+Concessions passed • daily settlement, access, district isolation, reload and replacement
+Mall passed • 64 vendors, 10 airports, 37024 triangles max per fixture set, 4 escalator orientations, 100000 movement ticks over 4096 tiles in 39 ms, 0 bytes allocated
+Passenger links passed • 23 models, staggered facades, rotated joins and stand allocation
+Walkable floor and spawn clearance passed on 102 production models
+Runway handoffs passed across six strips, 24 rotations and twin thresholds
+Airfield map projection and rendering passed
+District tests passed
+Passenger tests passed
+M11 underground icon passed, both toolbar states embedded
+54 boarding stations matched embedded aircraft fits
+Air Force One passed • 144 direct runway circuits at 20 Hz
+M16 freighter checks passed, 936 aperture rays and 6008 loading poses
+M18 freight hubs passed, four carriers, 219 belt layouts, closures and settlement
+BelugaXL visor 1760 triangles, minimum pallet clearance 2.00 m
+M12 fire2 tender clearance 0.76 m above, 1.59 m each side of shutter
+M12 t4 tender clearance 0.76 m above, 1.59 m each side of shutter
+Airport placement passed • hub0 • 24 headings, R, buttons, pivot, grid and free placement
+Airport placement passed • hub1 • 24 headings, R, buttons, pivot, grid and free placement
+Airport placement passed • hub2 • 24 headings, R, buttons, pivot, grid and free placement
+M12 rescuebay tender clearance 0.74 m above, 0.70 m each side of shutter
+Five new radar footprints, search terms, airside contributions and animation groups passed
+20 helipad assignments, search, support and helicopter rotors passed
+Motion ranges and routes verified on 154 designs
+Rescue and maintenance mesh ranges verified
+Vapor checks passed on 160 outlets across 68 aircraft
+1317 moving controls across 58 fixed-wing aircraft, 10 rotorcraft and phase checks passed
+Seven wheel meshes, 54 aircraft rigs, ground fleet and rescue trucks verified
+17 sounds and 64 announcements, loop boundaries, event fades and motion triggers verified
+18 airport roles, resident positions in 96 designs
+665 car positions across 16 designs verified
+Airports 3, Runways 18, Terminals 58, Gates 15, Airfield 48, Connections 30, TSA & Border 13, Support 31, Ramp 41, Aircraft 54, Expansion 8, Special flights 14
+Service routes sampled at 10 Hz across 17 layouts
+262 non-aircraft modules verified
+330 assets, 3 sets, 54 airline and general aviation designs, 14 special aircraft and 18 upgrades verified.
+M19 PA passed 384 calls, 24 airlines, 32 board pages, 0 short alternatives, longest 7.25 s, 42 phrases, embedded True
+172 8.300 x 11.000 x 2.729
+208 12.670 x 15.880 x 4.739
+408 16.800 x 22.020 x 6.331
+748 76.250 x 68.490 x 19.380
+a380 72.730 x 79.840 x 24.090
+atr42 22.670 x 24.570 x 7.621
+atr72 27.170 x 27.050 x 7.683
+atrf 27.170 x 27.050 x 7.683
+concorde 62.100 x 25.528 x 11.300
+da40 8.060 x 11.630 x 1.999
+da62 9.190 x 14.550 x 2.849
+dhc6 15.770 x 19.810 x 5.970
+king 14.220 x 17.650 x 4.400
+lj45 17.780 x 14.613 x 4.400
+lj75 17.700 x 15.534 x 4.300
+marine1 19.326 x 14.626 x 5.572
+overture 61.265 x 32.337 x 11.860
+pa28 7.320 x 10.800 x 2.289
+pc12 14.400 x 16.280 x 4.291
+q400 32.840 x 28.420 x 8.418
+sf50 9.420 x 11.790 x 3.308
+sr22 7.920 x 11.680 x 2.729
+68 GLBs and 5634974 triangles verified
+26 propellers and 108 blades verified on packed aircraft
+M17 station lifts passed, 64 paired door probes and 24 shaft probes
+M11 elevated station passed, 990 probes over 96 steps, landings and both boarding lanes. Minimum overhead 2.79 m
+M17 packed doors passed, 96 closed and open aperture probes and 12 platform edges at cabin height
+M17 tram geometry passed, 10 rail heads at 1.435 m clear gauge and 8 wheel contacts
+pad_south marine1 rotor extent 12.30 nearest raised detail 18.96 gear offset 0.000
+pad_trauma h145 rotor extent 7.16 nearest raised detail 13.39 gear offset 0.010
+pad_clinic h135 rotor extent 6.27 nearest raised detail 12.83 gear offset 0.010
+pad_mercy as365 rotor extent 7.31 nearest raised detail 13.35 gear offset 0.000
+pad_urgent h145 rotor extent 7.16 nearest raised detail 13.83 gear offset 0.010
+pad_plaza h160 rotor extent 7.86 nearest raised detail 13.39 gear offset 0.000
+pad_hotel h155 rotor extent 7.49 nearest raised detail 14.39 gear offset 0.000
+pad_sky b407 rotor extent 7.47 nearest raised detail 12.39 gear offset 0.006
+pad_lounge h160 rotor extent 7.86 nearest raised detail 14.83 gear offset 0.000
+pad_marina h155 rotor extent 7.49 nearest raised detail 12.35 gear offset 0.000
+pad_cutter as365 rotor extent 7.31 nearest raised detail 14.34 gear offset 0.000
+pad_rig h160 rotor extent 7.86 nearest raised detail 14.34 gear offset 0.000
+pad_ridge h125 rotor extent 7.32 nearest raised detail 11.36 gear offset 0.010
+pad_ranger r66 rotor extent 6.90 nearest raised detail 12.98 gear offset 0.010
+pad_ice h125 rotor extent 7.32 nearest raised detail 15.52 gear offset 0.010
+pad_fire b407 rotor extent 7.47 nearest raised detail 16.28 gear offset 0.006
+pad_club r44 rotor extent 6.57 nearest raised detail 11.83 gear offset 0.010
+pad_taxi b407 rotor extent 7.47 nearest raised detail 12.83 gear offset 0.006
+pad_trainer r44 rotor extent 6.57 nearest raised detail 13.83 gear offset 0.010
+pad_freight r66 rotor extent 6.90 nearest raised detail 14.72 gear offset 0.010
+20 distinct helipads matched with aircraft and GLB files. Marine One has six wheels on the seal.
+32 furnished terminal counts checked against exported triangle data
+107 tower positions and pedestrian paths clear
+Gallery passed Review/Terminal-Architecture-32/index.html
+Gallery passed Review/Terminal-Photos-32.html
+--staged verified M13 in both trackers with 1 captioned images
+366 screenshots and previews indexed
+2580 local links checked, 333 airport selections illustrated
+
+Paired transfer runs against 0.6.62
+candidate M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 240.6 ms, CPU 234.4 ms, allocated 7323472 bytes
+base M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 273.7 ms, CPU 250.0 ms, allocated 7323720 bytes
+base M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 262.0 ms, CPU 265.6 ms, allocated 7323720 bytes
+candidate M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 212.1 ms, CPU 203.1 ms, allocated 7323472 bytes
+candidate M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 209.5 ms, CPU 218.8 ms, allocated 7323472 bytes
+base M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 250.4 ms, CPU 265.6 ms, allocated 7323720 bytes
+base M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 222.4 ms, CPU 218.8 ms, allocated 7323720 bytes
+candidate M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 208.3 ms, CPU 218.8 ms, allocated 7323472 bytes
+candidate M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 205.9 ms, CPU 203.1 ms, allocated 7323472 bytes
+base M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 210.1 ms, CPU 203.1 ms, allocated 7323720 bytes
+base M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 206.7 ms, CPU 203.1 ms, allocated 7323720 bytes
+candidate M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 212.4 ms, CPU 218.8 ms, allocated 7323472 bytes
+candidate M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 208.8 ms, CPU 218.8 ms, allocated 7323472 bytes
+base M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 209.1 ms, CPU 203.1 ms, allocated 7323720 bytes
+base M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 211.1 ms, CPU 203.1 ms, allocated 7323720 bytes
+candidate M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 213.9 ms, CPU 203.1 ms, allocated 7323472 bytes
+candidate M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 217.3 ms, CPU 218.8 ms, allocated 7323472 bytes
+base M13 transfers: 1024 arrivals, 16 lines, peak queued 1024, last boarding 524.5 s, final arrival 577.8 s, elapsed 209.1 ms, CPU 218.8 ms, allocated 7323720 bytes
+base median 211.1 ms
+candidate median 212.1 ms
