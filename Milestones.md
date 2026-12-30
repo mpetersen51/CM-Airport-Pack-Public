@@ -64,6 +64,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | ID | Changes | Offline coverage | Remaining |
 | --- | --- | --- | --- |
 | M09 | Show only tracked transit riders and matching ticker messages in CM only mode | Three lines, both directions and live demand switches in the offline replay. 75,118 frames across four services, full suite and 18 references passed. [Sky tram](Screenshots/M09-Boarding-CM.jpg) and [subway](Screenshots/M17-Arrival-CM.jpg). | Native rigs require M14. Shuttle and Rail interchange have only sample riders and run empty in CM only. |
+| M08 | Retain passengers on moving trams and subways when a station closes | 96 offline closure replays across both directions and four frame rates. Boarded passengers retained the ticket, receipt and cabin position on the way to [an alternate arrival](Screenshots/M08-Diversion.jpg). All 1,024 transfer tickets arrived in the stress test. Full suite and 18 references passed. | Requires another open main hall on the same service. A suspended line retries from the last confirmed hall. Live observations remain under M14. |
 
 ## 0.6.57 offline checkpoints
 

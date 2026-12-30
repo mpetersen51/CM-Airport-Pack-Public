@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,765 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,766 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -32,6 +32,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.57.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 ### Development changes after 0.6.57
+
+If a platform closes after departure, a rider can stay aboard and leave at another open hall on the line. The passenger panel shows **Diverted** with the revised stop. Closing the origin after departure leaves the destination intact. A full suspension returns the ticket to its last confirmed hall. [See an alternate arrival](Screenshots/M08-Diversion.jpg).
 
 Choose **CM residents → Demand → CM only** to see only ticketed residents on Sky tram and Subway services. The transport panel counts residents at the train and in its queue even when both counts are zero. The boarding and exit messages follow the visible group. Mixed mode retains sample travelers. Airport shuttle and Rail interchange use sample riders only, so their cars run empty in CM only. [See the offline comparison](Screenshots/Checkpoints.md).
 

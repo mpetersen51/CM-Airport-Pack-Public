@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M08 · Destination closed while the tram is moving
+
+The replay closes the first destination after departure. The train passes the closed stop at 150 m with the doors shut. The same passenger steps onto the platform for Sydney T1 at 300 m and retains the original ticket and coffee receipt. This render uses the exit position measured during the replay.
+
+![Redirected rider stepping onto the platform for Sydney T1](M08-Diversion.jpg)
+
 ## M09 · One ticket across three lines
 
 A test traveler in CM only boards the Sky tram. The connection closes, so the traveler changes lines at a shared hall and leaves the subway at the hall with a departure. The two images use the same stand-in and ticket. The test supplies the positions and verifies that switching demand mode never changes the assigned seat. These changes follow the 0.6.57 test package.
