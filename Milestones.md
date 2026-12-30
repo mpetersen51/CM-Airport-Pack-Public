@@ -139,6 +139,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M04 | Separate background visitors at the counter, keep the center aisle clear for ticket holders and vary walking pace by visitor. | [Three positions](Screenshots/M04-CounterAisles.jpg). Checked 129,712 side aisle samples across 536 shop layouts and 16 landing routes on both floors. Replayed 0.6.64 saves twice. | Development after 0.6.64. Background visitors generate no sales. M14 still needs live crowd checks in shared corridors. |
 | M13 | Verify Airport Pack 0.6.65 with the packed storefronts, rolling luggage, checkout lanes and transit updates. | [Counter spacing](Screenshots/M13-Counter65.jpg) and [offline results](Review/Offline-0.6.65.txt). All five files verified. The packed DLL matched 1,685,684 triangles and the suitcase sound. Replayed 35 save writers, 13 formats and 72 timing runs. Checked 60 preview hashes. | Private test package. Live performance, animation, in-game audio and save validation remain under M14. |
 
+## Work after 0.6.65
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M08 | Show where boarding closed on the passenger ticket and keep the traveler and bag together for the next service. | [Security](Screenshots/M08-Checkpoint.jpg). Tested 544 journeys in 34 halls through two reloads, boarding and seat recovery. Checked parallel flights and full cabins. All 36 past writers passed offline replay. | Development after 0.6.65. Live CM boarding and passenger panel checks remain under M14. |
+
 ## 0.6.65 offline checkpoints
 
 [Results](Review/Offline-0.6.65.txt) · [Counter spacing](Screenshots/M13-Counter65.jpg)

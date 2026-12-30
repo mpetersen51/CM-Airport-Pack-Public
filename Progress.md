@@ -374,3 +374,9 @@ Each entry describes the work verified at that checkpoint. Partial milestones st
 | M03 | Walk up to underground counters, lower the wheels onto the shop floor and turn away smoothly after ordering. | [Coffee shop](Screenshots/M03-CounterTurn.jpg). All 67 storefronts on two decks in four orientations, 536 single orders and 104,520 paired clearance samples. M19 now covers 3,912 moving samples on the longer approach. | Development after 0.6.64. M14 still needs CM model clearance and foot placement. |
 | M04 | Separate background visitors at the counter, keep the center aisle clear for ticket holders and vary walking pace by visitor. | [Three positions](Screenshots/M04-CounterAisles.jpg). Checked 129,712 side aisle samples across 536 shop layouts and 16 landing routes on both floors. Replayed 0.6.64 saves twice. | Development after 0.6.64. Background visitors generate no sales. M14 still needs live crowd checks in shared corridors. |
 | M13 | Verify Airport Pack 0.6.65 with the packed storefronts, rolling luggage, checkout lanes and transit updates. | [Counter spacing](Screenshots/M13-Counter65.jpg) and [offline results](Review/Offline-0.6.65.txt). All five files verified. The packed DLL matched 1,685,684 triangles and the suitcase sound. Replayed 35 save writers, 13 formats and 72 timing runs. Checked 60 preview hashes. | Private test package. Live performance, animation, in-game audio and save validation remain under M14. |
+
+## Work after 0.6.65
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M08 | Show where boarding closed on the passenger ticket and keep the traveler and bag together for the next service. | [Security](Screenshots/M08-Checkpoint.jpg). Tested 544 journeys in 34 halls through two reloads, boarding and seat recovery. Checked parallel flights and full cabins. All 36 past writers passed offline replay. | Development after 0.6.65. Live CM boarding and passenger panel checks remain under M14. |

@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M08 · Boarding closed at security
+
+An Indianapolis traveler is waiting at lane two when the flight closes. The passenger panel records the flight and the stage reached. The same ticket and bag continue to the next service. This offline view uses the checkpoint mesh and a stand-in at the tested position. The panel and seat changes are checked separately in code.
+
+![Passenger waiting at lane two in the Indianapolis security checkpoint](M08-Checkpoint.jpg)
+
 ## M13 · Airport Pack 0.6.65
 
 [Offline report](../Review/Offline-0.6.65.txt) · [Milestone plan](../Milestones.md#0665-offline-checkpoints)
