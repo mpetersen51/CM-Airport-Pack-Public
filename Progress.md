@@ -489,5 +489,12 @@ Use a city copy. This package retains layout 31 and requires live validation und
 
 | ID | Changes | Verification | Remaining |
 | --- | --- | --- | --- |
-| M07 | Passengers keep the same suitcase on platform walks, during boarding, on board and on exit. They lift it on stairs and leave it at bag drop. | [Luggage through the train doors](Screenshots/M07-TrainCase.jpg). 35,033 suitcase poses at 15, 30, 60 and 144 Hz. The test checked 2,726,322 mesh vertices at the moving doors, stair clearance, rail entrances and slot reuse. | Development after 0.6.73. Live verification pending under M14. |
-| M19 | Hear the nearest rolling suitcase at rail, shuttle, elevated tram and subway stations. Wheel sounds stop while passengers wait, carry luggage on stairs or leave the platform. | [Wheel sounds on the platform](Screenshots/M19-PlatformCase.jpg). 32 station walks at four refresh rates. Audio logic accepted 5,856 moving samples and suppressed 2,930 stair samples. Listening in CM is still pending. | Development after 0.6.73. Live verification pending under M14. |
+| M07 | Passengers keep the same suitcase on platform walks, during boarding, on board and on exit. They lift it on stairs and leave it at bag drop. | [Luggage through the train doors](Screenshots/M07-TrainCase.jpg). 35,033 suitcase poses at 15, 30, 60 and 144 Hz. The test checked 2,726,322 mesh vertices at the moving doors, stair clearance, rail entrances and slot reuse. | Included in 0.6.74. Live verification pending under M14. |
+| M19 | Hear the nearest rolling suitcase at rail, shuttle, elevated tram and subway stations. Wheel sounds stop while passengers wait, carry luggage on stairs or leave the platform. | [Wheel sounds on the platform](Screenshots/M19-PlatformCase.jpg). 32 station walks at four refresh rates. Audio logic accepted 5,856 moving samples and suppressed 2,930 stair samples. Listening in CM is still pending. | Included in 0.6.74. Live verification pending under M14. |
+| M13 | Package Airport Pack 0.6.74 with station luggage and platform wheel audio. | [Leaving the train](Screenshots/M13-Exit74.jpg). Compared 1,685,684 triangles, 44 save writers, 15 layouts and 103 distinct preview hashes. | Private build. Live validation pending under M14. |
+
+## 0.6.74 test package
+
+[Offline report](Review/Offline-0.6.74.txt) · [Release checks](Milestones.md#0674-offline-checkpoints) · [Leaving the train](Screenshots/M13-Exit74.jpg)
+
+Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.

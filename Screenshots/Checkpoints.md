@@ -60,6 +60,12 @@ A rail passenger walks at 1.24 m/s toward the train. The offline simulation sele
 
 ![Wheel sounds on the platform](M19-PlatformCase.jpg)
 
+## M13 · Leaving the train in 0.6.74
+
+The rider from the M07 boarding test exits at the far platform with the same suitcase. The offline render pairs the packaged train and platform with recorded rider positions and suitcase geometry. The figures stand in for CM residents.
+
+![A rider and suitcase crossing the exit sill](M13-Exit74.jpg)
+
 ## M13 · Rail entrance in 0.6.73
 
 Offline view from outside the station using geometry extracted from the 0.6.73 assembly. The four sample passengers use positions from the transfer replay at 13 seconds.
