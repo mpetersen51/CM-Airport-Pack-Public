@@ -222,6 +222,12 @@ Offline views of lane 02 in Indianapolis. The status and position of the scan fo
 
 ![Checkpoint screens](M11-Scan.jpg)
 
+## M13 · Document reader
+
+The Indianapolis document reader responds to a simulated traveler approaching lane 02. This offline render uses the packaged font atlas. The card is a symbol and contains no personal data.
+
+![Document reader during a simulated check](M13-Reader84.jpg)
+
 ## M13 · Subway exit
 
 A passenger steps out of the lift into the open street lobby after a transfer with one approach blocked. Offline render with the 0.6.83 archive meshes and simulated door opening, suitcase and passenger position.
