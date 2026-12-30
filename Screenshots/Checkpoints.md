@@ -102,6 +102,12 @@ A simulated passenger crosses the train threshold at platform A. This eye-level 
 
 ![Watch boarding from the subway platform](M17-PlatformWalk.jpg)
 
+## M19 · Hear the train approach
+
+Platform B with the train approaching, doors closed. This offline render shows the position used by the sound test. Passenger models are stand-ins. The final mix still needs a live listen.
+
+![Hear the train approach](M19-TrainArrival.jpg)
+
 ## M13 · Back at street level
 
 A passenger steps out of the return lift and into the subway lobby. The station geometry and signs come from the checked 0.6.76 archive. The passenger and luggage positions come from a 60 Hz replay with a stand-in character.
