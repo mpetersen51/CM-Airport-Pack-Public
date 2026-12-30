@@ -118,6 +118,12 @@ A visitor just inside a first-class suite. Other passengers skip an occupied roo
 
 ![First-class suite entrance](M15-Suite.jpg)
 
+## M13 · Play corner
+
+The passenger and rolling case rise together onto the play mat. This offline view uses the simulated stop and mat height, with terminal furnishings from the fixture replay and a stand-in passenger from the verified 0.6.78 archive.
+
+![Play corner](M13-Play78.jpg)
+
 ## M13 · Platform view
 
 Looking along platform A toward the exit lift. The railcar comes from the verified 0.6.77 archive. This offline render uses the boarding replay with stand-in travelers and studio lighting.

@@ -547,4 +547,11 @@ Use a city copy. This package retains layout 31 and requires live validation und
 
 | ID | Changes | Verification | Remaining |
 | --- | --- | --- | --- |
-| M15 | Tracked passengers can stop at a chapel, nursing pod, pet relief area, play corner or first-class suite. Their ticket shows the visit, and they return to the same side of security. | [Inside the quiet chapel](Screenshots/M15-Chapel.jpg). [First-class suite](Screenshots/M15-Suite.jpg). 40 round trips across five rooms, four orientations and both sides of TSA. Checked 99,744 positions, competing tickets, room removal and reload at the aisle. No sale is recorded. | Development after 0.6.77. Live verification pending under M14. |
+| M15 | Tracked passengers can stop at a chapel, nursing pod, pet relief area, play corner or first-class suite. Their ticket shows the visit, and they return to the same side of security. | [Inside the quiet chapel](Screenshots/M15-Chapel.jpg). [First-class suite](Screenshots/M15-Suite.jpg). 40 round trips across five rooms, four orientations and both sides of TSA. Checked 99,744 positions, competing tickets, room removal and reload at the aisle. No sale is recorded. | Included in 0.6.78. Live verification pending under M14. |
+| M13 | Package the 0.6.78 amenity visits and keep visitors and rolling cases level with raised mats | [Play corner](Screenshots/M13-Play78.jpg). Checked the three floor heights during 40 trips and matched five packaged files, 48 earlier releases across 15 layouts and 117 preview hashes. | Live checks pending under M14. |
+
+## 0.6.78 test package
+
+[Offline report](Review/Offline-0.6.78.txt) · [Release checks](Milestones.md#0678-offline-checkpoints) · [Play corner](Screenshots/M13-Play78.jpg)
+
+Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
