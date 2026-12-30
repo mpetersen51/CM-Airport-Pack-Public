@@ -4,35 +4,48 @@ Starting point **0.6.28**. M numbers track player outcomes across releases. A bu
 
 ## Status and sequence
 
-The [0.6.54 checkpoint log](Progress.md) lists the latest work and remaining scope. An uploaded checkpoint can be a partial implementation. M13 runs after the other offline workstreams. M14 began in a separate temporary city running the corrected 0.6.53 walkthrough. The 0.6.54 package contains the material fix and excludes the walkthrough launcher.
+The [0.6.56 checkpoint log](Progress.md) and [offline report](Review/Offline-0.6.56.txt) cover the latest release. The checklist below separates the remaining work from the historical build notes.
 
 | ID | Player outcome | Depends on | Status |
 | --- | --- | --- | --- |
 | M01 | Reliable boarding during holds, refreshes and gate changes | 0.6.28 | Passed offline in 0.6.29 |
 | M02 | Passenger recovery and useful reasons for waiting | M01 | Passed offline in 0.6.29 |
-| M03 | Continuous passenger paths between buildings and gates | M02 | Offline scenarios passed in 0.6.54. Live checks under M14 |
-| M04 | Two-level concourses and accessible transfers | M03 | Offline scenarios passed in 0.6.54. Live checks under M14 |
-| M05 | Individual departures, airlines and player overrides | M01 | Offline scenarios passed in 0.6.54. Live checks under M14 |
-| M06 | Multiple aircraft, safe taxi routes and independent bays | M05 | Offline scenarios passed in 0.6.54. Live checks under M14 |
-| M07 | Baggage, ramp teams and turnaround dependencies | M02, M06 | Offline scenarios passed in 0.6.54. Live checks under M14 |
+| M03 | Continuous passenger paths between buildings and gates | M02 | Offline scenarios passed in 0.6.56. Live checks under M14 |
+| M04 | Two-level concourses and accessible transfers | M03 | Offline scenarios passed in 0.6.56. Live checks under M14 |
+| M05 | Individual departures, airlines and player overrides | M01 | Offline scenarios passed in 0.6.56. Live checks under M14 |
+| M06 | Multiple aircraft, safe taxi routes and independent bays | M05 | Offline scenarios passed in 0.6.56. Live checks under M14 |
+| M07 | Baggage, ramp teams and turnaround dependencies | M02, M06 | Offline scenarios passed in 0.6.56. Live checks under M14 |
 | M08 | Arrivals, customs, missed connections and onward travel | M04, M05, M07 | Ticket simulation passed offline. Native return trips tracked under M09 |
-| M09 | City access and staff journeys | M02, M08 | Offline scenarios passed in 0.6.54. Live checks under M14 |
-| M10 | Shop visits, revenue and airport accounts | M04, M08 | Offline scenarios passed in 0.6.54. Live checks under M14 |
-| M11 | Construction, interiors and environmental polish | M03, M04 | Offline scenarios passed in 0.6.54. See scope below and M14 |
-| M12 | Operational disruptions and emergency response | M06, M07, M09 | Offline scenarios passed in 0.6.54. Live checks under M14 |
-| M13 | Performance, compatibility and release checks | M01–M12 | Offline suite passed in 0.6.54. Live dependencies remain under M14 |
-| M14 | Live validation and release decision | M13, approval to run CM | Two-terminal startup observed. Populated-city and packaged-build checks pending |
-| M15 | Terminal architecture and passenger amenities | M04, M11 | Offline scenarios passed in 0.6.54. See scope below and M14 |
-| M16 | Weather, aircraft systems and airfield construction | M06, M07 | Offline scenarios passed in 0.6.54. See scope below and M14 |
-| M17 | Ground access, parking and transit networks | M09, M10 | Offline scenarios passed in 0.6.54. See scope below and M14 |
-| M18 | Eight specialist airport types | M05, M07, M10 | Offline scenarios passed in 0.6.54. See scope below and M14 |
-| M19 | Sound, staff, retail activity and flight information | M05, M11 | Offline scenarios passed in 0.6.54. See scope below and M14 |
+| M09 | City access and staff journeys | M02, M08 | Offline scenarios passed in 0.6.56. Live checks under M14 |
+| M10 | Shop visits, revenue and airport accounts | M04, M08 | Offline scenarios passed in 0.6.56. Live checks under M14 |
+| M11 | Construction, interiors and environmental polish | M03, M04 | Offline scenarios passed in 0.6.56. See scope below and M14 |
+| M12 | Operational disruptions and emergency response | M06, M07, M09 | Offline scenarios passed in 0.6.56. Live checks under M14 |
+| M13 | Performance, compatibility and release checks | M01–M12 | Offline suite passed in 0.6.56. Live dependencies remain under M14 |
+| M14 | Live validation and release decision | M13, approval to run CM | Live IND and SYD test observed. Populated-city and regular package checks pending |
+| M15 | Terminal architecture and passenger amenities | M04, M11 | Offline scenarios passed in 0.6.56. See scope below and M14 |
+| M16 | Weather, aircraft systems and airfield construction | M06, M07 | Offline scenarios passed in 0.6.56. See scope below and M14 |
+| M17 | Ground access, parking and transit networks | M09, M10 | Boarding passed offline in 0.6.56. Live confirmation pending under M14 |
+| M18 | Eight specialist airport types | M05, M07, M10 | Offline scenarios passed in 0.6.56. See scope below and M14 |
+| M19 | Sound, staff, retail activity and flight information | M05, M11 | Offline scenarios passed in 0.6.56. See scope below and M14 |
 
 M13 and M14 apply across the pack, including M15–M19. Dependencies describe the checks needed for completion. Implementation can proceed across the workstreams together.
 
-## Beta readiness for 0.6.54
+## Beta readiness for 0.6.56
 
-**Recommended for a closed test with disposable saves. Public beta pending M14.** The regular package passed offline verification. The live check used a separate 0.6.53 walkthrough with the runway fix. Its startup log confirms connections and scheduled services. It provides no evidence of a completed flight or a native passenger purchase.
+**Closed testing continues. Public beta is pending M14.** The earlier 0.6.55 temporary city loaded 333 selections, 84 placements, seven street sections, both transport links and 64 shops with recorded sales. The Sky tram reached Sydney and opened its doors. A player entered a custom message and reported a good overall test, with no passengers visibly entering the tram. The autosave completed before the first airport street was built.
+
+### Outstanding work
+
+| Milestones | Next evidence or implementation |
+| --- | --- |
+| M01–M05 | Follow one real passenger from check-in through security, shopping, lifts and a gate change to a named aircraft. Check a hold and release. |
+| M06–M09 | Observe adjacent aircraft, luggage and ramp vehicles. Verify native passenger and staff identities, curb access, return trips and missed connections in a populated city. CM controls native destinations. |
+| M10–M12 | Reconcile store and city accounts. Check rotated construction, undo, bulldozing and obstructions. Cause a closure, dispatch responders and verify recovery. |
+| M13–M14 | Repeat the scenario on the regular package, save after construction, reload twice and measure busy-day frame time and memory with and without other mods. |
+| M15–M16 | Walk the different terminal floors. Inspect equipment, cargo loaders, control surfaces, wheel contact, winter operations and pavement joins. The designs use shared modules at game scale. |
+| M17 | Confirm the new boarding paths and the underground icon in CM. Visible riders sample service loads. Their individual CM identities remain unverified. Check vehicles against parking and pickups. Recheck underground and elevated routes after editing stops. |
+| M18 | Verify all eight specialist programs alongside public flights. Remove and restore a required facility and check single payment. Freight currently uses batches and representative belt parcels. |
+| M19 | Check gate calls, languages, staff, sound isolation and changing displays during live operations and at night. |
 
 Use a new city or a copy of a populated city. Keep the original untouched. Releases before 0.6.50 cannot read layout v29. Record the build, active mods, layout, steps and game log with each failure.
 
@@ -45,6 +58,36 @@ Use a new city or a copy of a populated city. Keep the original untouched. Relea
 | Walkthrough and performance · M04, M11, M13, M15, M19 | Ride both ways, check the sky tunnel, lighting, sound isolation, rotating previews and vegetation. Compare frame times and memory at the same busy gates with the pack alone and with other mods. |
 
 Keep the public showcase limited to images, guides and reports. This checklist records a recommendation, without distributing a beta build.
+
+## 0.6.56 offline checkpoints
+
+[Results](Review/Offline-0.6.56.txt)
+
+| ID | Offline result |
+| --- | --- |
+| M03 | Pedestrian routes and joins |
+| M04 | Accessible transfers and shared lifts |
+| M05 | Airline service and ticket identity |
+| M06 | Stand reservations and disruptions |
+| M07 | Tags, aircraft manifests and ramp dispatch |
+| M09 | Simulated CM entry and transit transfers |
+| M10 | Sales and ledger reconciliation |
+| M11 | Underground button states and interior editing |
+| M12 | Disruption and inspection checks |
+| M13 | 24 historical writer checks, 12 layout formats and 36 measured runs |
+| M15 | All 32 hall comparisons |
+| M16 | Wheel rigs, controls, radar and cargo loading |
+| M17 | Boarding simulation and packed door and platform checks |
+| M18 | Freight hub capacity, removals and settlements |
+| M19 | Boarding calls, queue signals and dining |
+
+## Work after 0.6.55
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M11 | Use an escalator sign for Underground Creator and record the live test gaps | Verified both embedded button states, 32 and 48 pixel previews, release build, full offline suite, dependency and archive checks. | Confirm hover, click and highlighted state on the next live test. |
+| M17 | Let riders exit, board and ride through working tram doors | Verified four services at 15, 30, 60 and 144 FPS over 75,118 frames. Checked 96 closed and open doorway probes, 12 platform edges, motion during edits, a withdrawn call and both build targets. | Watch actors in CM on both layers and after editing a route. The visual sample follows service loads with a minimum for local travelers. It does not create tickets or track individual CM riders. |
+| M13 | Verify Airport Pack 0.6.56 and refresh the beta checklist | 24 save writers, 12 formats, 36 timings, 18 references, 333 choices, both icon states and the four tram services passed. Verified the regular archive and staged five Workshop files with 15 gallery images. | Run M14 on a regular package. Compare city frame times with and without other mods. Steam submission is pending. |
 
 ## 0.6.55 offline checkpoints
 
@@ -761,7 +804,7 @@ For each program test a working airport, remove a required asset, restore servic
 | M11 | Panel rows check joins and undo on both floors. Tenant moves exercise 55 unit pairs per hub. Placement, walking and hub tests cover headings, fitted floors and entrances. | Check cursor alignment, undo and vegetation at the perimeter of a rotated build. |
 | M12 | Recovery and inspection tests check closure, delay and return to service. | Confirm the timing of physical responders, tow vehicles and diverted aircraft. |
 | M13 | Save compatibility, stress tests and archive audit cover the published build. | Measure frame times and GPU memory with and without other mods. |
-| M14 | The corrected 0.6.53 walkthrough reached IND check-in. A startup autosave preceded construction, so it provides no evidence of airport persistence. | Run the regular 0.6.54 package in a populated test city. See the beta checklist above. |
+| M14 | The corrected 0.6.53 walkthrough reached IND check-in. A startup autosave preceded construction, so it provides no evidence of airport persistence. | The 0.6.55 temporary city verified links, door motion and recorded sales. Run the regular package in a populated test city. See the beta checklist above. |
 | M15 | Hub tests and staffed desks check the [32 floor plans](FloorAtlas.svg), two claim levels and staffed approaches. | Check visual clearances at the lift, security arches and claim desks. The hubs use scaled layouts and share structural modules. |
 | M16 | Controls and service tests cover mechanical motion and winter holds. | Check smoke, spray, moving surfaces and wheel contact with the runway under changing weather. |
 | M17 | Through trains, service tests and traffic replay cover transfer capacity, paid parking and arrival delays. | Compare curb bookings to actual CM vehicles and sidewalk transfers. |

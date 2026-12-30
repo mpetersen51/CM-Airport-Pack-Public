@@ -109,7 +109,7 @@ The three airport sets combine the individual models below. Sizes include overha
 | Border | Connections and recheck | 29.6 × 25.4 | 11154 |  |
 | Border | Passport control | 39.6 × 23.4 | 14874 |  |
 | Terminals | Airport hotel | 53.0 × 28.1 | 70700 |  |
-| Terminals | Rail interchange | 74.7 × 28.7 | 22710 |  |
+| Terminals | Rail interchange | 74.7 × 28.7 | 18246 |  |
 | Terminals | Coach station | 36.4 × 19.4 | 11166 |  |
 | Terminals | Operations center | 32.6 × 31.4 | 11538 |  |
 | Terminals | Air medical center | 24.6 × 28.4 | 8614 |  |

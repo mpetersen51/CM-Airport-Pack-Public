@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,747 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,749 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -27,7 +27,17 @@ With no construction tool active, click the aircraft itself to see its flight st
 
 Build an airport in **Citystate Metropolis**, from a flying club with a single runway to a hub with widebody gates and international arrivals. Open **Roads → Airport Pack** and choose from **262 modules**, **68 aircraft** and **three complete layouts**. Add a hall, extend a concourse or attach another gate as your city grows.
 
-**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.55.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.56.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+
+### Boarding and Underground Creator in 0.6.56
+
+![Underground Creator](Art/Underground.png) ![Underground Creator active](Art/Underground-active.png)
+
+Select the escalator button beside Airport Management. It turns gold in underground view. Choose **Manage links** to inspect the Subway. For a Sky tram, return to **Surface view**. Select the line and open **Tram ticker → Find tram**.
+
+Riders wait beside the doors until others exit. Watch them cross the threshold, ride to the next platform and get off. The visible crowd is a sample with a minimum for local travelers, even on a quiet line. The daily network totals count assigned transfers separately. Platform animations do not charge fares or identify individual CM citizens.
+
+The [milestone checklist](Milestones.md#outstanding-work) lists what still needs a live check.
 
 ### Tram destination signs in 0.6.55
 
