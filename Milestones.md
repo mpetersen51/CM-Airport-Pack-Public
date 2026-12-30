@@ -4,7 +4,7 @@ Starting point **0.6.28**. M numbers track player outcomes across releases. A bu
 
 ## Status and sequence
 
-The [0.6.56 checkpoint log](Progress.md) and [offline report](Review/Offline-0.6.56.txt) cover the latest release. The checklist below separates the remaining work from the historical build notes.
+The [0.6.56 checkpoint log](Progress.md) and [offline report](Review/Offline-0.6.56.txt) cover the latest release. The checklist below separates the remaining work from the historical build notes. [Development changes after 0.6.56](#work-after-0656) are separate from the installed package.
 
 | ID | Player outcome | Depends on | Status |
 | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ M13 and M14 apply across the pack, including M15–M19. Dependencies describe th
 | M10–M12 | Reconcile store and city accounts. Check rotated construction, undo, bulldozing and obstructions. Cause a closure, dispatch responders and verify recovery. |
 | M13–M14 | Repeat the scenario on the regular package, save after construction, reload twice and measure busy-day frame time and memory with and without other mods. |
 | M15–M16 | Walk the different terminal floors. Inspect equipment, cargo loaders, control surfaces, wheel contact, winter operations and pavement joins. The designs use shared modules at game scale. |
-| M17 | Confirm the new boarding paths and the underground icon in CM. Visible riders sample service loads. Their individual CM identities remain unverified. Check vehicles against parking and pickups. Recheck underground and elevated routes after editing stops. |
+| M17 | Confirm the new boarding paths and the underground icon in CM. In the development build, link a hall without departures to an adjacent hall with a flight. Repeat with an intermediate stop and a queue in both directions. Then connect the Sky tram to a subway at a shared main hall. Close the second line while the first train is moving and check the alternate route. Match the CM passenger ticket before and after the ride and confirm the correct model crosses both doors. Other riders sample service loads. Test a full car and a closure. Check vehicles against parking and pickups. Recheck underground and elevated routes after editing stops. |
 | M18 | Verify all eight specialist programs alongside public flights. Remove and restore a required facility and check single payment. Freight currently uses batches and representative belt parcels. |
 | M19 | Check gate calls, languages, staff, sound isolation and changing displays during live operations and at night. |
 
@@ -54,10 +54,22 @@ Use a new city or a copy of a populated city. Keep the original untouched. Relea
 | Regular installation and persistence · M08, M13, M14 | Start the regular package, build a connected airport, save after placement, exit and reload. Check the layout, shop totals, queues and ticket assignments. Repeat after an edit. |
 | Real passengers and staff · M01–M05, M09, M17 | In a populated city, follow a CM resident from sidewalk or curb through check-in, screening and gate to takeoff. Check employee access, transit and a missed connection. Record native counts separately from simulated traffic. |
 | Flights and bags · M06–M07, M12, M16, M18 | Observe two aircraft sharing a runway through arrival, unloading, boarding and departure. Match bags to the right aircraft, check a disruption and recovery and dispatch a specialist service alongside public flights. |
-| Retail and budget · M10 | Trace one purchase on each concourse level and one in a terminal. Compare the daily concession fees with the retail line and the net airport entry in the city budget. Reload to rule out duplicate credits. |
+| Retail and budget · M10 | Trace one purchase on each concourse level and one in a terminal. Open **District office → Daily statement**. Compare each floor’s fees with the monthly retail increase, then compare all districts combined with the net airport entry in the city budget. Check both accounting modes. Reload to rule out duplicate credits. |
 | Walkthrough and performance · M04, M11, M13, M15, M19 | Ride both ways, check the sky tunnel, lighting, sound isolation, rotating previews and vegetation. Compare frame times and memory at the same busy gates with the pack alone and with other mods. |
 
 Keep the public showcase limited to images, guides and reports. This checklist records a recommendation, without distributing a beta build.
+
+## Work after 0.6.56
+
+To test the development build, give one main terminal a curb or sidewalk and no local departure. Connect it by Sky tram or subway to another main terminal with an available flight in the same district. Open **CM residents** at the entrance hall and select **Locate passenger**. Record the ticket number, destination platform and the aircraft manifest. Check a direct trip first, then add a stop between the halls. A passenger already assigned to a local flight should keep that assignment.
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M09 / M17 | Keep a resident ticket through a one-stop tram or subway transfer before check-in | Nine tickets per mode in both directions. One observed-door fixture per mode reached an aircraft manifest with the same identity. Queue overflow, closure, suspension, reload recovery, the full offline suite and 18 assembly checks passed. | For halls without a departure. Walk time between hall and platform is estimated. Reload retries from the last confirmed hall. See the following checkpoint for intermediate stops. Live verification remains open. |
+| M17 | Keep passengers aboard across intermediate stops | Six through riders and a queued passenger per run, both directions on Sky tram and subway. Checked an added stop and lower load. Full offline suite, 18 dependencies and 0.6.56 save migration passed. | This checkpoint covered a single line. See the next checkpoint for interchanges. Test the model and door transitions in CM. |
+| M09 / M17 | Route tickets between tram and subway lines at shared main terminals | Both directions across a three-line detour. Checked a missed connection, queue release, a saved interchange, one receipt and the original passenger identity. Full suite and 18 reference checks passed. | Verify in CM. Walking time between platforms is estimated. Reload restarts at the last confirmed hall. CM controls city trips. |
+| M10 | Show daily shop fees and the city budget transaction by district | Both accounting modes, terminal and two concourse levels, removed shops, debit 2037, credit 110, zero day, two reloads and three damaged reports. Full suite and 0.6.56 migration passed. | Check the visible statement against the CM budget entry. The optional report stores only the last day and never initiates a payment. |
+| M09 / M10 / M17 | Document boarding, exit and daily accounts with offline previews | [View all three images](Screenshots/Checkpoints.md). The suite covered 75,118 transit frames, 392 entries and 320 exits. The sample daily statement reconciled to a $2,037 debit. All 18 dependencies matched. | Blender renders use stand-in travelers. The panel preview uses test transactions. Live confirmation remains under M14. |
 
 ## 0.6.56 offline checkpoints
 

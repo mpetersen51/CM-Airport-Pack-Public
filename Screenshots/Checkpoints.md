@@ -1,0 +1,21 @@
+# Airport Pack offline previews
+
+These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
+
+## M09 · Boarding the tram
+
+The traveler in green crosses the threshold. The next traveler waits clear of the door. The transfer test follows the ticket through a shared terminal and on to another line.
+
+![Traveler boarding through an open tram door](M09-Boarding.jpg)
+
+## M17 · Leaving the subway
+
+The arriving traveler steps onto the platform before the waiting group boards. Both train views use passenger positions and facing directions from the simulation.
+
+![Traveler stepping off the subway as the next rider waits](M17-Arrival.jpg)
+
+## M10 · Daily statement
+
+The offline panel preview uses the account screen’s layout and sample transactions. District 1 collected $58 in shop fees against $2,100 in other net costs. District 2 contributed $5, bringing the total city debit to $2,037.
+
+![District accounts for the offline test](M10-Statement.png)
