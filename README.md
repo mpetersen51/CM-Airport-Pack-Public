@@ -6,7 +6,7 @@
 
 Build from a local flying club to an international hub. Explore 32 main terminals, tour the shops and compare aircraft on the ramp. The galleries distinguish staged game scenes, offline model renders and early design studies.
 
-[Latest offline previews](Screenshots/Checkpoints.md) · [0.6.65 report](Review/Offline-0.6.65.txt)
+[Latest offline previews](Screenshots/Checkpoints.md) · [0.6.66 report](Review/Offline-0.6.66.txt)
 
 | Explore | Guides |
 | --- | --- |
