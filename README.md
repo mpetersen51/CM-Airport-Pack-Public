@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,801 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,802 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -29,19 +29,19 @@ With no construction tool active, click the aircraft itself to see its flight st
 
 Build an airport in **Citystate Metropolis**, from a flying club with a single runway to a hub with widebody gates and international arrivals. Open **Roads → Airport Pack** and choose from **262 modules**, **68 aircraft** and **three complete layouts**. Add a hall, extend a concourse or attach another gate as your city grows.
 
-**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.61.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.62.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
-### Departure calls in development after 0.6.61
+### Departure calls in 0.6.62
 
 Listen for the airline and flight number when the gate changes, boarding begins or a departure is delayed. The new gate announcement includes the bay letter. On the terminal board, the announced flight and gate turn gold against a teal row. The header keeps the announcement visible as the other pages rotate.
 
 The spoken number omits the gate suffix and internal departure sequence. For example, **AA103G10B-56** is announced as American Airlines flight 103 at gate G10B. A hold interrupts boarding audio. When service resumes, the current group can be called again. The pack keeps short calls for unusually long labels and falls back to its previous notices if a gate is unavailable. French, Spanish and Dutch settings add a short translation after the English flight details. [Preview the Indianapolis board](Screenshots/Checkpoints.md).
 
-### Subway platforms in development after 0.6.61
+### Subway platforms in 0.6.62
 
 In the rail cutaway, **Locate passenger** and **Follow CM rider** now show the walk from the lift lobby to the boarding queue, through the train and out to the exit lobby. Arrivals walk behind the boarding row. Each waiting passenger keeps a specific door even if they miss a train. The subway walk ends outside the lift doors. [View the offline replay](Screenshots/Checkpoints.md).
 
-### Sky tram lifts in development after 0.6.61
+### Sky tram lifts in 0.6.62
 
 Step-free passengers call the same lifts you can ride at elevated Sky tram stops. They wait for the cabin, walk to their assigned train door and take the lift back down at their destination. **Follow CM rider** follows their ticket through the transfer. If your lift is busy, you can wait or use the opposite platform.
 

@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M13 · Airport Pack 0.6.62
+
+The departure board in the Indianapolis model shows the call for boarding group two on Air France flight 103 to Paris. This offline render uses a sample timetable, stand-in passengers and the French board layout from the announcement test. The test reads the speech clips directly from the packaged mod.
+
+![French departure display showing group two for Paris at gate G10B](M13-Departure.jpg)
+
 ## M19 · Departure calls at Indianapolis
 
 The two offline renders use the terminal model and the board layout exported by the development tests after 0.6.61. The timetable is a test fixture. Each view shows the same departure to Chicago O’Hare.
