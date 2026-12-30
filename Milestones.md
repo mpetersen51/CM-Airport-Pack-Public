@@ -301,6 +301,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | ID | Changes | Offline coverage | Remaining |
 | --- | --- | --- | --- |
 | M15 | Look for rotating shop and product displays on the glass divider next to security. Each side points to reachable tenants on that side of the checkpoint. | [Concourse advertising](Screenshots/M15-Coffee.jpg). [Gate side](Screenshots/M15-Watch.jpg). Checked 192 reachable leases across all 32 hubs, 64 brands, tenant replacements, blocked access and 50,000 cached page selections with no allocation. | Development after 0.6.83. Live verification pending under M14. |
+| M11 | Watch the document reader, scanner and tray monitor change as passengers pass through each security lane. Closing a lane clears its displays. | [Checkpoint screens](Screenshots/M11-Scan.jpg). [Closed lane](Screenshots/M11-Closed.jpg). Checked all 408 monitors in 34 halls, 544 crossings at 15–144 Hz, six scanning stages and 33 shared pages. | Development after 0.6.83. Live verification pending under M14. |
 
 ## 0.6.83 offline checkpoints
 

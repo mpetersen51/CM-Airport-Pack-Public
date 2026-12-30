@@ -4,6 +4,7 @@
 
 | Preview | Preview |
 | --- | --- |
+| [![M15 Watch](../Screenshots/M15-Watch.jpg)](../Screenshots/M15-Watch.jpg)<br>M15 Watch | [![M16 Paint](../Screenshots/M16-Paint.jpg)](../Screenshots/M16-Paint.jpg)<br>M16 Paint |
 | [![M17 Alight](../Screenshots/M17-Alight.jpg)](../Screenshots/M17-Alight.jpg)<br>M17 Alight | [![M17 Arrival CM](../Screenshots/M17-Arrival-CM.jpg)](../Screenshots/M17-Arrival-CM.jpg)<br>M17 Arrival CM |
 | [![M17 Arrival](../Screenshots/M17-Arrival.jpg)](../Screenshots/M17-Arrival.jpg)<br>M17 Arrival | [![M17 Ascent](../Screenshots/M17-Ascent.jpg)](../Screenshots/M17-Ascent.jpg)<br>M17 Ascent |
 | [![M17 BoardCounts](../Screenshots/M17-BoardCounts.jpg)](../Screenshots/M17-BoardCounts.jpg)<br>M17 BoardCounts | [![M17 ClearLift](../Screenshots/M17-ClearLift.jpg)](../Screenshots/M17-ClearLift.jpg)<br>M17 ClearLift |
@@ -15,4 +16,3 @@
 | [![M17 FullLot](../Screenshots/M17-FullLot.jpg)](../Screenshots/M17-FullLot.jpg)<br>M17 FullLot | [![M17 HallRide](../Screenshots/M17-HallRide.jpg)](../Screenshots/M17-HallRide.jpg)<br>M17 HallRide |
 | [![M17 Landing](../Screenshots/M17-Landing.jpg)](../Screenshots/M17-Landing.jpg)<br>M17 Landing | [![M17 LiftEntry](../Screenshots/M17-LiftEntry.jpg)](../Screenshots/M17-LiftEntry.jpg)<br>M17 LiftEntry |
 | [![M17 LiftExit](../Screenshots/M17-LiftExit.jpg)](../Screenshots/M17-LiftExit.jpg)<br>M17 LiftExit | [![M17 Onboard](../Screenshots/M17-Onboard.jpg)](../Screenshots/M17-Onboard.jpg)<br>M17 Onboard |
-| [![M17 OpenLobby](../Screenshots/M17-OpenLobby.jpg)](../Screenshots/M17-OpenLobby.jpg)<br>M17 OpenLobby | [![M17 PlatformWalk](../Screenshots/M17-PlatformWalk.jpg)](../Screenshots/M17-PlatformWalk.jpg)<br>M17 PlatformWalk |

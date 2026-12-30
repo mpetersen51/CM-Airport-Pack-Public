@@ -214,6 +214,14 @@ Offline Indianapolis refit with Starbucks in public bay L1 and Rolex in gate-sid
 
 ![Concourse advertising](M15-Coffee.jpg)
 
+## M11 · Checkpoint screens
+
+Offline views of lane 02 in Indianapolis. The status and position of the scan follow the moving tray. The cross-section is illustrative. Closing a lane clears the scan and removes the tray activity.
+
+![Closed checkpoint monitors](M11-Closed.jpg)
+
+![Checkpoint screens](M11-Scan.jpg)
+
 ## M13 · Subway exit
 
 A passenger steps out of the lift into the open street lobby after a transfer with one approach blocked. Offline render with the 0.6.83 archive meshes and simulated door opening, suitcase and passenger position.
