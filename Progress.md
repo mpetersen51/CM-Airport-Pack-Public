@@ -533,5 +533,12 @@ Use a city copy. This package retains layout 31 and requires live validation und
 
 | ID | Changes | Verification | Remaining |
 | --- | --- | --- | --- |
-| M17 | In Underground view, choose Manage links and select a subway stop. Choose Walk street lobby, Walk platform A or Walk platform B. Use WASD and drag to look. Press E near a down arrow to descend or at STREET to go up. Backspace or right-click returns to the link controls. | [Watch boarding from the subway platform](Screenshots/M17-PlatformWalk.jpg). 32 player lift trips at 15, 30, 60 and 144 Hz. Checked 90,432 platform positions, occupied lift calls, cancellation, both sides of each door and 96 ticketed transfers sharing the lift with a player. | Development after 0.6.76. Live verification pending under M14. |
-| M19 | Rolling sound follows the train during platform walks. Door cues play at the stop, with silence on pause or inside the lift. | [Hear the train approach](Screenshots/M19-TrainArrival.jpg). 24 arrivals and 24 departures on 48, 300 and 1,200 m routes in both directions at four update rates. Camera movement and route resets produced no false arrival cues. | Development after 0.6.76. Live verification pending under M14. |
+| M17 | In Underground view, choose Manage links and select a subway stop. Choose Walk street lobby, Walk platform A or Walk platform B. Use WASD and drag to look. Press E near a down arrow to descend or at STREET to go up. Backspace or right-click returns to the link controls. | [Watch boarding from the subway platform](Screenshots/M17-PlatformWalk.jpg). 32 player lift trips at 15, 30, 60 and 144 Hz. Checked 90,432 platform positions, occupied lift calls, cancellation, both sides of each door and 96 ticketed transfers sharing the lift with a player. | Included in 0.6.77. Live verification pending under M14. |
+| M19 | Rolling sound follows the train during platform walks. Door cues play at the stop, with silence on pause or inside the lift. | [Hear the train approach](Screenshots/M19-TrainArrival.jpg). 24 arrivals and 24 departures on 48, 300 and 1,200 m routes in both directions at four update rates. Camera movement and route resets produced no false arrival cues. | Included in 0.6.77. Live verification pending under M14. |
+| M13 | Check the 0.6.77 station walkthrough in the private archive | [Platform view](Screenshots/M13-Platform77.jpg). Matched five packaged files, 47 earlier releases across 15 layouts and 114 preview hashes. | Live checks pending under M14. |
+
+## 0.6.77 test package
+
+[Offline report](Review/Offline-0.6.77.txt) · [Release checks](Milestones.md#0677-offline-checkpoints) · [Platform view](Screenshots/M13-Platform77.jpg)
+
+Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.

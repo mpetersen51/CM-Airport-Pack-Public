@@ -108,6 +108,12 @@ Platform B with the train approaching, doors closed. This offline render shows t
 
 ![Hear the train approach](M19-TrainArrival.jpg)
 
+## M13 · Platform view
+
+Looking along platform A toward the exit lift. The railcar comes from the verified 0.6.77 archive. This offline render uses the boarding replay with stand-in travelers and studio lighting.
+
+![Platform view](M13-Platform77.jpg)
+
 ## M13 · Back at street level
 
 A passenger steps out of the return lift and into the subway lobby. The station geometry and signs come from the checked 0.6.76 archive. The passenger and luggage positions come from a 60 Hz replay with a stand-in character.
