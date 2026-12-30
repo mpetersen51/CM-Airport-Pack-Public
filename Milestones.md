@@ -4,7 +4,7 @@ Starting point **0.6.28**. M numbers track player outcomes across releases. A bu
 
 ## Status and sequence
 
-The [0.6.59 checkpoint log](Progress.md) and [offline report](Review/Offline-0.6.59.txt) cover the private test package. See the [latest images](Screenshots/Checkpoints.md) and [development changes](#work-after-0658). M14 still needs a live session.
+The [0.6.59 checkpoint log](Progress.md) and [offline report](Review/Offline-0.6.59.txt) cover the private test package. See the [latest images](Screenshots/Checkpoints.md) and [development changes](#work-after-0659). M14 still needs a live session.
 
 | ID | Player outcome | Depends on | Status |
 | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ M13 and M14 apply across the pack, including M15–M19. Dependencies describe th
 | M10–M12 | Reconcile store and city accounts. Check rotated construction, undo, bulldozing and obstructions. Cause a closure, dispatch responders and verify recovery. |
 | M13–M14 | Repeat the scenario on the regular package, save after construction, reload twice and measure busy-day frame time and memory with and without other mods. |
 | M15–M16 | Walk the different terminal floors. Inspect equipment, cargo loaders, control surfaces, wheel contact, winter operations and pavement joins. The designs use shared modules at game scale. |
-| M17 | Confirm the new boarding paths and the underground icon in CM. Link a hall without departures to an adjacent hall with a flight. Repeat with an intermediate stop and a queue in both directions. Then connect the Sky tram to a subway at a shared main hall. Close the second line while the first train is moving and check the alternate route. Match the CM passenger ticket before and after the ride and confirm the correct model crosses both doors. Other riders sample service loads. Test a full car and a closure. Check vehicles against parking and pickups. Recheck underground and elevated routes after editing stops. |
+| M17 | Use Find rider in mixed and CM only modes to confirm camera framing, boarding paths and the underground icon in CM. Link a hall without departures to an adjacent hall with a flight. Repeat with an intermediate stop and a queue in both directions. Then connect the Sky tram to a subway at a shared main hall. Close the second line while the first train is moving and check the alternate route. Match the CM passenger ticket before and after the ride and confirm the correct model crosses both doors. Other riders sample service loads. Test a full car and a closure. Check vehicles against parking and pickups. Recheck underground and elevated routes after editing stops. |
 | M18 | Verify all eight specialist programs alongside public flights. Remove and restore a required facility and check single payment. For cargo, match an intake label to the departure board after settlement. Save before daily close and verify the register after reload. The belts display representative parcels. |
 | M19 | Check gate calls, languages, staff, sound isolation and changing displays during live operations and at night. |
 
@@ -77,6 +77,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M13 | Audit staged milestone photos and test both belts at full display capacity | 13 stands, 26 checked bags, reverse delivery and 728 board comparisons. The [Sydney peak view](Screenshots/M13-Peak.jpg) records the exposed sign obstruction. Verified staged tracking and pictures against the three preceding commits. | The hanging artwork needs clearance above upper reclaim signs under M15. Live crowd load and frame times remain open under M14. |
 | M15 | Clear the hanging artwork above international reclaim signs and allow for ceiling fixtures | 729 folded birds across 27 halls. Minimum vertical gaps of 0.70 m above signs and 0.96 m below the modeled roof. Full offline suite and 18 references passed. [Sydney](Screenshots/M15-Peak.jpg) · [Washington Dulles](Screenshots/M15-Dulles.jpg) | Fixes the M13 sign obstruction. Measured wing vertices against the modeled roof and sign heights. Player camera and lighting remain under M14. |
 | M13 | Package Airport Pack 0.6.59 with baggage delivery and reclaim displays | The private build and [offline results](Review/Offline-0.6.59.txt) cover 27 historical save writers, 36 timed runs and 13 previews. [Return cart close-up](Screenshots/M13-Return.jpg). | Live validation in a populated city remains open under M14. |
+
+## Work after 0.6.59
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M17 | Find a Sky tram or Subway passenger at the doors | 75,118 sampled frames in both demand modes, three lines with the same fixture ticket in both directions, 96 closures and 1,024 transfer arrivals. Full offline suite and 18 assembly checks passed. [Boarding](Screenshots/M17-FindTram.jpg) · [Leaving](Screenshots/M17-FindSubway.jpg) | Development change after 0.6.59. Camera moves once. Native appearance and UI framing require M14. |
 
 ## 0.6.59 offline checkpoints
 

@@ -2,6 +2,18 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M17 · Finding the passenger at the door
+
+The two close-ups use the ticket chosen by **Find rider** during a simulated connection. The locator uses the same platform and car positions as the moving actors. The camera angles here were chosen for the offline renders. The in-game button moves the camera once and leaves the viewing angle to you.
+
+**Sky tram boarding**
+
+![Ticket holder boarding the Sky tram through an open door](M17-FindTram.jpg)
+
+**Subway exit**
+
+![The same ticket holder stepping out onto the underground platform](M17-FindSubway.jpg)
+
 ## M13 · Airport Pack 0.6.59
 
 Eight cases are on the way back from stand A2. This close-up uses the same 18-second frame as the [wide view](M07-Reclaim.jpg). The case shells and tags use the opaque finish from the mod.
