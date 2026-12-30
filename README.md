@@ -1,12 +1,12 @@
 # Airport Pack
 
-**[Browse all 1,852 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,853 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
 Build from a local flying club to an international hub. Explore 32 main terminals, tour the shops and compare aircraft on the ramp. The galleries distinguish staged game scenes, offline model renders and early design studies.
 
-[Latest offline previews](Screenshots/Checkpoints.md) · [0.6.68 report](Review/Offline-0.6.68.txt)
+[Latest offline previews](Screenshots/Checkpoints.md) · [0.6.69 report](Review/Offline-0.6.69.txt)
 
 | Explore | Guides |
 | --- | --- |
@@ -29,9 +29,13 @@ With no construction tool active, click the aircraft itself to see its flight st
 
 Build an airport in **Citystate Metropolis**, from a flying club with a single runway to a hub with widebody gates and international arrivals. Open **Roads → Airport Pack** and choose from **262 modules**, **68 aircraft** and **three complete layouts**. Add a hall, extend a concourse or attach another gate as your city grows.
 
-**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.68.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.69.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
-### In development after 0.6.68
+### Private test build 0.6.69
+
+**Use a copy of your city.** Layout format 30 is unchanged from 0.6.68. Earlier versions cannot open it. The package was checked offline. Live verification is pending under M14.
+
+[Boarding the shuttle](Screenshots/M13-Platform69.jpg) · [Offline checks](Review/Offline-0.6.69.txt) · [Test plan](Milestones.md#outstanding-work)
 
 - [Watch doors on linked lines](Screenshots/M17-Watch.jpg) · Open Tram ticker and choose Watch doors to frame a linked Sky tram or subway doorway. The camera favors a tracked passenger and shows their ticket. Selecting a subway from the surface list switches to the rail view.
 

@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M13 · Airport Pack 0.6.69
+
+Offline replay of passengers boarding a standalone shuttle. The train and platform come from the packaged assembly. The passengers are stand-ins for the in-game models.
+
+![Boarding the shuttle](M13-Platform69.jpg)
+
 ## M16 · Placed aircraft liveries
 
 Offline render of two A320s from the same reloaded layout. The near aircraft carries Pacific paint and AP-0157A. The far aircraft carries Cardinal paint and AP-9999A. The labels use the model attachment points and a substitute font.
