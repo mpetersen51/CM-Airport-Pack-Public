@@ -26,7 +26,7 @@ The [0.6.61 checkpoint log](Progress.md) and [offline report](Review/Offline-0.6
 | M16 | Weather, aircraft systems and airfield construction | M06, M07 | Offline scenarios passed in 0.6.61. See scope below and M14 |
 | M17 | Ground access, parking and transit networks | M09, M10 | Subway platform walks and ticket tracking passed offline after 0.6.61. Live confirmation pending under M14 |
 | M18 | Eight specialist airport types | M05, M07, M10 | Offline scenarios passed in 0.6.61. See scope below and M14 |
-| M19 | Sound, staff, retail activity and flight information | M05, M11 | Offline scenarios passed in 0.6.61. See scope below and M14 |
+| M19 | Sound, staff, retail activity and flight information | M05, M11 | Flight-specific calls and board highlights passed offline after 0.6.61. Live listening pending under M14 |
 
 M13 and M14 apply across the pack, including M15–M19. Dependencies describe the checks needed for completion. Implementation can proceed across the workstreams together.
 
@@ -102,6 +102,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | --- | --- | --- | --- |
 | M04 | Share both Sky tram station lifts with step-free ticket holders | 128 trips at four frame rates in both directions, cancellation and queue recovery, 640 player rides and 1,024 arrivals across 16 lines. [Upper landing](Screenshots/M04-Accessible.jpg) · [Street exit](Screenshots/M04-Arrival.jpg) | Development after 0.6.61. M14 still needs a live ride alongside CM residents. |
 | M17 | Follow subway passengers between lift lobbies and reserved train doors | 128 journeys and 626,564 platform positions in both directions at four frame rates. Removed tunnel trim floating over the walking lane. Checked spacing, seat and lift clearance, camera coordinates, 96 disruption replays and both 1,024-transfer runs. [Platform entry](Screenshots/M17-SubwayIn.jpg) · [Train exit](Screenshots/M17-SubwayOut.jpg) | Development after 0.6.61. Subway walks stop at the lobby. M14 still needs live cutaway and camera checks. |
+| M19 | Announce the flight and gate and highlight the active departure | 384 spoken combinations across 24 airlines and four language settings. Matched 42 embedded speech fragments and checked 32 board pages. Standard calls took at most 7.25 s. [Gate change](Screenshots/M19-Gate.jpg) · [Boarding](Screenshots/M19-Boarding.jpg) | Development after 0.6.61. Verify intelligibility, overlap and throughput during live multilingual operations under M14. |
 
 ## 0.6.61 offline checkpoints
 

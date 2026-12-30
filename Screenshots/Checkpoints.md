@@ -2,6 +2,18 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M19 · Departure calls at Indianapolis
+
+The two offline renders use the terminal model and the board layout exported by the development tests after 0.6.61. The timetable is a test fixture. Each view shows the same departure to Chicago O’Hare.
+
+**Gate change** — the header announces the move to G10B while the row keeps the current stand status. The airline and flight number play before the new gate.
+
+![Indianapolis departure board with the flight to Chicago highlighted at G10B](M19-Gate.jpg)
+
+**Boarding** — the Spanish board shows group one. The English announcement gives the flight and gate, followed by the Spanish boarding message.
+
+![Spanish boarding call for the same flight on the Indianapolis board](M19-Boarding.jpg)
+
 ## M17 · Subway platform walks
 
 In the 60 Hz offline replay, ticket 1 wears teal and pulls a dark suitcase. These Blender cutaways show the platform fixtures and passenger positions from the development build after 0.6.61.
