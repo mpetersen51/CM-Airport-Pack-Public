@@ -288,6 +288,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M10 | Open Accounts → Contracts to see expected daily income, eligible jobs and capacity warnings for all eight specialist programs. | [Contract income](Screenshots/M10-Handoff.jpg). Matched 1,716 forecasts to settlement, including four freight carriers and repeated facilities. Checked the delivery hall amount against the district forecast. | Included in 0.6.82. Live verification pending under M14. |
 | M13 | Verify the 0.6.82 archive and daily contract estimates | [Test flight](Screenshots/M13-Flight82.jpg). 16 specialist districts across two reloads, $1,096 once and zero on repeat. Archive checks, 52 historical writers, 15 save formats and 137 preview hashes. | Live checks pending under M14. |
 
+## Work after 0.6.82
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M17 | Passengers now reserve the train side that connects both walking routes. They can switch between a lift and stairs when one approach is blocked. | [Open platform access](Screenshots/M17-ClearLift.jpg). [Stairs at arrival](Screenshots/M17-ClearStairs.jpg) and [Subway lift](Screenshots/M17-OpenLobby.jpg). Tracked 32 Sky tram and 96 subway transfers with partial closures, plus four mixed queues. Passengers wait for a usable door. A missing outdoor section still uses estimated time when no side connects both walks. | Development after 0.6.82. Live verification pending under M14. |
+
 ## 0.6.82 offline checkpoints
 
 [Results](Review/Offline-0.6.82.txt) · [Test flight](Screenshots/M13-Flight82.jpg)

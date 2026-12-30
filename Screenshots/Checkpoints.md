@@ -190,6 +190,16 @@ Offline replay after a 787 test flight. The delivery hall shows an expected $245
 
 ![Contract income](M10-Handoff.jpg)
 
+## M17 · Open platform access
+
+Offline replay with one open approach. The same ticket uses the Sky tram lift at departure and the stairs at the receiving hall. A second scenario blocks one subway exit. Travelers board on the side that leads to the open lift.
+
+![Same passenger at the destination stair](M17-ClearStairs.jpg)
+
+![Subway entry on the open side](M17-OpenLobby.jpg)
+
+![Open platform access](M17-ClearLift.jpg)
+
 ## M13 · Test flight
 
 Offline render using the 0.6.82 delivery hall from the verified package and the simulated 787 inspection. The reserved flight earns its fee only after return and daily close.

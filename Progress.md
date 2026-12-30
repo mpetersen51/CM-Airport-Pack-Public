@@ -613,3 +613,9 @@ Use a city copy. This package retains layout 31 and requires live validation und
 [Offline report](Review/Offline-0.6.82.txt) · [Release checks](Milestones.md#0682-offline-checkpoints) · [Test flight](Screenshots/M13-Flight82.jpg)
 
 Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
+
+## Work after 0.6.82
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M17 | Passengers now reserve the train side that connects both walking routes. They can switch between a lift and stairs when one approach is blocked. | [Open platform access](Screenshots/M17-ClearLift.jpg). [Stairs at arrival](Screenshots/M17-ClearStairs.jpg) and [Subway lift](Screenshots/M17-OpenLobby.jpg). Tracked 32 Sky tram and 96 subway transfers with partial closures, plus four mixed queues. Passengers wait for a usable door. A missing outdoor section still uses estimated time when no side connects both walks. | Development after 0.6.82. Live verification pending under M14. |
