@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,863 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,864 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -32,6 +32,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.71.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 ### In development after 0.6.71
+
+- [Walk both ends of the airport shuttle](Screenshots/M11-ShuttleStairs.jpg) · Select Walk platform A or Walk platform B on the 160 m airport shuttle. A ground crossing joins the two covered stairways at each end. Handrails and glass flank each flight.
 
 - [Follow a rail passenger](Screenshots/M17-RailWalk.jpg) · Find rider follows a ticket through the Rail interchange entrance, along the ramp, into the car and back to the curb at the receiving end. Both the signs and the shuttle panel use platform numbers.
 

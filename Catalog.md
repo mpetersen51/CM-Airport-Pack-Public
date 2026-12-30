@@ -258,7 +258,7 @@ The three airport sets combine the individual models below. Sizes include overha
 | Terminals | Curbside waiting island | 16.0 × 3.8 | 300 |  |
 | Border | Gate boarding desk | 3.2 × 0.9 | 36 |  |
 | Support | Apron fuel point | 5.0 × 4.0 | 168 |  |
-| Terminals | Airport shuttle line 160 m | 160.0 × 13.0 | 3236 |  |
+| Terminals | Airport shuttle line 160 m | 160.0 × 13.0 | 11348 |  |
 | Ramp | Airport express tram | 16.8 × 3.2 | 14128 |  |
 | Airfield | Field beacon | 1.8 × 1.8 | 144 |  |
 | Terminals | Grand departures hall | 56.3 × 56.3 | 52706 |  |

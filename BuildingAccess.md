@@ -88,6 +88,7 @@ See the [main terminal atlas](FloorAtlas.svg) for the separate 34 passenger hall
 | Airport hotel annex | `suites` | 0.11 | 28.50 × 19.50 | 786 | Connected |
 | Rescue vehicle bay | `rescuebay` | 0.08 | 15.00 × 18.00 | 387 | Connected |
 | Ground equipment bay | `gse` | 0.08 | 25.50 × 24.00 | 788 | Connected |
+| Airport shuttle line 160 m | `apm` | 0.03 | 46.50 × 12.00 | 506 | Connected |
 | Grand departures hall | `vault` | 5.01 | 54.00 × 22.50 | 2055 | Connected |
 | International arrivals hall | `welcome` | 5.01 | 54.00 × 22.50 | 2055 | Connected |
 | Security atrium | `screening` | 5.01 | 54.00 × 22.50 | 2055 | Connected |

@@ -20,6 +20,12 @@ The replay shows the same three ticket holders boarding at platform 1 and steppi
 
 ![Leaving at platform 2](M17-RailExit.jpg)
 
+## M11 · Walk both ends of the airport shuttle
+
+Offline exterior view of the mirrored entrances at platform B. The three flights on each side give walking access from the street. These are stairs only.
+
+![Walk both ends of the airport shuttle](M11-ShuttleStairs.jpg)
+
 ## M13 · Airport Pack 0.6.69
 
 Offline replay of passengers boarding a standalone shuttle. The train and platform come from the packaged assembly. The passengers are stand-ins for the in-game models.
