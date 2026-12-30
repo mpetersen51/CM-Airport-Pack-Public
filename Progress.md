@@ -293,3 +293,9 @@ Each entry describes the work verified at that checkpoint. Partial milestones st
 | M11 | Open both elevated tram stairwells and clear the path to the platforms | 990 mesh probes across 96 treads, landings and both boarding lanes. Minimum headroom 2.79 m. [Platform](Screenshots/M11-Stairs.jpg) and [street entrance](Screenshots/M11-Entrance.jpg). | Offline geometry only. Native stair routing and the view in CM remain unverified. |
 | M17 | Animate both elevated station lifts and the full walk between street and platform | 29,880 frames at four rates. Both cabins stop before opening. 64 door probes and 24 shaft probes passed. [Steps](Screenshots/M17-Ascent.jpg), [platform](Screenshots/M17-Landing.jpg) and [street](Screenshots/M17-Street.jpg). Full suite and 18 assembly checks passed. | Local riders animate the route in mixed mode and add no tickets. Check the live models and transfer timing under M14. |
 | M13 | Airport Pack 0.6.57 private test package and [new platform view](Screenshots/M13-Sky.jpg) | [Offline report](Review/Offline-0.6.57.txt). All 25 save writers, 12 formats, 250 damaged fixtures, 18 references, 333 selections and 36 timed runs checked. District median 121.8 ms against 121.6 ms on 0.6.56. | Staged five files and 18 images locally. No installation or Steam upload. M14 still requires a populated city, regular save and reload, and a frame time and memory comparison. |
+
+## Work after 0.6.57
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M09 | Show only tracked transit riders and matching ticker messages in CM only mode | Three lines, both directions and live demand switches in the offline replay. 75,118 frames across four services, full suite and 18 references passed. [Sky tram](Screenshots/M09-Boarding-CM.jpg) and [subway](Screenshots/M17-Arrival-CM.jpg). | Native rigs require M14. Shuttle and Rail interchange have only sample riders and run empty in CM only. |

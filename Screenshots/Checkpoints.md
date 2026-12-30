@@ -2,6 +2,16 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M09 · One ticket across three lines
+
+A test traveler in CM only boards the Sky tram. The connection closes, so the traveler changes lines at a shared hall and leaves the subway at the hall with a departure. The two images use the same stand-in and ticket. The test supplies the positions and verifies that switching demand mode never changes the assigned seat. These changes follow the 0.6.57 test package.
+
+![One tracked traveler stepping into a Sky tram](M09-Boarding-CM.jpg)
+
+![The same traveler leaving the subway](M17-Arrival-CM.jpg)
+
+Compare the [mixed boarding view](M09-Boarding.jpg) with [mixed arrivals](M17-Arrival.jpg). The extra travelers illustrate service demand.
+
 ## M13 · Airport Pack 0.6.57
 
 This wide view brings together the stair and boarding tests. The station rider uses the lift and stair animation. The group at the tram comes from the transfer stress test. Only the transfer tickets contribute to the arrival total.

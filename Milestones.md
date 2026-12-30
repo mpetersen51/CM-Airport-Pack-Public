@@ -59,6 +59,12 @@ Use a new city or a copy of a populated city. Keep the original untouched. Relea
 
 Keep the public showcase limited to images, guides and reports. This checklist records a recommendation, without distributing a beta build.
 
+## Work after 0.6.57
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M09 | Show only tracked transit riders and matching ticker messages in CM only mode | Three lines, both directions and live demand switches in the offline replay. 75,118 frames across four services, full suite and 18 references passed. [Sky tram](Screenshots/M09-Boarding-CM.jpg) and [subway](Screenshots/M17-Arrival-CM.jpg). | Native rigs require M14. Shuttle and Rail interchange have only sample riders and run empty in CM only. |
+
 ## 0.6.57 offline checkpoints
 
 [Results](Review/Offline-0.6.57.txt) · [Station preview](Screenshots/M13-Sky.jpg)
