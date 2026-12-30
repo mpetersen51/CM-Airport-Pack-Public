@@ -164,6 +164,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | ID | Changes | Offline coverage | Remaining |
 | --- | --- | --- | --- |
 | M16 | All 54 Aircraft designs get an individual registration. Select a parked plane to cycle seven finishes and set an unused number from 0001 to 9999. Special flights retain their original markings. | [Placed aircraft liveries](Screenshots/M16-Paint.jpg). Checked all 54 models, duplicate placement, number conflicts, allocation during a simulated circuit and a save round trip. | Development after 0.6.67. Live verification pending under M14. |
+| M17 | The Rail interchange and Airport shuttle line 160 m run independently of runway jobs. Open Tram ticker and riders for automatic platform calls, presets, custom text and Find rider. Standalone riders are samples and stay hidden in CM-only mode. | [Standalone shuttle signs and riders](Screenshots/M17-Shuttle.jpg). Checked signs at both ends at four frame rates. The four transit models passed 75,118 sampled frames, 392 entries and 320 exits. | Development after 0.6.67. Live verification pending under M14. |
 
 ## 0.6.67 offline checkpoints
 

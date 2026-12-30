@@ -8,6 +8,12 @@ Offline render of two A320s from the same reloaded layout. The near aircraft car
 
 ![Placed aircraft liveries](M16-Paint.jpg)
 
+## M17 · Standalone shuttle signs and riders
+
+Offline render of the 160 m shuttle at platform A. The IND EXPRESS sign uses the cab font atlas. The open doors and sample riders show a simulated boarding frame.
+
+![Standalone shuttle signs and riders](M17-Shuttle.jpg)
+
 ## M13 · Airport Pack 0.6.67
 
 The packaged audio check rejects a closer kitchen one floor away and keeps a nearby source on the current floor. This offline counter view uses the pack’s shop mesh and stand-in figures. The audible result still needs a live walkthrough.

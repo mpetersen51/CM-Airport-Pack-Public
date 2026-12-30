@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,842 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,843 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -32,6 +32,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.67.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 ### In development after 0.6.67
+
+- [Standalone shuttle signs and riders](Screenshots/M17-Shuttle.jpg) · The Rail interchange and Airport shuttle line 160 m run independently of runway jobs. Open Tram ticker and riders for automatic platform calls, presets, custom text and Find rider. Standalone riders are samples and stay hidden in CM-only mode.
 
 - [Placed aircraft liveries](Screenshots/M16-Paint.jpg) · All 54 Aircraft designs get an individual registration. Select a parked plane to cycle seven finishes and set an unused number from 0001 to 9999. Special flights retain their original markings.
 
@@ -182,7 +184,7 @@ The [milestone checklist](Milestones.md#outstanding-work) lists what still needs
 
 Select a Sky tram or Subway line under **Transit → Tram ticker**. Automatic shows the next destination and switches to the current stop while the doors are open. Both cabs share the same message. Choose Terminal link, Baggage claim, Parking, All gates or Airport express, or type up to 48 characters and press **Apply**. Use plain English letters, numbers and punctuation. An empty message restores automatic service. Use **Find tram** to return to the train.
 
-Each connected line keeps its own choice in the city save. Walkways have no sign. The standalone station and shuttle displays read AIRPORT EXPRESS. The new 1.435 m track gauge runs under both end platforms.
+Each connected line keeps its own choice in the city save. Walkways have no sign. For the Rail interchange or Airport shuttle line 160 m, select **Tram ticker and riders** in the building panel. Automatic calls platforms A and B. Choose a preset or type up to 48 characters, then press Apply. Clear the message to restore automatic calls. **Find rider** points to a sample passenger. The standalone shuttle runs whenever the building is open, even without runway jobs. CM-only districts hide sample riders. Use a linked line to carry tracked passengers. The new 1.435 m track gauge runs under both end platforms.
 
 ### Freight operations in 0.6.57
 
