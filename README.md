@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,851 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,852 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -32,6 +32,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.68.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 ### In development after 0.6.68
+
+- [Watch doors on linked lines](Screenshots/M17-Watch.jpg) · Open Tram ticker and choose Watch doors to frame a linked Sky tram or subway doorway. The camera favors a tracked passenger and shows their ticket. Selecting a subway from the surface list switches to the rail view.
 
 - [Board after service returns](Screenshots/M08-Rebook.jpg) · A passenger waiting at the door now keeps the reservation if a detour works. If the last onward connection closes, the passenger waits at the original hall and retries with the same ticket when service returns.
 

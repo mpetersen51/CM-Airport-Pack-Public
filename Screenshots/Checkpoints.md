@@ -46,6 +46,12 @@ Offline render from the recovery replay. The passenger boards at the original ha
 
 ![Board after service returns](M08-Rebook.jpg)
 
+## M17 · Watch doors on linked lines
+
+Offline render of the selected subway doorway. The passenger is leaving at an alternate stop after a platform closure.
+
+![Watch doors on linked lines](M17-Watch.jpg)
+
 ## M13 · Airport Pack 0.6.68
 
 The IND Express opens its doors at the platform. This offline render uses the packaged car, door geometry and sign atlas with sample passengers from the standalone shuttle replay. Passenger models illustrate the simulated positions.
