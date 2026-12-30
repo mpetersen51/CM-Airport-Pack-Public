@@ -2,7 +2,7 @@
 
 [Showcase](../README.md) · [Terminal guide](../Review/Terminal-Architecture-32/README.md) · [Scenes by version](../Screenshots/README.md)
 
-Browse 1,836 images. Each page has at most 24 previews. Select a preview to view the full image. The collection includes game captures, offline renders, plan drawings, interface icons and separate concept studies.
+Browse 1,837 images. Each page has at most 24 previews. Select a preview to view the full image. The collection includes game captures, offline renders, plan drawings, interface icons and separate concept studies.
 
 | Collection | Images | Pages |
 | --- | ---: | --- |
@@ -11,7 +11,7 @@ Browse 1,836 images. Each page has at most 24 previews. Select a preview to view
 | Aircraft | 68 | [1–24](Gallery-03.md) [25–48](Gallery-04.md) [49–68](Gallery-05.md) |
 | Asset gallery | 299 | [1–24](Gallery-06.md) [25–48](Gallery-07.md) [49–72](Gallery-08.md) [73–96](Gallery-09.md) [97–120](Gallery-10.md) [121–144](Gallery-11.md) [145–168](Gallery-12.md) [169–192](Gallery-13.md) [193–216](Gallery-14.md) [217–240](Gallery-15.md) [241–264](Gallery-16.md) [265–288](Gallery-17.md) [289–299](Gallery-18.md) |
 | Terminal architecture | 181 | [1–24](Gallery-19.md) [25–48](Gallery-20.md) [49–72](Gallery-21.md) [73–96](Gallery-22.md) [97–120](Gallery-23.md) [121–144](Gallery-24.md) [145–168](Gallery-25.md) [169–181](Gallery-26.md) |
-| Scenes and close-ups | 393 | [1–24](Gallery-27.md) [25–48](Gallery-28.md) [49–72](Gallery-29.md) [73–96](Gallery-30.md) [97–120](Gallery-31.md) [121–144](Gallery-32.md) [145–168](Gallery-33.md) [169–192](Gallery-34.md) [193–216](Gallery-35.md) [217–240](Gallery-36.md) [241–264](Gallery-37.md) [265–288](Gallery-38.md) [289–312](Gallery-39.md) [313–336](Gallery-40.md) [337–360](Gallery-41.md) [361–384](Gallery-42.md) [385–393](Gallery-43.md) |
+| Scenes and close-ups | 394 | [1–24](Gallery-27.md) [25–48](Gallery-28.md) [49–72](Gallery-29.md) [73–96](Gallery-30.md) [97–120](Gallery-31.md) [121–144](Gallery-32.md) [145–168](Gallery-33.md) [169–192](Gallery-34.md) [193–216](Gallery-35.md) [217–240](Gallery-36.md) [241–264](Gallery-37.md) [265–288](Gallery-38.md) [289–312](Gallery-39.md) [313–336](Gallery-40.md) [337–360](Gallery-41.md) [361–384](Gallery-42.md) [385–394](Gallery-43.md) |
 | Terminal plans | 34 | [1–24](Gallery-44.md) [25–34](Gallery-45.md) |
 | Studies and details | 39 | [1–24](Gallery-46.md) [25–39](Gallery-47.md) |
 | Model studies | 119 | [1–24](Gallery-48.md) [25–48](Gallery-49.md) [49–72](Gallery-50.md) [73–96](Gallery-51.md) [97–119](Gallery-52.md) |

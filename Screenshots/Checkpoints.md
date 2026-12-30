@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M19 · Kitchen and cleaning sounds
+
+Offline render of a lower concourse food counter with stand-in figures. The audio tests check which source would play. Listening through the game mixer still needs a walkthrough.
+
+![Kitchen and cleaning sounds](M19-Kitchen.jpg)
+
 ## M13 · Airport Pack 0.6.66
 
 The offline replay shows the other end of the sky tram during boarding. The eight ticketed riders occupy four doorways on each side. This render uses stand-in passenger models. The archive checks include the packed timing code, geometry, announcements and luggage sounds.

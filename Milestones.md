@@ -149,6 +149,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M14 | Add an optional 30-second performance test to Overview. Report whole-game frame times and separate memory readings in the panel and local log. | [Sydney reclaim](Screenshots/M14-FrameTrial.jpg). Synthetic checks at five rates covered frame percentiles, long frames, interrupted samples and bounded storage. No game measurements taken. | Development after 0.6.65. Live M14 verification remains open, including paired runs with and without other mods. |
 | M13 | Package 0.6.66 with the boarding notice, floor-aware locator, tram counts and local performance panel. | [Tram boarding](Screenshots/M13-Doors66.jpg) and [offline results](Review/Offline-0.6.66.txt). Verified five archive files, 1,685,684 triangles, 1,800 synthetic frames, 36 historical writers, 72 timing runs and 66 preview hashes. | Private and unlinked. M14 still needs populated-city and regular installation tests. |
 
+## Work after 0.6.66
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M19 | Nearby kitchens and cleaning machines play on the listener's floor. Changing levels cuts off the previous floor's work sounds. | [Kitchen and cleaning sounds](Screenshots/M19-Kitchen.jpg). 24 combinations of source and listener heights on 5.44 m and 6 m floor spacings, with distance and nearest-source checks. | Development after 0.6.66. Live verification pending under M14. |
+
 ## 0.6.66 offline checkpoints
 
 [Results](Review/Offline-0.6.66.txt) · [Sky tram doors](Screenshots/M13-Doors66.jpg)
