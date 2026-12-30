@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M13 · Airport Pack 0.6.66
+
+The offline replay shows the other end of the sky tram during boarding. The eight ticketed riders occupy four doorways on each side. This render uses stand-in passenger models. The archive checks include the packed timing code, geometry, announcements and luggage sounds.
+
+![Boarding the far car of a sky tram with a rolling case](M13-Doors66.jpg)
+
 ## M14 · Performance test location
 
 Sydney's upper baggage claim gives testers a repeatable view. Center the camera on belt 02 with bags circulating and the international sign visible. This offline render shows where to take a future measurement.

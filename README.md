@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,835 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,836 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -29,9 +29,11 @@ With no construction tool active, click the aircraft itself to see its flight st
 
 Build an airport in **Citystate Metropolis**, from a flying club with a single runway to a hub with widebody gates and international arrivals. Open **Roads → Airport Pack** and choose from **262 modules**, **68 aircraft** and **three complete layouts**. Add a hall, extend a concourse or attach another gate as your city grows.
 
-**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.65.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+**[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.66.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
-### In development after 0.6.65
+### Private test build 0.6.66
+
+[See boarding at the far end of the tram](Screenshots/M13-Doors66.jpg). All four updates below are in the private package. The [live acceptance checklist](Milestones.md#outstanding-work) remains open.
 
 - **M14** · Choose **Overview → Performance test** for an optional 30-second measurement. [Sydney baggage claim](Screenshots/M14-FrameTrial.jpg) is one suggested camera position. Results cover the entire game and stay local.
 - **M17** · The tram and subway panels show passengers [boarding](Screenshots/M17-BoardCounts.jpg) and [getting off](Screenshots/M17-DoorCounts.jpg) at the last stop. CM tickets and sample riders have separate counts.
