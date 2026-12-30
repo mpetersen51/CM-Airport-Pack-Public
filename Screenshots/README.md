@@ -1,5 +1,30 @@
 # Citystate Metropolis screenshots
 
+## Propeller aircraft
+
+[See all 16 aircraft and five before-and-after comparisons](Propellers.md) · Earlier meshes for [King Air](Previous-king.jpg), [water bomber](Previous-scooper.jpg), [SkyCourier](Previous-408.jpg), [Skyhawk](Previous-172.jpg) and [Twin Otter](Previous-dhc6.jpg).
+
+These offline Blender renders use the exported Airport Pack meshes, including the close-up wheels. Lighting, concrete and water are studio surfaces. The paint schemes are fictional. Individual reference photographs show the aircraft families and may depict different production options. Open a model by name to see the full-size render.
+
+| Airport Pack render | Engines × blades each | Features to look for | Reference |
+|---|---|---|---|
+| [Cessna 172 Skyhawk](Prop-172.jpg) | 1 × 2 | High wing, lift struts, entry steps and wheel fairings | [Photograph](https://commons.wikimedia.org/wiki/File:Cessna_172S_Skyhawk_SP%2C_Private_JP6817606.jpg) · [Aircraft data](https://cessna.txtav.com/en/piston/cessna-skyhawk) |
+| [Piper Archer](Prop-pa28.jpg) | 1 × 2 | Low wing, three side panes and tapered wheel pants | [Photograph](https://commons.wikimedia.org/wiki/File:Piper_PA-28-181_Archer_TX_%28N481A%2C_cn_28-43747%29_%281-14-2026%29.jpg) · [Aircraft data](https://www.piper.com/wp-content/uploads/2024/03/2024_ArcherLX-web.pdf#page=3) |
+| [Cirrus SR22](Prop-sr22.jpg) | 1 × 3 | Curved windshield, two side panes and swept cabin stripe | [Photograph](https://commons.wikimedia.org/wiki/File:SR22-G5.jpg) · [Aircraft data](https://cirrusaircraft.com/wp-content/uploads/2024/01/International_SR22_PriceList_2026.pdf#page=4) |
+| [Grand Caravan EX](Prop-208.jpg) | 1 × 3 | Extended cabin, ventral pod, rear cargo door and fixed gear | [Photograph](https://commons.wikimedia.org/wiki/File:Cessna_208B_Grand_Caravan_PH-PPS_take_off_at_Teuge_07March2009.jpg) · [Aircraft data](https://cessna.txtav.com/en/turboprop/grand-caravan-ex) |
+| [Pilatus PC-12](Prop-pc12.jpg) | 1 × 5 | NGX-style long nose, side exhausts, aft cargo hatch and winglets | [Photograph](https://commons.wikimedia.org/wiki/File:VH-FMM_Pilatus_PC-12-47E_Factory_Demonstrator_%286485866531%29.jpg) · [Aircraft data](https://oldwww.pilatus-aircraft.com/data/news/AOPA-PILOT-Article-PC-12-NGX-Pilatus-Aircraft-Ltd.pdf#page=7) |
+| [King Air 350](Prop-king.jpg) | 2 × 4 | Round windows, extended nacelles, paired main wheels and winglets | [Photograph](https://commons.wikimedia.org/wiki/File:Beech_b300_kingair_350_m-five_arp.jpg) · [Aircraft data](https://dh0f9za0kua5m.cloudfront.net/uploads/2019/07/Fixed-wing-Beechcraft-KA350i.pdf#page=8) |
+| [DHC-6 Twin Otter](Prop-dhc6.jpg) | 2 × 3 | Braced wing, fixed main gear, low tailplane and cockpit doors | [Photograph](https://commons.wikimedia.org/wiki/File:WinAir_De_Havilland_Canada_DHC-6-300_Twin_Otter_Breidenstein.jpg) · [Aircraft data](https://dehavilland.com/twin-otter/) |
+| [ATR 42-600](Prop-atr42.jpg) | 2 × 6 | Short cabin, belly gear fairings and high tailplane | [Photograph](https://commons.wikimedia.org/wiki/File:ATR_42-600.jpg) · [Aircraft data](https://www.atr-aircraft.com/wp-content/uploads/2020/07/Factsheets_-_ATR_42-600.pdf#page=1) |
+| [ATR 72-600](Prop-atr72.jpg) | 2 × 6 | Stretched passenger cabin, longer wing and aft entry | [Photograph](https://commons.wikimedia.org/wiki/File:ATR_72-600_-_50505204912.jpg) · [Aircraft data](https://www.atr-aircraft.com/regional-mobility/regional-aircraft/atr-72-600/) |
+| [Dash 8-400](Prop-q400.jpg) | 2 × 6 | Long engine nacelles with tall main gear and six-blade discs | [Photograph](https://commons.wikimedia.org/wiki/File:AirCanadaExpressDash8-Q400C-GIJZ_YYJAugust2019.jpg) · [Aircraft data](https://dehavilland.com/wp-content/uploads/2025/01/DHC_Dash8_SpecSheet_v9_DIGITAL.pdf#page=1) |
+| [Diamond DA40 NG](Prop-da40.jpg) | 1 × 3 | Wraparound canopy, faired wheels and slim T-tail | [Photograph](https://commons.wikimedia.org/wiki/File:Diamond_DA-40NG.jpg) · [Aircraft data](https://www.diamondaircraft.com/fileadmin/diamondaircraft/documents/da40/DA40_NG_Product_Folder_2025_SCREEN.pdf#page=11) |
+| [Diamond DA62](Prop-da62.jpg) | 2 × 3 | Pointed nose, twin cowlings and wide cabin | [Photograph](https://commons.wikimedia.org/wiki/File:Diamond_Sky%2C_ES-KEN%2C_Diamond_DA-62_%2836833726330%29.jpg) · [Aircraft data](https://www.diamondaircraft.com/en/private-owners/aircraft/da62/tech-specs/) |
+| [ATR 72-600F](Prop-atrf.jpg) | 2 × 6 | Windowless freight cabin with hinged forward loading hatch outline | [Photograph](https://commons.wikimedia.org/wiki/File:ATR_72-600F_%28FREIGHTER%29.jpg) · [Aircraft data](https://www.atr-aircraft.com/regional-mobility/regional-aircraft/atr-72-600f-freighter/) |
+| [Cessna SkyCourier](Prop-408.jpg) | 2 × 4 | Freighter body, aft load door, strut-braced wings and fixed gear | [Photograph](https://commons.wikimedia.org/wiki/File:FedEx_Feeder_Cessna_408F_SkyCourier_N762FX.jpg) · [Aircraft data](https://cessna.txtav.com/en/turboprop/skycourier-freighter) |
+| [Island Twin on floats](Prop-floatplane.jpg) | 2 × 3 | Twin Otter airframe with stepped floats, trusses, rudders and ladders | [Photograph](https://commons.wikimedia.org/wiki/File:TMA_DHC-6_Twin_Otter_at_Velana_International_Airport%2C_May_2017.jpg) · [Aircraft data](https://dehavilland.com/wp-content/uploads/2025/09/DHC_Twin_Otter_GUARDIAN_Spec_Sheet_v14_DIGITAL.pdf#page=1) |
+| [Fire patrol water bomber](Prop-scooper.jpg) | 2 × 4 | CL-415-inspired stepped hull, wing floats, tail finlets and water doors | [Photograph](https://commons.wikimedia.org/wiki/File:Bombardier-415_%28cropped%29.JPG) · [Aircraft data](https://dehavilland.com/cl-415-2/) |
+
 ## Airport radars
 
 Offline Blender views of the five placeable meshes. The render uses studio lighting and a grass plane. Each site contributes to the district’s Airside score. The radars have obstruction lights and the exposed ASR-11 assembly turns. The protective enclosures stay still. The score is a simulation value. The towers do not ingest live weather or track aircraft independently.

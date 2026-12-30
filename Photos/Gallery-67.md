@@ -1,4 +1,4 @@
-# Earlier test scenes · 457–480
+# Earlier test scenes · 433–456
 
 [Photo index](README.md) · [Airport Pack](../README.md)
 
@@ -6,15 +6,15 @@ These staged scenes come from earlier test sessions. Layouts and controls can di
 
 | Preview | Preview |
 | --- | --- |
-| [![Entrance](../Archive/Session-19/Entrance.jpg)](../Archive/Session-19/Entrance.jpg)<br>Entrance · Session 19 | [![Live 1](../Archive/Session-21/Live-1.jpg)](../Archive/Session-21/Live-1.jpg)<br>Live 1 · Session 21 |
-| [![Live 2](../Archive/Session-21/Live-2.jpg)](../Archive/Session-21/Live-2.jpg)<br>Live 2 · Session 21 | [![A320](../Archive/Session-22/A320.jpg)](../Archive/Session-22/A320.jpg)<br>A320 · Session 22 |
-| [![AirportMenu](../Archive/Session-22/AirportMenu.jpg)](../Archive/Session-22/AirportMenu.jpg)<br>AirportMenu · Session 22 | [![Airside](../Archive/Session-22/Airside.jpg)](../Archive/Session-22/Airside.jpg)<br>Airside · Session 22 |
-| [![Arcade](../Archive/Session-22/Arcade.jpg)](../Archive/Session-22/Arcade.jpg)<br>Arcade · Session 22 | [![Arrivals](../Archive/Session-22/Arrivals.jpg)](../Archive/Session-22/Arrivals.jpg)<br>Arrivals · Session 22 |
-| [![BackToTolls](../Archive/Session-22/BackToTolls.jpg)](../Archive/Session-22/BackToTolls.jpg)<br>BackToTolls · Session 22 | [![Campus](../Archive/Session-22/Campus.jpg)](../Archive/Session-22/Campus.jpg)<br>Campus · Session 22 |
-| [![CheckIn](../Archive/Session-22/CheckIn.jpg)](../Archive/Session-22/CheckIn.jpg)<br>CheckIn · Session 22 | [![Club](../Archive/Session-22/Club.jpg)](../Archive/Session-22/Club.jpg)<br>Club · Session 22 |
-| [![District](../Archive/Session-22/District.jpg)](../Archive/Session-22/District.jpg)<br>District · Session 22 | [![DuskHall](../Archive/Session-22/DuskHall.jpg)](../Archive/Session-22/DuskHall.jpg)<br>DuskHall · Session 22 |
-| [![Expand](../Archive/Session-22/Expand.jpg)](../Archive/Session-22/Expand.jpg)<br>Expand · Session 22 | [![Facade](../Archive/Session-22/Facade.jpg)](../Archive/Session-22/Facade.jpg)<br>Facade · Session 22 |
-| [![Find747](../Archive/Session-22/Find747.jpg)](../Archive/Session-22/Find747.jpg)<br>Find747 · Session 22 | [![Gateway](../Archive/Session-22/Gateway.jpg)](../Archive/Session-22/Gateway.jpg)<br>Gateway · Session 22 |
-| [![Grand](../Archive/Session-22/Grand.jpg)](../Archive/Session-22/Grand.jpg)<br>Grand · Session 22 | [![Hub](../Archive/Session-22/Hub.jpg)](../Archive/Session-22/Hub.jpg)<br>Hub · Session 22 |
-| [![Lit](../Archive/Session-22/Lit.jpg)](../Archive/Session-22/Lit.jpg)<br>Lit · Session 22 | [![Menu Aircraft](../Archive/Session-22/Menu-Aircraft.jpg)](../Archive/Session-22/Menu-Aircraft.jpg)<br>Menu Aircraft · Session 22 |
-| [![Menu Expansion](../Archive/Session-22/Menu-Expansion.jpg)](../Archive/Session-22/Menu-Expansion.jpg)<br>Menu Expansion · Session 22 | [![Menu Gates](../Archive/Session-22/Menu-Gates.jpg)](../Archive/Session-22/Menu-Gates.jpg)<br>Menu Gates · Session 22 |
+| [![Underground](../Archive/Session-15/Underground.jpg)](../Archive/Session-15/Underground.jpg)<br>Underground · Session 15 | [![Waste](../Archive/Session-15/Waste.jpg)](../Archive/Session-15/Waste.jpg)<br>Waste · Session 15 |
+| [![Entrance](../Archive/Session-16/Entrance.jpg)](../Archive/Session-16/Entrance.jpg)<br>Entrance · Session 16 | [![Lighting 1](../Archive/Session-16/Lighting-1.jpg)](../Archive/Session-16/Lighting-1.jpg)<br>Lighting 1 · Session 16 |
+| [![Lighting 2](../Archive/Session-16/Lighting-2.jpg)](../Archive/Session-16/Lighting-2.jpg)<br>Lighting 2 · Session 16 | [![ShopReport](../Archive/Session-16/ShopReport.jpg)](../Archive/Session-16/ShopReport.jpg)<br>ShopReport · Session 16 |
+| [![Walk](../Archive/Session-16/Walk.jpg)](../Archive/Session-16/Walk.jpg)<br>Walk · Session 16 | [![Down 1](../Archive/Session-17/Down-1.jpg)](../Archive/Session-17/Down-1.jpg)<br>Down 1 · Session 17 |
+| [![Down 2](../Archive/Session-17/Down-2.jpg)](../Archive/Session-17/Down-2.jpg)<br>Down 2 · Session 17 | [![Entrance](../Archive/Session-17/Entrance.jpg)](../Archive/Session-17/Entrance.jpg)<br>Entrance · Session 17 |
+| [![Stop 1](../Archive/Session-17/Stop-1.jpg)](../Archive/Session-17/Stop-1.jpg)<br>Stop 1 · Session 17 | [![Stop 2](../Archive/Session-17/Stop-2.jpg)](../Archive/Session-17/Stop-2.jpg)<br>Stop 2 · Session 17 |
+| [![Stop 3](../Archive/Session-17/Stop-3.jpg)](../Archive/Session-17/Stop-3.jpg)<br>Stop 3 · Session 17 | [![Stop 4](../Archive/Session-17/Stop-4.jpg)](../Archive/Session-17/Stop-4.jpg)<br>Stop 4 · Session 17 |
+| [![Stop 6](../Archive/Session-17/Stop-6.jpg)](../Archive/Session-17/Stop-6.jpg)<br>Stop 6 · Session 17 | [![Up 1](../Archive/Session-17/Up-1.jpg)](../Archive/Session-17/Up-1.jpg)<br>Up 1 · Session 17 |
+| [![Up 2](../Archive/Session-17/Up-2.jpg)](../Archive/Session-17/Up-2.jpg)<br>Up 2 · Session 17 | [![Welcome](../Archive/Session-17/Welcome.jpg)](../Archive/Session-17/Welcome.jpg)<br>Welcome · Session 17 |
+| [![Entrance](../Archive/Session-18/Entrance.jpg)](../Archive/Session-18/Entrance.jpg)<br>Entrance · Session 18 | [![Stop 1](../Archive/Session-18/Stop-1.jpg)](../Archive/Session-18/Stop-1.jpg)<br>Stop 1 · Session 18 |
+| [![Stop 2](../Archive/Session-18/Stop-2.jpg)](../Archive/Session-18/Stop-2.jpg)<br>Stop 2 · Session 18 | [![Stop 3](../Archive/Session-18/Stop-3.jpg)](../Archive/Session-18/Stop-3.jpg)<br>Stop 3 · Session 18 |
+| [![Stop 4](../Archive/Session-18/Stop-4.jpg)](../Archive/Session-18/Stop-4.jpg)<br>Stop 4 · Session 18 | [![Stop 6](../Archive/Session-18/Stop-6.jpg)](../Archive/Session-18/Stop-6.jpg)<br>Stop 6 · Session 18 |

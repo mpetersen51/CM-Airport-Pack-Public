@@ -6,16 +6,16 @@ The three airport sets combine the individual models below. Sizes include overha
 
 | Category | Model | Footprint in metres | Triangles | Upgrade |
 |---|---|---|---:|---|
-| Aircraft | Cessna 172 Skyhawk | 8.3 × 11.0 | 7126 |  |
-| Aircraft | Piper Archer | 7.3 × 10.8 | 6830 |  |
-| Aircraft | Cirrus SR22 | 7.9 × 11.7 | 6646 |  |
-| Aircraft | Cessna Grand Caravan EX | 12.7 × 15.9 | 8130 |  |
-| Aircraft | Pilatus PC-12 | 14.5 × 16.4 | 4500 |  |
-| Aircraft | Beechcraft King Air 350 | 14.2 × 17.7 | 5584 |  |
-| Aircraft | DHC-6 Twin Otter | 15.8 × 19.9 | 5608 |  |
-| Aircraft | ATR 42-600 | 22.7 × 24.7 | 8696 |  |
-| Aircraft | ATR 72-600 | 27.2 × 27.2 | 8920 |  |
-| Aircraft | Dash 8-400 | 32.8 × 28.5 | 9144 |  |
+| Aircraft | Cessna 172 Skyhawk | 8.3 × 11.0 | 8150 |  |
+| Aircraft | Piper Archer | 7.3 × 10.8 | 7668 |  |
+| Aircraft | Cirrus SR22 | 7.9 × 11.7 | 7777 |  |
+| Aircraft | Cessna Grand Caravan EX | 12.7 × 15.9 | 9785 |  |
+| Aircraft | Pilatus PC-12 | 14.4 × 16.3 | 10333 |  |
+| Aircraft | Beechcraft King Air 350 | 14.2 × 17.6 | 12730 |  |
+| Aircraft | DHC-6 Twin Otter | 15.8 × 19.8 | 12980 |  |
+| Aircraft | ATR 42-600 | 22.7 × 24.6 | 16712 |  |
+| Aircraft | ATR 72-600 | 27.2 × 27.1 | 17552 |  |
+| Aircraft | Dash 8-400 | 32.8 × 28.4 | 18580 |  |
 | Aircraft | Citation CJ4 | 16.3 × 16.0 | 20280 |  |
 | Aircraft | Gulfstream G650 | 30.4 × 31.3 | 22616 |  |
 | Aircraft | CRJ900 | 36.2 × 25.6 | 21464 |  |
@@ -33,8 +33,8 @@ The three airport sets combine the individual models below. Sizes include overha
 | Aircraft | Airbus A350-1000 | 73.8 × 64.8 | 39220 |  |
 | Aircraft | Boeing 747-8F | 76.3 × 68.5 | 58980 |  |
 | Aircraft | Airbus A380-800 | 72.7 × 79.8 | 61684 |  |
-| Aircraft | Diamond DA40 NG | 8.1 × 11.6 | 6646 |  |
-| Aircraft | Diamond DA62 | 9.2 × 14.6 | 8048 |  |
+| Aircraft | Diamond DA40 NG | 8.1 × 11.6 | 7373 |  |
+| Aircraft | Diamond DA62 | 9.2 × 14.6 | 8418 |  |
 | Aircraft | Cirrus Vision Jet | 9.4 × 11.8 | 11504 |  |
 | Aircraft | Pilatus PC-24 | 16.8 × 17.5 | 20280 |  |
 | Aircraft | Citation Longitude | 22.3 × 21.6 | 21448 |  |
@@ -44,7 +44,7 @@ The three airport sets combine the individual models below. Sizes include overha
 | Aircraft | Embraer Phenom 300E | 15.9 × 16.7 | 20360 |  |
 | Aircraft | HondaJet Elite II | 13.0 × 12.5 | 19816 |  |
 | Aircraft | Embraer E190-E2 | 36.2 × 33.8 | 31456 |  |
-| Aircraft | ATR 72-600F | 27.2 × 27.2 | 7768 |  |
+| Aircraft | ATR 72-600F | 27.2 × 27.1 | 14036 |  |
 | Aircraft | Airbus A319neo | 33.8 × 35.9 | 31120 |  |
 | Aircraft | Airbus A350-900 | 66.8 × 64.8 | 36296 |  |
 | Aircraft | Boeing 777F | 63.7 × 64.9 | 33940 |  |
@@ -55,7 +55,7 @@ The three airport sets combine the individual models below. Sizes include overha
 | Aircraft | Boeing 737-900ER | 42.1 × 35.9 | 33556 |  |
 | Aircraft | Boeing 747-8 Intercontinental | 76.3 × 68.5 | 66404 |  |
 | Aircraft | Airbus BelugaXL | 63.1 × 60.4 | 35534 |  |
-| Aircraft | Cessna SkyCourier | 16.8 × 22.1 | 6384 |  |
+| Aircraft | Cessna SkyCourier | 16.8 × 22.0 | 11178 |  |
 | Aircraft | Bombardier Learjet 45 | 17.8 × 14.6 | 24556 |  |
 | Aircraft | Bombardier Learjet 75 | 17.7 × 15.5 | 24556 |  |
 | Aircraft | Concorde • British Airways | 62.1 × 25.5 | 74502 |  |
@@ -136,7 +136,7 @@ The three airport sets combine the individual models below. Sizes include overha
 | Ramp | Ground power unit | 3.8 × 2.0 | 6976 |  |
 | Ramp | Luggage trailer | 4.1 × 1.8 | 6256 |  |
 | Ramp | Loaded baggage train | 15.5 × 1.8 | 27364 |  |
-| Support | Flying club hangar | 22.1 × 19.0 | 7878 | Regional maintenance |
+| Support | Flying club hangar | 22.1 × 19.0 | 8902 | Regional maintenance |
 | Support | Regional maintenance | 44.0 × 40.0 | 33694 | Widebody hangar |
 | Support | Widebody hangar | 101.0 × 97.0 | 57462 |  |
 | Support | Twin hangars | 63.0 × 30.0 | 5738 |  |
@@ -232,8 +232,8 @@ The three airport sets combine the individual models below. Sizes include overha
 | Support | 747-8F freight position | 96.0 × 120.0 | 78880 |  |
 | Terminals | International gate gallery | 96.1 × 26.6 | 23800 |  |
 | Terminals | Terminal D  •  Widebody gates | 427.2 × 230.0 | 666382 |  |
-| Airports | Regional airfield | 480.6 × 204.5 | 152638 | City gateway |
-| Airports | City gateway | 960.6 × 295.4 | 585940 | International hub |
+| Airports | Regional airfield | 480.6 × 204.5 | 164357 | City gateway |
+| Airports | City gateway | 960.6 × 295.4 | 595376 | International hub |
 | Airports | International hub | 1560.6 × 399.9 | 1238706 |  |
 | Terminals | Custom airport letters | 32.0 × 4.6 | 1128 |  |
 | Terminals | Glazed entry bay | 16.0 × 13.8 | 1262 |  |
@@ -329,8 +329,8 @@ The three airport sets combine the individual models below. Sizes include overha
 | Support | Aircraft final assembly line | 56.8 × 59.2 | 21484 |  |
 | Support | Downdraft paint hangar | 48.8 × 53.2 | 21592 |  |
 | Special | Viper twin-fin interceptor | 15.5 × 11.8 | 5568 |  |
-| Special | Island Twin on floats | 15.8 × 19.9 | 5276 |  |
-| Special | Fire patrol water bomber | 22.7 × 24.7 | 6916 |  |
+| Special | Island Twin on floats | 15.8 × 19.8 | 12860 |  |
+| Special | Fire patrol water bomber | 19.8 × 28.6 | 10216 |  |
 | Airfield | Buoyed water runway  960 m | 961.5 × 73.5 | 7800 |  |
 | Airfield | Island pontoon and mooring | 5.0 × 28.0 | 3648 |  |
 | Airfield | Meadow landing strip  480 m | 482.0 × 26.0 | 3108 |  |
