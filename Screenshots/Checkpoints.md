@@ -176,6 +176,12 @@ The Rail interchange at the two door cues. Watch the gap at the central door and
 
 ![Hear the train from the platform](M19-RailOpening.jpg)
 
+## M13 · Rail platform
+
+The Rail interchange at boarding, rendered offline using the geometry and displays from the 0.6.81 assembly. The walking camera is at the checked viewing position, with stand-ins for CM residents and staged lighting.
+
+![Rail interchange with open doors at boarding](M13-Rail81.jpg)
+
 ## M13 · Garage view
 
 The Garden garage holds 22 paid stays in this test. Three of those cars are on the roof. This offline view uses the model and parking table extracted from the checked 0.6.80 assembly, with fallback cars and studio lighting. CM controls the appearance of native cars during play.
