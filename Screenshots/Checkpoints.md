@@ -2,6 +2,18 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M18 · Parcel scanners
+
+District 7 after its second daily close. These offline close-ups use the belt geometry, parcel positions and register numbers from the FedEx replay. Blender renders the lettering. Both sides of the reader show the most recent parcel to cross the sensor.
+
+**SORT** · Parcel 2.04-06-001 belongs to the sixth load received on day four. It is waiting for sorting.
+
+![Freight parcel with the same intake number on the scanner and lid](M18-SortScan.jpg)
+
+**RAMP** · Parcel 2.03-04-001 is sorted and awaiting dispatch. The first load from day three already went out on FX417 and has left the belt.
+
+![Sorted FedEx load on the roller bed beneath the reader](M18-RampScan.jpg)
+
 ## M13 · Tram boarding in 0.6.63
 
 Four riders on the near platform are crossing at different doors. The green jacket nearest the stairs is the same test ticket shown in the close-ups below. This offline view uses the boarding replay and stand-in figures.

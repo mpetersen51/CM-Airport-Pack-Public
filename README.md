@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,809 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,811 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -129,7 +129,7 @@ Open **Operations → District office → Contracts & boarding** and select **Ca
 
 Each open Express hub sorts four batches per day. The depot sorts six, the logistics hub twelve and the 747 position three. The ramp handles four per ULD unit, five per lift and six per baggage train. Extra copies count. For example, two Express hubs and one lift can sort eight batches but send only five, even with eight eligible departures. The contract pays for up to twelve dispatched batches per day. Check **Sort**, **Ramp** and **Flights** to find the bottleneck.
 
-Temporary closures pause the contract when a required facility is unavailable. Waiting and sorted batches carry over. Changing carriers or contracts resets the queue. The belts illustrate district activity. Individual parcel labels are decorative.
+Temporary closures pause the contract when a required facility is unavailable. Waiting and sorted batches carry over. Changing carriers or contracts resets the queue. In development after 0.6.63, each belt cycles through its share of pending parcel numbers. Move close to a sorter and compare the printed label with the number above the belt. **SORT** means the load awaits sorting. **RAMP** means the load is sorted and awaiting dispatch. Sent loads leave the belts at daily close. A scan displays the current record and never creates a second delivery or payment. [See the two scanner states](Screenshots/Checkpoints.md#m18--parcel-scanners).
 
 In [0.6.57](Screenshots/Checkpoints.md), open **District office → Contracts → Cargo → Parcel register** and select a load. In district 7, for example, parcel **2.03-01-001** belongs to the first load accepted on day 3 of month 2. Use **Next parcel** to inspect the rest of that load. At daily close, the oldest sorted loads are matched to completed contract departures in order. The register shows the waiting and sorted queues plus the latest day’s shipments. Older loads with no intake record are marked **Legacy**.
 

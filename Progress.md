@@ -349,3 +349,9 @@ Each entry describes the work verified at that checkpoint. Partial milestones st
 | M17 | Open the subway lift doors for ticketed passengers | 128 trips, 256 threshold crossings and 638,932 platform positions across both directions at 15, 30, 60 and 144 Hz. Checked panel clearance, waiting marks and ticket continuity. [Entering the station](Screenshots/M17-LiftEntry.jpg) · [Leaving the platform](Screenshots/M17-LiftExit.jpg) | Development after 0.6.62. The platform view stops inside the cabin. Vertical subway travel is an estimate. M14 still needs a live cutaway check. |
 | M09 | Keep the registered CM model for each ticketed rider | Eight test tickets including a late child model at 15, 30, 60 and 144 Hz. Verified 46,712 poses and 64 boarding or exit transitions, camera hide and restore, and cleanup. [Boarding](Screenshots/M09-YoungBoard.jpg) · [Exit](Screenshots/M09-YoungExit.jpg) | Development after 0.6.62. Scene and model doubles. M14 still needs live CM mesh and animation checks. |
 | M13 | Check the subway lift doors and tracked riders together | [Offline results](Review/Offline-0.6.63.txt) · [Platform view](Screenshots/M13-BoardingLine.jpg). 31 historical save writers, 12 formats, 54 timed runs and 39 offline images. | M14 remains open. No populated city, installation or Workshop upload. |
+
+## Work after 0.6.63
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M18 | Match belt labels and scanner displays to pending parcels | FedEx, UPS, DHL and Amazon Air. 5,837 distinct pending IDs across the four carrier runs and 669,824 belt positions at 15, 30, 60 and 144 Hz. [Waiting for sort](Screenshots/M18-SortScan.jpg) · [Ready for ramp](Screenshots/M18-RampScan.jpg) | Development after 0.6.63. The belts cycle through the district queue. Daily settlement still controls dispatch. Verify label visibility in CM. |

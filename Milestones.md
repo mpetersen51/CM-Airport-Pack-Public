@@ -44,7 +44,7 @@ M13 and M14 apply across the pack, including M15–M19. Dependencies describe th
 | M13–M14 | Repeat the scenario on the regular package, save after construction, reload twice and measure busy-day frame time and memory with and without other mods. |
 | M15–M16 | Walk the different terminal floors. Inspect equipment, cargo loaders, control surfaces, wheel contact, winter operations and pavement joins. The designs use shared modules at game scale. |
 | M17 | Test Follow CM rider from the line and resident inspector through a complete transfer. Ride both station lifts, then walk down each stairwell. Use Find rider in mixed and CM only modes to confirm camera framing, all three flights up the stairs, boarding at the reserved door and the underground icon in CM. Link a hall without departures to an adjacent hall with a flight. Repeat with an intermediate stop and a queue in both directions. Then connect the Sky tram to a subway at a shared main hall. Close the second line while the first train is moving and check the alternate route. Match the CM passenger ticket before and after the ride and confirm the correct model crosses both doors. Other riders sample service loads. Test a full car and a closure. Check vehicles against parking and pickups. Recheck underground and elevated routes after editing stops. |
-| M18 | Verify all eight specialist programs alongside public flights. Remove and restore a required facility and check single payment. For cargo, match an intake label to the departure board after settlement. Save before daily close and verify the register after reload. The belts display representative parcels. |
+| M18 | Verify all eight specialist programs alongside public flights. Remove and restore a required facility and check single payment. For cargo, match an intake label to the departure board after settlement. Save before daily close and verify the register after reload. Match a printed parcel number to its two-sided scanner and register entry. Check that sent parcels clear the belts. |
 | M19 | Check gate calls, languages, staff, sound isolation and changing displays during live operations and at night. |
 
 Use a new city or a copy of a populated city. Keep the original untouched. Releases before 0.6.50 cannot read layout v29. Record the build, active mods, layout, steps and game log with each failure.
@@ -113,6 +113,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M17 | Open the subway lift doors for ticketed passengers | 128 trips, 256 threshold crossings and 638,932 platform positions across both directions at 15, 30, 60 and 144 Hz. Checked panel clearance, waiting marks and ticket continuity. [Entering the station](Screenshots/M17-LiftEntry.jpg) · [Leaving the platform](Screenshots/M17-LiftExit.jpg) | Development after 0.6.62. The platform view stops inside the cabin. Vertical subway travel is an estimate. M14 still needs a live cutaway check. |
 | M09 | Keep the registered CM model for each ticketed rider | Eight test tickets including a late child model at 15, 30, 60 and 144 Hz. Verified 46,712 poses and 64 boarding or exit transitions, camera hide and restore, and cleanup. [Boarding](Screenshots/M09-YoungBoard.jpg) · [Exit](Screenshots/M09-YoungExit.jpg) | Development after 0.6.62. Scene and model doubles. M14 still needs live CM mesh and animation checks. |
 | M13 | Check the subway lift doors and tracked riders together | [Offline results](Review/Offline-0.6.63.txt) · [Platform view](Screenshots/M13-BoardingLine.jpg). 31 historical save writers, 12 formats, 54 timed runs and 39 offline images. | M14 remains open. No populated city, installation or Workshop upload. |
+
+## Work after 0.6.63
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M18 | Match belt labels and scanner displays to pending parcels | FedEx, UPS, DHL and Amazon Air. 5,837 distinct pending IDs across the four carrier runs and 669,824 belt positions at 15, 30, 60 and 144 Hz. [Waiting for sort](Screenshots/M18-SortScan.jpg) · [Ready for ramp](Screenshots/M18-RampScan.jpg) | Development after 0.6.63. The belts cycle through the district queue. Daily settlement still controls dispatch. Verify label visibility in CM. |
 
 ## 0.6.63 offline checkpoints
 
