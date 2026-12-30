@@ -302,3 +302,9 @@ Each entry describes the work verified at that checkpoint. Partial milestones st
 | M08 | Retain passengers on moving trams and subways when a station closes | 96 offline closure replays across both directions and four frame rates. Boarded passengers retained the ticket, receipt and cabin position on the way to [an alternate arrival](Screenshots/M08-Diversion.jpg). All 1,024 transfer tickets arrived in the stress test. Full suite and 18 references passed. | Requires another open main hall on the same service. A suspended line retries from the last confirmed hall. Live observations remain under M14. |
 | M17 | Follow ticketed Sky tram passengers down the station stairs | 64 passengers crossed 48 steps each in both directions at four frame rates. The train deadline held, all 1,024 transfers completed, and the full suite and 18 reference checks passed. [Exit photo](Screenshots/M17-Descent.jpg). | The street walk to the hall uses an estimate. Confirm the native models in M14. |
 | M13 | Airport Pack 0.6.58 private test build and [cabin preview](Screenshots/M13-Cabin.jpg) | [Offline report](Review/Offline-0.6.58.txt) covers 26 historical save writers, 12 layout formats, 36 timing samples, 333 designs and five verified previews. | M14 still needs a populated CM city. No live acceptance or public beta sign-off. |
+
+## Work after 0.6.58
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M07 | Match the baggage cart racks to departure tags and arriving luggage | 239,200 frames over four rates, both trailer sizes, full suite and 18 references passed. [24 outgoing](Screenshots/M07-Outbound.jpg), [empty at the hold](Screenshots/M07-Hold.jpg), [8 returning](Screenshots/M07-Reclaim.jpg). | Up to ten cases per trailer represent the full tag count. Live handling and native traffic still need M14. |

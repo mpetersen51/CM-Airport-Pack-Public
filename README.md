@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,768 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,771 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -30,6 +30,10 @@ With no construction tool active, click the aircraft itself to see its flight st
 Build an airport in **Citystate Metropolis**, from a flying club with a single runway to a hub with widebody gates and international arrivals. Open **Roads → Airport Pack** and choose from **262 modules**, **68 aircraft** and **three complete layouts**. Add a hall, extend a concourse or attach another gate as your city grows.
 
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.58.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+
+### Baggage carts in development after 0.6.58
+
+At passenger stands, a cart’s racks now empty in step with the ticket inspector. Watch the vehicle return with bags for reclaim. A single trailer holds ten visible cases and a baggage train shows up to thirty. Larger loads use a proportional display. The manifest keeps the full tag count. [Compare the three stages](Screenshots/Checkpoints.md).
 
 ### Riding between terminals in 0.6.58
 

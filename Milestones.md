@@ -4,7 +4,7 @@ Starting point **0.6.28**. M numbers track player outcomes across releases. A bu
 
 ## Status and sequence
 
-The [0.6.58 checkpoint log](Progress.md) and [offline report](Review/Offline-0.6.58.txt) cover the private test package. See the [latest images](Screenshots/Checkpoints.md) and [changes since 0.6.57](#work-after-0657). M14 still needs a live session.
+The [0.6.58 checkpoint log](Progress.md) and [offline report](Review/Offline-0.6.58.txt) cover the private test package. See the [latest images](Screenshots/Checkpoints.md) and [development changes](#work-after-0658). M14 still needs a live session.
 
 | ID | Player outcome | Depends on | Status |
 | --- | --- | --- | --- |
@@ -66,6 +66,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M09 | Show only tracked transit riders and matching ticker messages in CM only mode | Three lines, both directions and live demand switches in the offline replay. 75,118 frames across four services, full suite and 18 references passed. [Sky tram](Screenshots/M09-Boarding-CM.jpg) and [subway](Screenshots/M17-Arrival-CM.jpg). | Native rigs require M14. Shuttle and Rail interchange have only sample riders and run empty in CM only. |
 | M08 | Retain passengers on moving trams and subways when a station closes | 96 offline closure replays across both directions and four frame rates. Boarded passengers retained the ticket, receipt and cabin position on the way to [an alternate arrival](Screenshots/M08-Diversion.jpg). All 1,024 transfer tickets arrived in the stress test. Full suite and 18 references passed. | Requires another open main hall on the same service. A suspended line retries from the last confirmed hall. Live observations remain under M14. |
 | M17 | Follow ticketed Sky tram passengers down the station stairs | 64 passengers crossed 48 steps each in both directions at four frame rates. The train deadline held, all 1,024 transfers completed, and the full suite and 18 reference checks passed. [Exit photo](Screenshots/M17-Descent.jpg). | The street walk to the hall uses an estimate. Confirm the native models in M14. |
+
+## Work after 0.6.58
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M07 | Match the baggage cart racks to departure tags and arriving luggage | 239,200 frames over four rates, both trailer sizes, full suite and 18 references passed. [24 outgoing](Screenshots/M07-Outbound.jpg), [empty at the hold](Screenshots/M07-Hold.jpg), [8 returning](Screenshots/M07-Reclaim.jpg). | Up to ten cases per trailer represent the full tag count. Live handling and native traffic still need M14. |
 
 ## 0.6.58 offline checkpoints
 

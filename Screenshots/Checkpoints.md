@@ -2,6 +2,20 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M07 · One baggage train, three loads
+
+These offline renders isolate an A320 turnaround at stand A2. The same cart is shown at 6, 14 and 18 seconds on its service clock. The first two trailers hold ten cases each and the last holds four.
+
+![Twenty-four departure bags on the way to the aircraft](M07-Outbound.jpg)
+
+All 24 outbound tags have reached the aircraft. The racks are empty before the arrivals load.
+
+![Empty train at the end of outbound loading](M07-Hold.jpg)
+
+Eight cases return for reclaim. The two rows on the first trailer each hold four cases.
+
+![Eight inbound cases on the first trailer](M07-Reclaim.jpg)
+
 ## M13 · Through the doorway
 
 The camera is inside the first Sky tram on the 16-line transfer test. A passenger steps across the yellow threshold as the previous rider walks away. This mixed-mode replay uses positions from the same frame as the [platform view](M13-Platform.jpg). The test follows 1,024 tickets over the whole network.
