@@ -30,6 +30,12 @@ The [0.6.52 checkpoint log](Progress.md) lists the latest work and remaining sco
 
 M13 and M14 apply across the pack, including M15–M19. Dependencies describe the checks needed for completion. Implementation can proceed across the workstreams together.
 
+## Work after 0.6.52
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M17 | Keep trams and subways on track during stop edits and show the next stop countdown | Release and full offline suite, 72000 edited frames and 60000 unchanged frames across both modes, service suspension, terminal closures and 2 to 42 platforms | A moving train finishes its current leg with doors shut at a closed platform. Lines with fewer than two active stops suspend. Verify display and braking in CM |
+
 ## 0.6.52 offline checkpoints
 
 [Results and timings](Review/Offline-0.6.52.txt) · [Floor plans](FloorAtlas.svg) · [Per-commit checks](Progress.md)
