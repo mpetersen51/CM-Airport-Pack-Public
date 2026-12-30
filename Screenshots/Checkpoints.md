@@ -132,6 +132,12 @@ Offline replay of a post-security visitor at the left scope. The stand-in uses t
 
 ![Plane spotting](M19-DeckVisit.jpg)
 
+## M08 · Reclaim delivery
+
+Offline IND replay during the D4 unload. The sign counts the three matching cases on the entire carousel, including the one out of frame. It does not estimate the aircraft total.
+
+![Reclaim delivery](M08-Handoff.jpg)
+
 ## M13 · Play corner
 
 The passenger and rolling case rise together onto the play mat. This offline view uses the simulated stop and mat height, with terminal furnishings from the fixture replay and a stand-in passenger from the verified 0.6.78 archive.

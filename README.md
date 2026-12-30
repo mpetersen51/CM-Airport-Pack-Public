@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,890 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,891 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -32,6 +32,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.78.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 ### In development after 0.6.78
+
+- [Reclaim delivery](Screenshots/M08-Handoff.jpg) · During a partial delivery, the carousel sign counts visible bags for that stand and tells travelers more are coming. Both faces keep the trim clear of the text.
 
 - [Plane spotting](Screenshots/M19-DeckVisit.jpg) · Travelers can climb to either scope for ten seconds and return to their route on the same side of security. They carry checked luggage up and down the steps.
 
