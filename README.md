@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,871 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,872 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -32,6 +32,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.73.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 ### In development after 0.6.73
+
+- [Wheel sounds on the platform](Screenshots/M19-PlatformCase.jpg) · Hear the nearest rolling suitcase at rail, shuttle, elevated tram and subway stations. Wheel sounds stop while passengers wait, carry luggage on stairs or leave the platform.
 
 - [Luggage through the train doors](Screenshots/M07-TrainCase.jpg) · Passengers keep their ticket’s suitcase on platform walks, during boarding, on board and on exit. They lift it on stairs and leave it at bag drop.
 

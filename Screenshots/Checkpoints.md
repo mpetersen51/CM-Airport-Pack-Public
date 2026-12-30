@@ -54,6 +54,12 @@ A suitcase bound for check-in travels with its owner through the open doors. The
 
 ![Luggage through the train doors](M07-TrainCase.jpg)
 
+## M19 · Wheel sounds on the platform
+
+A rail passenger walks at 1.24 m/s toward the train. The offline simulation selected this moving suitcase as audible. The render uses a stand-in passenger.
+
+![Wheel sounds on the platform](M19-PlatformCase.jpg)
+
 ## M13 · Rail entrance in 0.6.73
 
 Offline view from outside the station using geometry extracted from the 0.6.73 assembly. The four sample passengers use positions from the transfer replay at 13 seconds.

@@ -218,6 +218,7 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | ID | Changes | Offline coverage | Remaining |
 | --- | --- | --- | --- |
 | M07 | Passengers keep the same suitcase on platform walks, during boarding, on board and on exit. They lift it on stairs and leave it at bag drop. | [Luggage through the train doors](Screenshots/M07-TrainCase.jpg). 35,033 suitcase poses at 15, 30, 60 and 144 Hz. The test checked 2,726,322 mesh vertices at the moving doors, stair clearance, rail entrances and slot reuse. | Development after 0.6.73. Live verification pending under M14. |
+| M19 | Hear the nearest rolling suitcase at rail, shuttle, elevated tram and subway stations. Wheel sounds stop while passengers wait, carry luggage on stairs or leave the platform. | [Wheel sounds on the platform](Screenshots/M19-PlatformCase.jpg). 32 station walks at four refresh rates. Audio logic accepted 5,856 moving samples and suppressed 2,930 stair samples. Listening in CM is still pending. | Development after 0.6.73. Live verification pending under M14. |
 
 ## 0.6.73 offline checkpoints
 
