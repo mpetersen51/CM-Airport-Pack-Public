@@ -2,6 +2,12 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M03 · Find a passenger at an underground shop
+
+The locator opens the occupied floor. This offline view shows a stand-in at the sampled Coach checkout position with the traveler's suitcase. The camera angle illustrates the destination. In CM the locator opens a cutaway. During the terminal lift or escalator ride it shows the connected landing.
+
+![Passenger with a rolling suitcase at the Coach counter on the lower level](M03-FindShop.jpg)
+
 ## M08 · Boarding closed at security
 
 An Indianapolis traveler is waiting at lane two when the flight closes. The passenger panel records the flight and the stage reached. The same ticket and bag continue to the next service. This offline view uses the checkpoint mesh and a stand-in at the tested position. The panel and seat changes are checked separately in code.

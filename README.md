@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,831 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,832 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -33,6 +33,7 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 
 ### In development after 0.6.65
 
+- **M03** · [Find an underground shopper](Screenshots/M03-FindShop.jpg). Locate passenger selects the right concourse floor and uses the traveler's position along sky tunnels and jet bridges.
 - **M08** · [Boarding cutoff at security](Screenshots/M08-Checkpoint.jpg). Locate a passenger who missed boarding to see where they were when the flight closed. The next service appears when available. The traveler retains their ticket and checked bag.
 
 ### Private test build 0.6.65
