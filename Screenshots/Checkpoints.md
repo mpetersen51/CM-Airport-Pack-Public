@@ -2,6 +2,14 @@
 
 These images show individual moments from offline tests. The train views use the pack’s geometry and stand-in travelers in Blender. Citystate Metropolis supplies its own character models and lighting during play.
 
+## M03 · Final steps at a rotated storefront
+
+The offline replay samples a ticket holder 2.85 m from the stop, then facing the counter at the entrance. A stand-in traveler shows the sampled positions and directions.
+
+![Shopper following the route along the frontage](M03-ShopApproach.jpg)
+
+![Traveler facing the storefront at the stop](M03-ShopTurn.jpg)
+
 ## M11 · Reopening a shop
 
 A glass partition blocked this vacant ground-floor bay. After clearing the entrance, the player can move Starbucks down from the gallery. Its till and sales history move with it. The green line shows the passenger approach in the offline test.
