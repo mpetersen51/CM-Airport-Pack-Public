@@ -328,6 +328,11 @@ This list covers individual placements. Distance, closures, staffing and link st
 | [Buoyed water runway  960 m](Gallery/channel.png) | Water runway dispatch and return |
 | [Island pontoon and mooring](Gallery/floatdock.png) | Walking travellers |
 | [Meadow landing strip  480 m](Gallery/turf.png) | Direct trainer takeoff and return |
+| [Terminal Doppler radar](Gallery/radar_tdwr.png) | Beacon lights |
+| [NEXRAD Doppler radar](Gallery/radar_nexrad.png) | Beacon lights |
+| [ASR-11 surveillance radar](Gallery/radar_asr11.png) | Beacon lights, Turning array |
+| [Surface movement radar](Gallery/radar_smr.png) | Beacon lights |
+| [Precision approach radar](Gallery/radar_par.png) | Beacon lights |
 
 ## Runways
 

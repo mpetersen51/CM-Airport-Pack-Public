@@ -1,4 +1,4 @@
-# Airport Pack · 328 selections
+# Airport Pack · 333 selections
 
 [See a picture of every design](Gallery.md) · [Open the README](README.md)
 
@@ -334,3 +334,8 @@ The three airport sets combine the individual models below. Sizes include overha
 | Airfield | Buoyed water runway  960 m | 961.5 × 73.5 | 7800 |  |
 | Airfield | Island pontoon and mooring | 5.0 × 28.0 | 3648 |  |
 | Airfield | Meadow landing strip  480 m | 482.0 × 26.0 | 3108 |  |
+| Airfield | Terminal Doppler radar | 18.0 × 14.0 | 6216 |  |
+| Airfield | NEXRAD Doppler radar | 22.0 × 15.0 | 7732 |  |
+| Airfield | ASR-11 surveillance radar | 16.0 × 13.0 | 12740 |  |
+| Airfield | Surface movement radar | 15.0 × 15.0 | 3496 |  |
+| Airfield | Precision approach radar | 13.0 × 9.0 | 5392 |  |

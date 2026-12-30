@@ -1,5 +1,19 @@
 # Citystate Metropolis screenshots
 
+## Airport radars
+
+Offline Blender views of the five placeable meshes. The render uses studio lighting and a grass plane. Each site contributes to the district’s Airside score. The radars have obstruction lights and the exposed ASR-11 assembly turns. The protective enclosures stay still. The score is a simulation value. The towers do not ingest live weather or track aircraft independently.
+
+| Airfield design | Asset ID | Base | Airside | Photo reference |
+|---|---|---|---:|---|
+| [Terminal Doppler radar](Radar-tdwr.jpg) | `radar_tdwr` | 18 × 14 m | +6 | [Philadelphia TDWR](https://commons.wikimedia.org/wiki/File:2025-03-03_15_27_38_The_Terminal_Doppler_Weather_Radar_for_Philadelphia_International_Airport_%28TPHL%29_in_Pennsauken_Township,_Camden_County,_New_Jersey.jpg) |
+| [NEXRAD Doppler radar](Radar-nexrad.jpg) | `radar_nexrad` | 22 × 15 m | +6 | [NWS Cleveland](https://www.weather.gov/cle/AboutUsEquipment) |
+| [ASR-11 surveillance radar](Radar-asr11.jpg) | `radar_asr11` | 16 × 13 m | +9 | [FAA Abilene](https://www.faa.gov/air_traffic/technology/asr-11) |
+| [Surface movement radar](Radar-smr.jpg) | `radar_smr` | 15 × 15 m | +4 | [Rome Fiumicino](https://commons.wikimedia.org/wiki/File:FCO_SMR.jpg) |
+| [Precision approach radar](Radar-par.jpg) | `radar_par` | 13 × 9 m | +4 | [Paired reflector antennas](https://commons.wikimedia.org/wiki/File:Precision_Approach_Radar_antennas.jpg) |
+
+The [FAA’s terminal Doppler overview](https://www.faa.gov/air_traffic/weather/tdwr) describes wind shear detection. The [surface detection overview](https://www.faa.gov/air_traffic/technology/asde-x) explains how a remote radar can contribute to an airport’s ground traffic picture.
+
 ## Underground shops
 
 Airport Pack 0.6.20, rendered offline in Blender from the test layout. The lighting, surface textures, glass and typeface are Blender previews. Static Airport Pack travellers illustrate scale in place of the game's animated people.

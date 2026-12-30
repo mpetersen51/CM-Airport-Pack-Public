@@ -1,6 +1,6 @@
 # Airport Pack · Visual catalog
 
-328 selections. Staff portraits use in-game screenshots when available. Other previews show each custom model at its own scale. Offline previews use stand-ins for Citystate residents and cars. Labels show each design’s operational effect. [In-game screenshots](Screenshots/) · [Footprints and triangle counts](Catalog.md) · [Showcase](README.md)
+333 selections. Staff portraits use in-game screenshots when available. Other previews show each custom model at its own scale. Offline previews use stand-ins for Citystate residents and cars. Labels show each design’s operational effect. [In-game screenshots](Screenshots/) · [Footprints and triangle counts](Catalog.md) · [Showcase](README.md)
 
 [Airports](#airports) · [Runways](#runways) · [Terminals](#terminals) · [Gates](#gates) · [Airfield](#airfield) · [Connections](#connections) · [TSA & Border](#tsa--border) · [Support](#support) · [Ramp](#ramp) · [Aircraft](#aircraft) · [Expansion](#expansion) · [Special flights](#special-flights)
 
@@ -127,6 +127,7 @@
 | [![Approach lighting gantry](Gallery/als.png)](Gallery/als.png) | **Approach lighting gantry** | Airside +3 |  |
 | [![Approach slope lights](Gallery/papi.png)](Gallery/papi.png) | **Approach slope lights** | Airside +3 |  |
 | [![Apron floodlight](Gallery/mast.png)](Gallery/mast.png) | **Apron floodlight** | Airside +3 |  |
+| [![ASR-11 surveillance radar](Gallery/radar_asr11.png)](Gallery/radar_asr11.png) | **ASR-11 surveillance radar** | Airside +9 |  |
 | [![ATC • Ribbon control campus](Gallery/center.png)](Gallery/center.png) | **ATC • Ribbon control campus** | Airside +20 |  |
 | [![Buoyed water runway  960 m](Gallery/channel.png)](Gallery/channel.png) | **Buoyed water runway  960 m** | Airside +3 |  |
 | [![Cable mast tower](Gallery/atc1.png)](Gallery/atc1.png) | **Cable mast tower** | Airside +12 | Diamond tower |
@@ -151,9 +152,11 @@
 | [![Marina Pier Helipad](Gallery/pad_marina.png)](Gallery/pad_marina.png) | **Marina Pier Helipad** | Helicopter dispatch   /   Support +5 |  |
 | [![Meadow landing strip  480 m](Gallery/turf.png)](Gallery/turf.png) | **Meadow landing strip  480 m** | Airside +2 |  |
 | [![Mercy Air Ambulance Helipad](Gallery/pad_mercy.png)](Gallery/pad_mercy.png) | **Mercy Air Ambulance Helipad** | Helicopter dispatch   /   Support +5 |  |
+| [![NEXRAD Doppler radar](Gallery/radar_nexrad.png)](Gallery/radar_nexrad.png) | **NEXRAD Doppler radar** | Airside +6 |  |
 | [![Offshore Supply Base Helipad](Gallery/pad_rig.png)](Gallery/pad_rig.png) | **Offshore Supply Base Helipad** | Helicopter dispatch   /   Support +5 |  |
 | [![Perimeter security fence](Gallery/fence.png)](Gallery/fence.png) | **Perimeter security fence** | Support +2 |  |
 | [![Polar Research Station Helipad](Gallery/pad_ice.png)](Gallery/pad_ice.png) | **Polar Research Station Helipad** | Helicopter dispatch   /   Support +5 |  |
+| [![Precision approach radar](Gallery/radar_par.png)](Gallery/radar_par.png) | **Precision approach radar** | Airside +4 |  |
 | [![Radar array](Gallery/radar.png)](Gallery/radar.png) | **Radar array** | Airside +9 |  |
 | [![Runway guard sign](Gallery/sign.png)](Gallery/sign.png) | **Runway guard sign** | Airside +1 |  |
 | [![Runway holding point](Gallery/hold.png)](Gallery/hold.png) | **Runway holding point** | Airside +1 |  |
@@ -161,6 +164,8 @@
 | [![Security fence 32 m](Gallery/wire32.png)](Gallery/wire32.png) | **Security fence 32 m** | Support +2 |  |
 | [![Stop bar](Gallery/lightbar.png)](Gallery/lightbar.png) | **Stop bar** | Airside +1 |  |
 | [![Striped windsock](Gallery/sock.png)](Gallery/sock.png) | **Striped windsock** | Airside +1 |  |
+| [![Surface movement radar](Gallery/radar_smr.png)](Gallery/radar_smr.png) | **Surface movement radar** | Airside +4 |  |
+| [![Terminal Doppler radar](Gallery/radar_tdwr.png)](Gallery/radar_tdwr.png) | **Terminal Doppler radar** | Airside +6 |  |
 | [![Trauma Centre Roof Helipad](Gallery/pad_trauma.png)](Gallery/pad_trauma.png) | **Trauma Centre Roof Helipad** | Helicopter dispatch   /   Support +5 |  |
 | [![Tulip control tower](Gallery/atc3.png)](Gallery/atc3.png) | **Tulip control tower** | Airside +20 |  |
 | [![White House South Lawn Helipad](Gallery/pad_south.png)](Gallery/pad_south.png) | **White House South Lawn Helipad** | Helicopter dispatch   /   Support +5 |  |

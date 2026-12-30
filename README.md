@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,708 images](Photos/README.md)** · [328 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,718 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -25,11 +25,17 @@ In the two-terminal test, both aircraft reached their stands and closing a taxiw
 
 With no construction tool active, click the aircraft itself to see its flight status, locate it or open its runway. Selecting the aircraft leaves its hold unchanged. On modular flights only **Release flight** clears a photo hold from the flight panel. Concorde has dedicated takeoff and touchdown sounds mixed from generated jet effects and the pack’s existing runway recordings.
 
-Build an airport in **Citystate Metropolis**, from a flying club with a single runway to a hub with widebody gates and international arrivals. Open **Roads → Airport Pack** and choose from **257 modules**, **68 aircraft** and **three complete layouts**. Add a hall, extend a concourse or attach another gate as your city grows.
+Build an airport in **Citystate Metropolis**, from a flying club with a single runway to a hub with widebody gates and international arrivals. Open **Roads → Airport Pack** and choose from **262 modules**, **68 aircraft** and **three complete layouts**. Add a hall, extend a concourse or attach another gate as your city grows.
 
-**[See all 328 designs with pictures](Gallery.md)** · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
+**[See all 333 designs with pictures](Gallery.md)** · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 *Airport Pack 0.6.0 in Citystate Metropolis. The departures hall connects to international arrivals, security, two boarding piers and a raised drop-off road. [Browse in-game screenshots](Screenshots/README.md).*
+
+## Development changes after 0.6.54
+
+Five [airport radar sites](Screenshots/README.md#airport-radars) bring the development catalog to 333 selections. The archived 0.6.54 ZIP contains 328. Open **Roads → Airport Pack → Airfield** and search for **radar**. The original Radar array stays available alongside both Doppler towers, the ASR-11, surface movement radar and precision approach radar.
+
+Use CM’s bulldozer on a placed airport item. Check the highlighted footprint and name, then press and release on the same piece. Release over empty ground to cancel. A complete airport preset is one placement. Removing a transit endpoint removes its line. The separate Airport Pack removal panel remains available.
 
 ## Airport Pack 0.6.54 · Runway material fix
 
