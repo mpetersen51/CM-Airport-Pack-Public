@@ -20,6 +20,16 @@ ALL GATES on the closed shuttle at platform B. This offline render uses the mode
 
 ![Fleet resource verification](M13-FleetAssets.jpg)
 
+## M19 · Shared carousels at Indianapolis
+
+Offline replay at Indianapolis. The A380 cart at A1 is delayed. The A320 at B2 has delivered its bags. The overhead sign cycles between the two stands. Passenger models illustrate the waiting positions sampled from the ticket list.
+
+![Shared carousels at Indianapolis](M19-Shared.jpg)
+
+The upper carousel shows the A1 page. Its cases are still on the return cart. The bags already circulating are from B2. Each carousel displays up to 13 cases at once.
+
+![Indianapolis upper belt with the A1 status page](M19-Upstairs.jpg)
+
 ## M13 · Airport Pack 0.6.68
 
 The IND Express opens its doors at the platform. This offline render uses the packaged car, door geometry and sign atlas with sample passengers from the standalone shuttle replay. Passenger models illustrate the simulated positions.

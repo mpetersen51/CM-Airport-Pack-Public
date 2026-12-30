@@ -410,3 +410,9 @@ Each entry describes the work verified at that checkpoint. Partial milestones st
 [Offline report](Review/Offline-0.6.68.txt) · [Release checks](Milestones.md#0668-offline-checkpoints) · [Shuttle photo](Screenshots/M13-Shuttle68.jpg)
 
 Use a copy of a city. Format 30 saves incomplete baggage deliveries. Builds through 0.6.67 cannot read format 30. The public beta decision still needs live evidence under M14.
+
+## Work after 0.6.68
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M19 | Two flights can share a belt even when one baggage cart is held. The sign and ticket inspector follow the active stand when a cart is canceled or reassigned. | [Shared carousels at Indianapolis](Screenshots/M19-Shared.jpg). [Upper carousel](Screenshots/M19-Upstairs.jpg). A380 and A320 with 705 arrivals, 16 simultaneous stands, three halls, both floors and 50,000 idle refreshes with no roster allocations. | Development after 0.6.68. Live verification pending under M14. |

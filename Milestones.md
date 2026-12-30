@@ -169,6 +169,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M08 | Passengers on cart-served flights wait for bag delivery before leaving reclaim or rechecking. Save format v30 preserves unfinished loads. Use a test city or copy because earlier builds cannot open v30 cities. | [Reclaim after a service interruption](Screenshots/M08-Retry.jpg). Blocked service road across midnight, independent stands, cancellation, transfers, partial loads and reload. All 38 earlier writers across 13 layouts upgraded and saved twice. | Development after 0.6.67. Live verification pending under M14. |
 | M13 | Airport Pack 0.6.68 private archive. Use a copy of your city for layout format 30. | [IND Express at the platform](Screenshots/M13-Shuttle68.jpg). Package, 38 save writers, 13 layouts, 32 terminal simulations, fleet resources and 76 photo hashes. | Live verification and release decision remain under M14. |
 
+## Work after 0.6.68
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M19 | Two flights can share a belt even when one baggage cart is held. The sign and ticket inspector follow the active stand when a cart is canceled or reassigned. | [Shared carousels at Indianapolis](Screenshots/M19-Shared.jpg). [Upper carousel](Screenshots/M19-Upstairs.jpg). A380 and A320 with 705 arrivals, 16 simultaneous stands, three halls, both floors and 50,000 idle refreshes with no roster allocations. | Development after 0.6.68. Live verification pending under M14. |
+
 ## 0.6.68 offline checkpoints
 
 [Results](Review/Offline-0.6.68.txt) · [Shuttle at the platform](Screenshots/M13-Shuttle68.jpg)
