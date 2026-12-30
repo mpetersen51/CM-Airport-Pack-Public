@@ -96,6 +96,12 @@ The street lift opens for passenger 2 and a rolling suitcase. This offline rende
 
 ![Subway lift transfer](M04-SubwayLift.jpg)
 
+## M13 · Back at street level
+
+A passenger steps out of the return lift and into the subway lobby. The station geometry and signs come from the checked 0.6.76 archive. The passenger and luggage positions come from a 60 Hz replay with a stand-in character.
+
+![Back at street level](M13-Subway76.jpg)
+
 ## M13 · After the lift
 
 The station and passenger models come from the verified 0.6.75 package. An offline test recorded the position of ticket 2 on the way to the receiving terminal. The passenger figure stands in for a CM resident.

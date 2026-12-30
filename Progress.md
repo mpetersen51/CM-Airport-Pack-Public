@@ -519,5 +519,12 @@ Use a city copy. This package retains layout 31 and requires live validation und
 
 | ID | Changes | Verification | Remaining |
 | --- | --- | --- | --- |
-| M11 | The Underground tram station has clear sliding entrances, recessed lift bays, illuminated directions, seating and tactile thresholds. The four lift doors line up with the platforms below. The footprint remains 34 × 18 metres. | [Subway entrance hall](Screenshots/M11-SubwayHall.jpg). 120 closed and open door checks, 948 floor and headroom probes, and six independent door sensors. Checked the new menu and gallery model. | Development after 0.6.75. Live verification pending under M14. |
-| M04 | Passengers reserve a train door before leaving the terminal, walk to the subway, ride a lift on each end and reach the next terminal on the same ticket. | [Subway lift transfer](Screenshots/M04-SubwayLift.jpg). 96 transfers in both directions at 15, 30, 60 and 144 Hz. Checked spacing, pauses, cancellations, lift capacity, sliding doors and luggage audio by layer. | Development after 0.6.75. Live verification pending under M14. |
+| M11 | The Underground tram station has clear sliding entrances, recessed lift bays, illuminated directions, seating and tactile thresholds. The four lift doors line up with the platforms below. The footprint remains 34 × 18 metres. | [Subway entrance hall](Screenshots/M11-SubwayHall.jpg). 120 closed and open door checks, 948 floor and headroom probes, and six independent door sensors. Checked the new menu and gallery model. | Included in 0.6.76. Live verification pending under M14. |
+| M04 | Passengers reserve a train door before leaving the terminal, walk to the subway, ride a lift on each end and reach the next terminal on the same ticket. | [Subway lift transfer](Screenshots/M04-SubwayLift.jpg). 96 transfers in both directions at 15, 30, 60 and 144 Hz. Checked spacing, pauses, cancellations, lift capacity, sliding doors and luggage audio by layer. | Included in 0.6.76. Live verification pending under M14. |
+| M13 | Check the 0.6.76 subway station and transfer in the private archive | [Back at street level](Screenshots/M13-Subway76.jpg). Matched five packaged files, replayed all 46 earlier writers across 15 formats and verified 111 preview hashes. | Live acceptance and in-game frame times remain under M14. |
+
+## 0.6.76 test package
+
+[Offline report](Review/Offline-0.6.76.txt) · [Release checks](Milestones.md#0676-offline-checkpoints) · [Back at street level](Screenshots/M13-Subway76.jpg)
+
+Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
