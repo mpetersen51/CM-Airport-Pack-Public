@@ -655,3 +655,9 @@ Use a city copy. This package retains layout 31 and requires live validation und
 [Offline report](Review/Offline-0.6.85.txt) · [Release checks](Milestones.md#0685-offline-checkpoints) · [Upper roadway](Screenshots/M13-CurbExit.jpg)
 
 Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
+
+## Work after 0.6.85
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M17 | Ticketed passengers keep their car and door through a reload on Sky tram, subway, local people mover and rail interchange services. | [Resume boarding after a save](Screenshots/M17-Resume.jpg). 160 reloads at five moments, both directions, 10 and 30 Hz. Verified ticket, pose, entrance, receiving flight field, crossing counts and fallback with a closed destination or missing or truncated records. | Development after 0.6.85. Live verification pending under M14. |

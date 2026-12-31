@@ -234,6 +234,12 @@ Offline view of the garage after several days of turnover and a reload. The simu
 
 ![Same ticket, same parking bay](M10-Stay.jpg)
 
+## M17 · Resume boarding after a save
+
+The traveler in teal is crossing the Sky tram threshold after the second reload. This offline render uses the restored door positions and passenger poses. A matching service resumes from the saved timetable. If its route has changed or the companion file is absent, the passenger replans from the last confirmed hall.
+
+![Resume boarding after a save](M17-Resume.jpg)
+
 ## M13 · Upper roadway
 
 Offline view of the upper pickup leaving at 05:05:33 after the second reload. The renderer uses the archived roadway and fallback van. Actual CM car models require a live test.
