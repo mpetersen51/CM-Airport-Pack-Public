@@ -234,6 +234,12 @@ Offline view of the garage after several days of turnover and a reload. The simu
 
 ![Same ticket, same parking bay](M10-Stay.jpg)
 
+## M09 · Returning on foot at Indianapolis
+
+The replay follows a traveler who left the curb area and later walked back through the Indianapolis doors. Only the walk counts for this ticket. The earlier car sighting contributes no parking stay. Blender view of the offline replay.
+
+![Returning on foot at Indianapolis](M09-OnFoot.jpg)
+
 ## M13 · Subway exit after reload
 
 The traveler in teal has stepped off the subway after two reloads at the receiving station. The waiting rider stays beside the doorway. This Blender view uses the archived 0.6.86 models and the positions from the offline ticket replay.

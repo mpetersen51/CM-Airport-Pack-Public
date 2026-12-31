@@ -319,6 +319,12 @@ Keep the public showcase limited to images, guides and reports. This checklist r
 | M17 | Ticketed passengers keep their car and door through a reload on Sky tram, subway, local people mover and rail interchange services. | [Resume boarding after a save](Screenshots/M17-Resume.jpg). 160 reloads at five moments, both directions, 10 and 30 Hz. Verified ticket, pose, entrance, receiving flight field, crossing counts and fallback with a closed destination or missing or truncated records. | Included in 0.6.86. Live verification pending under M14. |
 | M13 | Check the 0.6.86 archive and its shuttle timing after reload. | [Subway exit after reload](Screenshots/M13-ResumeExit.jpg) and [offline results](Review/Offline-0.6.86.txt). Both packed local clocks matched 2,402 samples. Five files, 1,688,880 triangles, 56 earlier save writers, 15 layouts, 72 timing runs and 152 preview hashes. | Private package. Live verification remains under M14. |
 
+## Work after 0.6.86
+
+| ID | Changes | Offline coverage | Remaining |
+| --- | --- | --- | --- |
+| M09 | A trip back on foot no longer inherits a car approach after leaving the curb area. Rebuilt entrances require a new crossing. | [Returning on foot at Indianapolis](Screenshots/M09-OnFoot.jpg). 11,424 visits across 34 halls at 24 headings, 14 travel histories and 3,264 bookings reconciled to parking fees. A steady carousel allocation check reported 6,152 bytes once, then passed three isolated repeats and a full rerun unchanged. | Development after 0.6.86. Live verification pending under M14. |
+
 ## 0.6.86 offline checkpoints
 
 [Results](Review/Offline-0.6.86.txt) · [Subway exit after reload](Screenshots/M13-ResumeExit.jpg)

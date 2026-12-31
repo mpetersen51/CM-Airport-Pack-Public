@@ -668,3 +668,9 @@ Use a city copy. This package retains layout 31 and requires live validation und
 [Offline report](Review/Offline-0.6.86.txt) · [Release checks](Milestones.md#0686-offline-checkpoints) · [Subway exit after reload](Screenshots/M13-ResumeExit.jpg)
 
 Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.
+
+## Work after 0.6.86
+
+| ID | Changes | Verification | Remaining |
+| --- | --- | --- | --- |
+| M09 | A trip back on foot no longer inherits a car approach after leaving the curb area. Rebuilt entrances require a new crossing. | [Returning on foot at Indianapolis](Screenshots/M09-OnFoot.jpg). 11,424 visits across 34 halls at 24 headings, 14 travel histories and 3,264 bookings reconciled to parking fees. A steady carousel allocation check reported 6,152 bytes once, then passed three isolated repeats and a full rerun unchanged. | Development after 0.6.86. Live verification pending under M14. |
