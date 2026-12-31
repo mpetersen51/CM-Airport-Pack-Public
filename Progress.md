@@ -660,4 +660,11 @@ Use a city copy. This package retains layout 31 and requires live validation und
 
 | ID | Changes | Verification | Remaining |
 | --- | --- | --- | --- |
-| M17 | Ticketed passengers keep their car and door through a reload on Sky tram, subway, local people mover and rail interchange services. | [Resume boarding after a save](Screenshots/M17-Resume.jpg). 160 reloads at five moments, both directions, 10 and 30 Hz. Verified ticket, pose, entrance, receiving flight field, crossing counts and fallback with a closed destination or missing or truncated records. | Development after 0.6.85. Live verification pending under M14. |
+| M17 | Ticketed passengers keep their car and door through a reload on Sky tram, subway, local people mover and rail interchange services. | [Resume boarding after a save](Screenshots/M17-Resume.jpg). 160 reloads at five moments, both directions, 10 and 30 Hz. Verified ticket, pose, entrance, receiving flight field, crossing counts and fallback with a closed destination or missing or truncated records. | Included in 0.6.86. Live verification pending under M14. |
+| M13 | Check the 0.6.86 archive and its shuttle timing after reload. | [Subway exit after reload](Screenshots/M13-ResumeExit.jpg) and [offline results](Review/Offline-0.6.86.txt). Both packed local clocks matched 2,402 samples. Five files, 1,688,880 triangles, 56 earlier save writers, 15 layouts, 72 timing runs and 152 preview hashes. | Private package. Live verification remains under M14. |
+
+## 0.6.86 test package
+
+[Offline report](Review/Offline-0.6.86.txt) · [Release checks](Milestones.md#0686-offline-checkpoints) · [Subway exit after reload](Screenshots/M13-ResumeExit.jpg)
+
+Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.

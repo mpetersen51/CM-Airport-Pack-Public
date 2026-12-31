@@ -234,6 +234,12 @@ Offline view of the garage after several days of turnover and a reload. The simu
 
 ![Same ticket, same parking bay](M10-Stay.jpg)
 
+## M13 · Subway exit after reload
+
+The traveler in teal has stepped off the subway after two reloads at the receiving station. The waiting rider stays beside the doorway. This Blender view uses the archived 0.6.86 models and the positions from the offline ticket replay.
+
+![Subway exit after reload](M13-ResumeExit.jpg)
+
 ## M17 · Resume boarding after a save
 
 The traveler in teal is crossing the Sky tram threshold after the second reload. This offline render uses the restored door positions and passenger poses. A matching service resumes from the saved timetable. If its route has changed or the companion file is absent, the passenger replans from the last confirmed hall.
