@@ -1,6 +1,6 @@
 # Airport Pack
 
-**[Browse all 1,923 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,924 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
@@ -32,6 +32,8 @@ Build an airport in **Citystate Metropolis**, from a flying club with a single r
 **[See all 333 designs with pictures](Gallery.md)** · [Offline results](Review/Offline-0.6.86.txt) · [Activity by asset](Activity.md) · [Browse the catalog](Catalog.md) · [See the reference notes](References.md)
 
 ### In development after 0.6.86
+
+- [Sydney widebody baggage delivery](Screenshots/M19-Widebody.jpg) · Belt signs count all checked bags assigned to their hall and floor. The display keeps cycling through stands even when more than 13 share a belt.
 
 - [Returning on foot at Indianapolis](Screenshots/M09-OnFoot.jpg) · A trip back on foot no longer inherits a car approach after leaving the curb area. Rebuilt entrances require a new crossing.
 

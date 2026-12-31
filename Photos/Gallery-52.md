@@ -1,18 +1,18 @@
-# Model studies · 25–48
+# Model studies · 1–24
 
 [Photo index](README.md) · [Airport Pack](../README.md)
 
 | Preview | Preview |
 | --- | --- |
-| [![cold](../Archive/Proof/cold.png)](../Archive/Proof/cold.png)<br>cold | [![corner](../Archive/Proof/corner.png)](../Archive/Proof/corner.png)<br>corner |
-| [![court](../Archive/Proof/court.png)](../Archive/Proof/court.png)<br>court | [![curveL](../Archive/Proof/curveL.png)](../Archive/Proof/curveL.png)<br>curveL |
-| [![curveR](../Archive/Proof/curveR.png)](../Archive/Proof/curveR.png)<br>curveR | [![desk](../Archive/Proof/desk.png)](../Archive/Proof/desk.png)<br>desk |
-| [![dock747](../Archive/Proof/dock747.png)](../Archive/Proof/dock747.png)<br>dock747 | [![dock748](../Archive/Proof/dock748.png)](../Archive/Proof/dock748.png)<br>dock748 |
-| [![dock777](../Archive/Proof/dock777.png)](../Archive/Proof/dock777.png)<br>dock777 | [![docka380](../Archive/Proof/docka380.png)](../Archive/Proof/docka380.png)<br>docka380 |
-| [![fbo](../Archive/Proof/fbo.png)](../Archive/Proof/fbo.png)<br>fbo | [![fence](../Archive/Proof/fence.png)](../Archive/Proof/fence.png)<br>fence |
-| [![fire](../Archive/Proof/fire.png)](../Archive/Proof/fire.png)<br>fire | [![fire2](../Archive/Proof/fire2.png)](../Archive/Proof/fire2.png)<br>fire2 |
-| [![footway](../Archive/Proof/footway.png)](../Archive/Proof/footway.png)<br>footway | [![fork](../Archive/Proof/fork.png)](../Archive/Proof/fork.png)<br>fork |
-| [![fuel](../Archive/Proof/fuel.png)](../Archive/Proof/fuel.png)<br>fuel | [![gallery](../Archive/Proof/gallery.png)](../Archive/Proof/gallery.png)<br>gallery |
-| [![garage](../Archive/Proof/garage.png)](../Archive/Proof/garage.png)<br>garage | [![gate0](../Archive/Proof/gate0.png)](../Archive/Proof/gate0.png)<br>gate0 |
-| [![gate1](../Archive/Proof/gate1.png)](../Archive/Proof/gate1.png)<br>gate1 | [![gate2](../Archive/Proof/gate2.png)](../Archive/Proof/gate2.png)<br>gate2 |
-| [![gse](../Archive/Proof/gse.png)](../Archive/Proof/gse.png)<br>gse | [![hangar](../Archive/Proof/hangar.png)](../Archive/Proof/hangar.png)<br>hangar |
+| [![a320bay](../Archive/Proof/a320bay.png)](../Archive/Proof/a320bay.png)<br>a320bay | [![academy](../Archive/Proof/academy.png)](../Archive/Proof/academy.png)<br>academy |
+| [![als](../Archive/Proof/als.png)](../Archive/Proof/als.png)<br>als | [![apm](../Archive/Proof/apm.png)](../Archive/Proof/apm.png)<br>apm |
+| [![arrlink](../Archive/Proof/arrlink.png)](../Archive/Proof/arrlink.png)<br>arrlink | [![atc0](../Archive/Proof/atc0.png)](../Archive/Proof/atc0.png)<br>atc0 |
+| [![atc1](../Archive/Proof/atc1.png)](../Archive/Proof/atc1.png)<br>atc1 | [![atc2](../Archive/Proof/atc2.png)](../Archive/Proof/atc2.png)<br>atc2 |
+| [![atc3](../Archive/Proof/atc3.png)](../Archive/Proof/atc3.png)<br>atc3 | [![bags](../Archive/Proof/bags.png)](../Archive/Proof/bags.png)<br>bags |
+| [![beacon](../Archive/Proof/beacon.png)](../Archive/Proof/beacon.png)<br>beacon | [![beamway](../Archive/Proof/beamway.png)](../Archive/Proof/beamway.png)<br>beamway |
+| [![bonded](../Archive/Proof/bonded.png)](../Archive/Proof/bonded.png)<br>bonded | [![bus](../Archive/Proof/bus.png)](../Archive/Proof/bus.png)<br>bus |
+| [![canopy](../Archive/Proof/canopy.png)](../Archive/Proof/canopy.png)<br>canopy | [![cargo](../Archive/Proof/cargo.png)](../Archive/Proof/cargo.png)<br>cargo |
+| [![cargo2](../Archive/Proof/cargo2.png)](../Archive/Proof/cargo2.png)<br>cargo2 | [![carousel](../Archive/Proof/carousel.png)](../Archive/Proof/carousel.png)<br>carousel |
+| [![cater](../Archive/Proof/cater.png)](../Archive/Proof/cater.png)<br>cater | [![cbp](../Archive/Proof/cbp.png)](../Archive/Proof/cbp.png)<br>cbp |
+| [![cbp2](../Archive/Proof/cbp2.png)](../Archive/Proof/cbp2.png)<br>cbp2 | [![center](../Archive/Proof/center.png)](../Archive/Proof/center.png)<br>center |
+| [![check](../Archive/Proof/check.png)](../Archive/Proof/check.png)<br>check | [![civic](../Archive/Proof/civic.png)](../Archive/Proof/civic.png)<br>civic |

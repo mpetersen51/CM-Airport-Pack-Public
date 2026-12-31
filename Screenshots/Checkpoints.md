@@ -240,6 +240,12 @@ The replay follows a traveler who left the curb area and later walked back throu
 
 ![Returning on foot at Indianapolis](M09-OnFoot.jpg)
 
+## M19 · Sydney widebody baggage delivery
+
+Offline render of the Sydney terminal halfway through delivery of 350 bags from stand A10. Belt 01 has received 87 bags. The other floor has received 88. The sign still says more are coming even though all 13 suitcase models are visible.
+
+![Sydney widebody baggage delivery](M19-Widebody.jpg)
+
 ## M13 · Subway exit after reload
 
 The traveler in teal has stepped off the subway after two reloads at the receiving station. The waiting rider stays beside the doorway. This Blender view uses the archived 0.6.86 models and the positions from the offline ticket replay.

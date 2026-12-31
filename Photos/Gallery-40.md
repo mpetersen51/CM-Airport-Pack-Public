@@ -14,5 +14,5 @@
 | [![M19 RailOpening](../Screenshots/M19-RailOpening.jpg)](../Screenshots/M19-RailOpening.jpg)<br>M19 RailOpening | [![M19 Shared](../Screenshots/M19-Shared.jpg)](../Screenshots/M19-Shared.jpg)<br>M19 Shared |
 | [![M19 TrainArrival](../Screenshots/M19-TrainArrival.jpg)](../Screenshots/M19-TrainArrival.jpg)<br>M19 TrainArrival | [![M19 Transit](../Screenshots/M19-Transit.jpg)](../Screenshots/M19-Transit.jpg)<br>M19 Transit |
 | [![M19 UndergroundCase](../Screenshots/M19-UndergroundCase.jpg)](../Screenshots/M19-UndergroundCase.jpg)<br>M19 UndergroundCase | [![M19 Upper](../Screenshots/M19-Upper.jpg)](../Screenshots/M19-Upper.jpg)<br>M19 Upper |
-| [![M19 Upstairs](../Screenshots/M19-Upstairs.jpg)](../Screenshots/M19-Upstairs.jpg)<br>M19 Upstairs | [![Management](../Screenshots/Management.jpg)](../Screenshots/Management.jpg)<br>Management |
-| [![Marshal](../Screenshots/Marshal.jpg)](../Screenshots/Marshal.jpg)<br>Marshal | [![Menu Aircraft](../Screenshots/Menu-Aircraft.jpg)](../Screenshots/Menu-Aircraft.jpg)<br>Menu Aircraft |
+| [![M19 Upstairs](../Screenshots/M19-Upstairs.jpg)](../Screenshots/M19-Upstairs.jpg)<br>M19 Upstairs | [![M19 Widebody](../Screenshots/M19-Widebody.jpg)](../Screenshots/M19-Widebody.jpg)<br>M19 Widebody |
+| [![Management](../Screenshots/Management.jpg)](../Screenshots/Management.jpg)<br>Management | [![Marshal](../Screenshots/Marshal.jpg)](../Screenshots/Marshal.jpg)<br>Marshal |
