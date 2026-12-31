@@ -1,5 +1,9 @@
 # Citystate Metropolis screenshots
 
+## Airport Pack 0.6.98
+
+[56 placeable props and six contact sheets](Props/README.md) · [Runway inspection scene](Props/Runway-inspection.jpg) · Offline renders
+
 ## Airport Pack 0.6.57
 
 [Browse the offline test gallery](Checkpoints.md) for the new station, passenger transfers, shop fees, rescue response and parcel handling.

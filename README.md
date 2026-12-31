@@ -1,12 +1,16 @@
 # Airport Pack
 
-**[Browse all 1,925 images](Photos/README.md)** · [333 designs](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 1,988 images](Photos/README.md)** · [56 new props](Screenshots/Props/README.md) · [Earlier design gallery](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
 Build from a local flying club to an international hub. Explore 32 main terminals, tour the shops and compare aircraft on the ramp. The galleries distinguish staged game scenes, offline model renders and early design studies.
 
-[Latest offline previews](Screenshots/Checkpoints.md) · [0.6.87 report](Review/Offline-0.6.87.txt)
+## New in 0.6.98 · 56 individually placeable props
+
+[![Runway sweeper and airfield signs, offline model render](Screenshots/Props/Runway-inspection.jpg)](Screenshots/Props/README.md)
+
+[Browse six prop collections](Screenshots/Props/README.md) · [Runway and taxiway close-ups](Screenshots/Props/Group-2.md) · [0.6.98 offline checks](Review/Offline-0.6.98.md) · [Earlier previews](Screenshots/Checkpoints.md)
 
 | Explore | Guides |
 | --- | --- |
@@ -17,7 +21,7 @@ Build from a local flying club to an international hub. Explore 32 main terminal
 
 This public showcase contains images, guides and test reports only. The release notes describe features at the time of each build. Offline checks use simulated scenarios. Live testing began in a temporary Indianapolis and Sydney airport. See the milestone log for the checks still open.
 
-## Airport guide and release notes
+## Airport guide and release notes through 0.6.87
 
 **[Browse all 181 terminal images on GitHub](Review/Terminal-Architecture-32/README.md)** · [64 storefronts](Review/Terminal-Architecture-32/Shops.md) · [12 close-ups](Review/Terminal-Architecture-32/Details.md) · [9 concept boards](Review/Terminal-Architecture-32/Concepts.md) · [About TROA INC](#about-troa-inc)
 
