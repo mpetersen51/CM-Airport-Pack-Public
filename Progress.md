@@ -673,5 +673,12 @@ Use a city copy. This package retains layout 31 and requires live validation und
 
 | ID | Changes | Verification | Remaining |
 | --- | --- | --- | --- |
-| M09 | A trip back on foot no longer inherits a car approach after leaving the curb area. Rebuilt entrances require a new crossing. | [Returning on foot at Indianapolis](Screenshots/M09-OnFoot.jpg). 11,424 visits across 34 halls at 24 headings, 14 travel histories and 3,264 bookings reconciled to parking fees. A steady carousel allocation check reported 6,152 bytes once, then passed three isolated repeats and a full rerun unchanged. | Development after 0.6.86. Live verification pending under M14. |
-| M19 | Belt signs count all checked bags assigned to their hall and floor. The display keeps cycling through stands even when more than 13 share a belt. | [Sydney widebody baggage delivery](Screenshots/M19-Widebody.jpg). Checked 350 bags across 2,412 sign updates, out-of-order customs clearance, a day change during unloading and 50,000 steady frames with 16 stands and an unassigned load. | Development after 0.6.86. Live verification pending under M14. |
+| M09 | A trip back on foot no longer inherits a car approach after leaving the curb area. Rebuilt entrances require a new crossing. | [Returning on foot at Indianapolis](Screenshots/M09-OnFoot.jpg). 11,424 visits across 34 halls at 24 headings, 14 travel histories and 3,264 bookings reconciled to parking fees. A steady carousel allocation check reported 6,152 bytes once, then passed three isolated repeats and a full rerun unchanged. | Included in 0.6.87. Live verification pending under M14. |
+| M19 | Belt signs count all checked bags assigned to their hall and floor. The display keeps cycling through stands even when more than 13 share a belt. | [Sydney widebody baggage delivery](Screenshots/M19-Widebody.jpg). Checked 350 bags across 2,412 sign updates, out-of-order customs clearance, a day change during unloading and 50,000 steady frames with 16 stands and an unassigned load. | Included in 0.6.87. Live verification pending under M14. |
+| M13 | Verify the private 0.6.87 package, including the sign counts on both floors. | [Sydney upper carousel](Screenshots/M13-Upper87.jpg) and [offline results](Review/Offline-0.6.87.txt). Checked 34 packed display pages, five archive files, 1,688,880 triangles, 57 earlier save writers, 15 layouts, 72 timing runs and 155 preview hashes. | Private test package. Populated-city acceptance and live performance checks remain under M14. |
+
+## 0.6.87 test package
+
+[Offline report](Review/Offline-0.6.87.txt) · [Release checks](Milestones.md#0687-offline-checkpoints) · [Sydney upper carousel](Screenshots/M13-Upper87.jpg)
+
+Use a city copy. This package retains layout 31 and requires live validation under M14 before public beta.

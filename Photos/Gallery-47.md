@@ -1,7 +1,7 @@
-# Scenes and close-ups · 481–481
+# Scenes and close-ups · 481–482
 
 [Photo index](README.md) · [Airport Pack](../README.md)
 
 | Preview | Preview |
 | --- | --- |
-| [![overture panel](../Screenshots/overture-panel.jpg)](../Screenshots/overture-panel.jpg)<br>overture panel |   |
+| [![concorde panel](../Screenshots/concorde-panel.jpg)](../Screenshots/concorde-panel.jpg)<br>concorde panel | [![overture panel](../Screenshots/overture-panel.jpg)](../Screenshots/overture-panel.jpg)<br>overture panel |

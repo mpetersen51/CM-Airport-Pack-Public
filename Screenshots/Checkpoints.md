@@ -234,6 +234,12 @@ Offline view of the garage after several days of turnover and a reload. The simu
 
 ![Same ticket, same parking bay](M10-Stay.jpg)
 
+## M13 · Sydney upper carousel
+
+Offline render from the 0.6.87 model data and simulated delivery at A10. Upstairs, Belt 02 has received 88 bags. The [lower belt](M19-Widebody.jpg) has received 87 at the same instant. Another 175 are on the cart.
+
+![Sydney baggage claim on the upper floor during unloading](M13-Upper87.jpg)
+
 ## M09 · Returning on foot at Indianapolis
 
 The replay follows a traveler who left the curb area and later walked back through the Indianapolis doors. Only the walk counts for this ticket. The earlier car sighting contributes no parking stay. Blender view of the offline replay.
