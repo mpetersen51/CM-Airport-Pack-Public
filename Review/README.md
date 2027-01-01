@@ -1,4 +1,10 @@
-# Offline reports
+# Test reports
+
+## Live traffic checks
+
+[0.6.115 · Terminal traffic on all 12 layouts](../Screenshots/Traffic-0.6.115/README.md) · [Traffic counts](../Screenshots/Traffic-0.6.115/traffic.csv) · [Road and sign checks](../Screenshots/Traffic-0.6.115/sign-checks.csv)
+
+## Offline reports
 
 [Showcase](../README.md) · [Milestones](../Milestones.md) · [Terminal review](Terminal-QA-0.6.26.md)
 

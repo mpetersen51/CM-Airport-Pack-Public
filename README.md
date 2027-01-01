@@ -1,10 +1,18 @@
 # Airport Pack
 
-**[Browse all 1,988 images](Photos/README.md)** · [56 new props](Screenshots/Props/README.md) · [Earlier design gallery](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
+**[Browse all 2,029 images](Photos/README.md)** · [56 new props](Screenshots/Props/README.md) · [Earlier design gallery](Gallery.md) · [68 aircraft](Fleet/README.md) · [Terminal interiors and plans](Review/Terminal-Architecture-32/README.md) · [Test reports](Review/README.md)
 
 [![Airport terminal and raised departures road](Screenshots/Grand.jpg)](Screenshots/README.md)
 
 Build from a local flying club to an international hub. Explore 32 main terminals, tour the shops and compare aircraft on the ramp. The galleries distinguish staged game scenes, offline model renders and early design studies.
+
+## Terminal traffic · 0.6.115
+
+[![City Gateway entrance with native traffic](Screenshots/Traffic-0.6.115/hub1-B-sign.jpg)](Screenshots/Traffic-0.6.115/README.md)
+
+[41 in-game screenshots and live results](Screenshots/Traffic-0.6.115/README.md) · [Compare the road connections](Screenshots/Traffic-0.6.115/Connections.md)
+
+CM cars completed an entry, curbside stop and exit on all 12 layouts in a controlled test city.
 
 ## New in 0.6.98 · 56 individually placeable props
 
